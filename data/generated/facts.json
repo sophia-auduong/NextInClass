@@ -1,0 +1,322 @@
+{
+ "NCT01465763": {
+  "n": 614,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 28,
+  "sponsor": "Pfizer"
+ },
+ "NCT06586112": {
+  "n": 912,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 10,
+  "sponsor": "Alumis Inc"
+ },
+ "NCT01365455": {
+  "n": 738,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 12,
+  "sponsor": "Novartis Pharmaceuticals"
+ },
+ "NCT02347657": {
+  "n": 510,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 12,
+  "sponsor": "Vertex Pharmaceuticals Incorporated"
+ },
+ "NCT01807923": {
+  "n": 559,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 11,
+  "sponsor": "Vertex Pharmaceuticals Incorporated"
+ },
+ "NCT02407236": {
+  "n": 961,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 23,
+  "sponsor": "Janssen Research & Development, LLC"
+ },
+ "NCT02207231": {
+  "n": 837,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 10,
+  "sponsor": "Janssen Research & Development, LLC"
+ },
+ "NCT03945188": {
+  "n": 433,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 40,
+  "sponsor": "Arena Pharmaceuticals"
+ },
+ "NCT02684370": {
+  "n": 560,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 0,
+  "sponsor": "AbbVie"
+ },
+ "NCT03105128": {
+  "n": 931,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 44,
+  "sponsor": "AbbVie"
+ },
+ "NCT05535946": {
+  "n": 1116,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 34,
+  "sponsor": "Abivax S.A."
+ },
+ "NCT02326298": {
+  "n": 234,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 5,
+  "sponsor": "UCB Biopharma S.P.R.L."
+ },
+ "NCT03345836": {
+  "n": 624,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 48,
+  "sponsor": "AbbVie"
+ },
+ "NCT05033080": {
+  "n": 435,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 12,
+  "sponsor": "Vertex Pharmaceuticals Incorporated"
+ },
+ "NCT03168256": {
+  "n": 528,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 9,
+  "sponsor": "Can-Fite BioPharma"
+ },
+ "NCT06052059": {
+  "n": 1109,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 45,
+  "sponsor": "Merck Sharp & Dohme LLC"
+ },
+ "NCT04033445": {
+  "n": 1064,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 34,
+  "sponsor": "Janssen Research & Development, LLC"
+ },
+ "NCT06088043": {
+  "n": 693,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 10,
+  "sponsor": "Takeda"
+ },
+ "NCT03398148": {
+  "n": 1558,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 44,
+  "sponsor": "AbbVie"
+ },
+ "NCT03525444": {
+  "n": 405,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 13,
+  "sponsor": "Vertex Pharmaceuticals Incorporated"
+ },
+ "NCT03370133": {
+  "n": 567,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 11,
+  "sponsor": "UCB Biopharma SRL"
+ },
+ "NCT03624127": {
+  "n": 666,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 11,
+  "sponsor": "Bristol-Myers Squibb"
+ },
+ "NCT02819635": {
+  "n": 1302,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 46,
+  "sponsor": "AbbVie"
+ },
+ "NCT01722331": {
+  "n": 772,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 0,
+  "sponsor": "Sun Pharmaceutical Industries Limited"
+ },
+ "NCT01208090": {
+  "n": 326,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 17,
+  "sponsor": "Actelion"
+ },
+ "NCT05242484": {
+  "n": 550,
+  "planned": true,
+  "randomized": true,
+  "blinded": true,
+  "countries": 37,
+  "sponsor": "Janssen Research & Development, LLC"
+ },
+ "NCT03926130": {
+  "n": 1158,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 34,
+  "sponsor": "Eli Lilly and Company"
+ },
+ "NCT07290569": {
+  "n": 160,
+  "planned": true,
+  "randomized": true,
+  "blinded": true,
+  "countries": 4,
+  "sponsor": "Oruka Therapeutics, Inc."
+ },
+ "NCT02435992": {
+  "n": 1012,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 30,
+  "sponsor": "Celgene"
+ },
+ "NCT04090411": {
+  "n": 246,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 23,
+  "sponsor": "Hoffmann-La Roche"
+ },
+ "NCT01474512": {
+  "n": 1296,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 11,
+  "sponsor": "Eli Lilly and Company"
+ },
+ "NCT00487539": {
+  "n": 1065,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 25,
+  "sponsor": "Janssen Research & Development, LLC"
+ },
+ "NCT06049017": {
+  "n": 252,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 21,
+  "sponsor": "Janssen Research & Development, LLC"
+ },
+ "NCT03518086": {
+  "n": 1281,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 35,
+  "sponsor": "Eli Lilly and Company"
+ },
+ "NCT01194219": {
+  "n": 844,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 0,
+  "sponsor": "Amgen"
+ },
+ "NCT05499130": {
+  "n": 290,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 19,
+  "sponsor": "Teva Branded Pharmaceutical Products R&D, Inc."
+ },
+ "NCT05242471": {
+  "n": 703,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 36,
+  "sponsor": "Janssen Research & Development, LLC"
+ },
+ "NCT06143878": {
+  "n": 774,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 13,
+  "sponsor": "Janssen Research & Development, LLC"
+ },
+ "NCT00909532": {
+  "n": 167,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 8,
+  "sponsor": "Vertex Pharmaceuticals Incorporated"
+ },
+ "NCT03466411": {
+  "n": 1409,
+  "planned": false,
+  "randomized": true,
+  "blinded": true,
+  "countries": 43,
+  "sponsor": "Janssen Research & Development, LLC"
+ }
+}

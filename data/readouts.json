@@ -1,0 +1,338 @@
+{
+ "drafted": "2026-12-23",
+ "reviewed": "2026-12-26",
+ "rows": {
+  "zasocitinib:pso": {
+   "line": "It beat placebo and Otezla (Amgen), then Sotyktu (Bristol Myers Squibb) head to head.",
+   "brand": [
+    "This is the evidence behind Takeda’s FDA filing.",
+    "Fair to compare with Otezla (Amgen): same trial.",
+    "Fully clear skin, head to head: 36.5%, against 13.9% on Sotyktu (Bristol Myers Squibb)."
+   ],
+   "careful": [
+    "The Sotyktu (Bristol Myers Squibb) trial was shown at a meeting, not published in a journal.",
+    "Not tested against Icotyde (J&J)."
+   ],
+   "who": [
+    "Moderate to severe psoriasis",
+    "Candidates for light therapy or whole-body treatment"
+   ],
+   "testing": null,
+   "n": null
+  },
+  "envudeucitinib:pso": {
+   "line": "Strong skin improvement for a pill, repeated in two trials.",
+   "brand": [
+    "Two matching phase 3 trials are more convincing than one.",
+    "Published in The Lancet, so doctors can check it.",
+    "Drawback: taken twice a day. Sotyktu (Bristol Myers Squibb) is once."
+   ],
+   "careful": [
+    "Not tested against Sotyktu (Bristol Myers Squibb). Zasocitinib (Takeda) was, and won.",
+    "The skin goal used here is easier than the one some competitors report."
+   ],
+   "who": [
+    "Moderate to severe psoriasis",
+    "At least 10% of skin affected"
+   ],
+   "testing": null,
+   "n": null
+  },
+  "orka-001:pso": {
+   "line": "Most patients had fully clear skin, but the trial was small.",
+   "brand": [
+    "Old target, new pitch: possibly one dose a year.",
+    "Skyrizi (AbbVie), Tremfya (J&J) and Ilumya (Sun Pharma) need one every 8 or 12 weeks."
+   ],
+   "careful": [
+    "Fewer than 50 people per group, so the number could move.",
+    "Yearly dosing held up in a small 84-person trial. Phase 3 comes next."
+   ],
+   "who": [
+    "Moderate to severe psoriasis",
+    "At least 10% of skin affected"
+   ],
+   "testing": null,
+   "n": 187
+  },
+  "ponesimod:pso": {
+   "line": "Promising, but the evidence is old.",
+   "brand": [
+    "It would be a new type of psoriasis drug.",
+    "The current phase 3 has no placebo group, so no fresh comparison."
+   ],
+   "careful": [
+    "One mid-stage trial that ended in 2012."
+   ],
+   "who": [
+    "Moderate to severe psoriasis",
+    "Ages 18 to 60"
+   ],
+   "testing": null,
+   "n": null
+  },
+  "piclidenoson:pso": {
+   "line": "It beat placebo, but only by a little.",
+   "brand": [
+    "Hard to sell on results alone.",
+    "It would need another edge, such as being easy to tolerate."
+   ],
+   "careful": [
+    "“Met its goal” means unlikely to be chance, not a big effect.",
+    "A second phase 3 trial is under way."
+   ],
+   "who": [
+    "Moderate to severe psoriasis",
+    "Only people with high levels of the drug’s target"
+   ],
+   "testing": null,
+   "n": null
+  },
+  "tulisokibart:uc": {
+   "line": "The first of the three TL1A drugs here with phase 3 results.",
+   "brand": [
+    "If Merck is first, it must teach doctors what TL1A is.",
+    "Competitors must then explain why to wait for theirs."
+   ],
+   "careful": [
+    "This is the high dose at 12 weeks.",
+    "Quote the placebo number too: some people improve without the drug."
+   ],
+   "who": [
+    "Moderate to severe; an earlier treatment had failed them"
+   ],
+   "testing": null,
+   "n": 748
+  },
+  "tulisokibart:cd": {
+   "line": "Results still to come.",
+   "brand": [
+    "A win would mean one brand for both bowel diseases.",
+    "Skyrizi (AbbVie), Tremfya (J&J) and Omvoh (Eli Lilly) already have that."
+   ],
+   "careful": [
+    "Success in ulcerative colitis doesn’t guarantee it in Crohn’s."
+   ],
+   "who": null,
+   "testing": "Does blocking TL1A help people with Crohn’s?",
+   "n": null
+  },
+  "duvakitug:uc": {
+   "line": "Strong mid-stage result at the high dose.",
+   "brand": [
+    "Gives Sanofi and Teva a real place in the TL1A race.",
+    "Merck is further along, so they need a clear difference."
+   ],
+   "careful": [
+    "Mid-stage: under 50 people per group, so the number could move.",
+    "The low dose did less well."
+   ],
+   "who": [
+    "Moderate to severe; ages 18 to 75",
+    "About 3 in 10 had already tried an advanced drug"
+   ],
+   "testing": null,
+   "n": 137
+  },
+  "duvakitug:cd": {
+   "line": "Bowels looked healthier on camera at the high dose.",
+   "brand": [
+    "Visible healing persuades specialists.",
+    "Supports one brand for both bowel diseases."
+   ],
+   "careful": [
+    "This isn’t remission, so don’t compare it with remission numbers.",
+    "The low dose did less well."
+   ],
+   "who": [
+    "Moderate to severe; ages 18 to 75",
+    "Over half had already tried an advanced drug"
+   ],
+   "testing": null,
+   "n": 139
+  },
+  "afimkibart:uc": {
+   "line": "Narrowly missed its main goal. Phase 3 is the real test.",
+   "brand": [
+    "Phase 3 went ahead. A newer remission measure had looked better.",
+    "That measure is in line with updated FDA guidance."
+   ],
+   "careful": [
+    "Don’t call it proven: the gap could be chance.",
+    "The better number was a secondary result."
+   ],
+   "who": [
+    "Moderate to severe; an earlier treatment had failed them"
+   ],
+   "testing": null,
+   "n": null
+  },
+  "afimkibart:cd": {
+   "line": "Results still to come.",
+   "brand": [
+    "Testing both diseases at once could mean one IBD brand.",
+    "Two other TL1A drugs are in phase 3 too."
+   ],
+   "careful": [
+    "No Crohn’s result here yet, so nothing to claim."
+   ],
+   "who": null,
+   "testing": "Does blocking TL1A help people with Crohn’s?",
+   "n": null
+  },
+  "obefazimod:uc": {
+   "line": "Kept about half of earlier responders in remission.",
+   "brand": [
+    "A pill that works in a way no approved drug here does.",
+    "The pitch: staying well, not just getting well."
+   ],
+   "careful": [
+    "Only people already helped by the drug count here.",
+    "So never compare it with trials that start with everyone."
+   ],
+   "who": [
+    "Only people who had clearly improved in an earlier trial"
+   ],
+   "testing": null,
+   "n": 580
+  },
+  "obefazimod:cd": {
+   "line": "Results still to come.",
+   "brand": [
+    "A win turns a one-disease drug into an IBD brand."
+   ],
+   "careful": [
+    "Mid-stage: good news would still need phase 3."
+   ],
+   "who": null,
+   "testing": "Does the pill help people with Crohn’s?",
+   "n": null
+  },
+  "icotyde:uc": {
+   "line": "All 3 doses beat placebo. Only the top dose clearly raised remission.",
+   "brand": [
+    "Approved IL-23 drugs here are all injections or infusions.",
+    "J&J could use one brand for skin and bowel."
+   ],
+   "careful": [
+    "Mid-stage trial. The result shown is for the top dose.",
+    "Remission at the two lower doses wasn’t clearly better than placebo."
+   ],
+   "who": [
+    "Moderate to severe; an earlier treatment had failed them"
+   ],
+   "testing": null,
+   "n": null
+  },
+  "icotyde:cd": {
+   "line": "Results still to come.",
+   "brand": [
+    "Rinvoq (AbbVie) is the only newer pill approved for Crohn’s.",
+    "It has a boxed warning. A pill without one has an opening."
+   ],
+   "careful": [
+    "Working in psoriasis doesn’t prove it works in Crohn’s."
+   ],
+   "who": null,
+   "testing": "Does the daily pill help people with Crohn’s?",
+   "n": null
+  },
+  "zasocitinib:uc": {
+   "line": "Main data collected in July 2026. No result announced yet.",
+   "brand": [
+    "A win takes TYK2 pills beyond skin disease.",
+    "It would sit beside Takeda’s own Entyvio."
+   ],
+   "careful": [
+    "Silence isn’t a result, good or bad."
+   ],
+   "who": null,
+   "testing": "Can a TYK2 pill calm ulcerative colitis?",
+   "n": null
+  },
+  "zasocitinib:cd": {
+   "line": "Results still to come.",
+   "brand": [
+    "Crohn’s has few newer pills, so a win would get noticed."
+   ],
+   "careful": [
+    "Phase 2: any launch is years away."
+   ],
+   "who": null,
+   "testing": "Can a TYK2 pill calm Crohn’s?",
+   "n": null
+  },
+  "jnj-78934804:uc": {
+   "line": "Beat Simponi alone. Not proven better than Tremfya (J&J) alone.",
+   "brand": [
+    "J&J is combining two of its own brands.",
+    "The pitch: two mechanisms for hard-to-treat patients."
+   ],
+   "careful": [
+    "Compared with Simponi (J&J), not placebo.",
+    "J&J calls the gap over Tremfya only “numerically higher”."
+   ],
+   "who": [
+    "Moderate to severe; an earlier advanced drug hadn’t worked"
+   ],
+   "testing": null,
+   "n": null
+  },
+  "jnj-78934804:cd": {
+   "line": "Same pattern as in ulcerative colitis.",
+   "brand": [
+    "A repeat result makes the idea more believable.",
+    "Speculation: payers ask why pay for two when Tremfya (J&J) came close."
+   ],
+   "careful": [
+    "Compared with Simponi (J&J), not placebo.",
+    "J&J calls the gap over Tremfya only “numerically higher”."
+   ],
+   "who": [
+    "Moderate to severe Crohn’s"
+   ],
+   "testing": null,
+   "n": null
+  },
+  "tirzepatide:uc": {
+   "line": "Results still to come.",
+   "brand": [
+    "Lilly is pairing its obesity drug with its bowel drug.",
+    "A win gives Omvoh (Eli Lilly) an edge that’s hard to copy."
+   ],
+   "careful": [
+    "Only for people who also have obesity or overweight.",
+    "Not a test of Zepbound by itself."
+   ],
+   "who": null,
+   "testing": "Is Omvoh (Eli Lilly) plus Zepbound better than Omvoh alone?",
+   "n": null
+  },
+  "tirzepatide:cd": {
+   "line": "Results still to come.",
+   "brand": [
+    "The same bet as in ulcerative colitis.",
+    "Wins in both would tie obesity and bowel disease together."
+   ],
+   "careful": [
+    "Only for people who also have obesity or overweight."
+   ],
+   "who": null,
+   "testing": "Is Omvoh (Eli Lilly) plus Zepbound better than Omvoh alone?",
+   "n": null
+  },
+  "ponesimod:uc": {
+   "line": "Results still to come.",
+   "brand": [
+    "Velsipity (Pfizer) and Zeposia (Bristol Myers Squibb) already hit this target.",
+    "Arriving third, a similar result may not be enough."
+   ],
+   "careful": [
+    "No ulcerative colitis result tracked here yet."
+   ],
+   "who": null,
+   "testing": "Does the pill beat placebo?",
+   "n": null
+  }
+ }
+}

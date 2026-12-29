@@ -1,0 +1,425 @@
+{
+ "drafted": "2026-12-25",
+ "reviewed": "2026-12-25",
+ "companies": {
+  "AbbVie": {
+   "text": "American drugmaker focused on immune, brain and cancer drugs. Known for Humira.",
+   "source": "AbbVie 2025 results",
+   "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results",
+   "quote": "key therapeutic areas including immunology, neuroscience and oncology",
+   "known": {
+    "drug": "Humira",
+    "why": "Humira was the first fully human antibody drug.",
+    "source": "WHO standards paper, 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8082443/",
+    "quote": "first fully human IgG1 therapeutic monoclonal antibody"
+   },
+   "calls": {
+    "words": "a global, diversified research-based biopharmaceutical company",
+    "source": "AbbVie 2025 annual report",
+    "url": "https://investors.abbvie.com/sec-filings/sec-filing/10-k/0001551152-26-000008"
+   }
+  },
+  "J&J": {
+   "text": "American company focused on cancer drugs, immune drugs and medical devices. Known for Remicade.",
+   "source": "J&J 2025 annual report",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000200406/5045e250-3a2d-4e91-921e-58bcd00b3e40.pdf",
+   "quote": "Oncology, Immunology, Neuroscience, Cardiovascular, Surgery and Vision",
+   "known": {
+    "drug": "Remicade",
+    "why": "Remicade was the first TNF blocker, approved in 1998 for Crohn’s disease.",
+    "source": "Biologics review, 2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6679695/",
+    "quote": "the first tumor necrosis factor-α (TNF) inhibitor"
+   },
+   "calls": {
+    "words": "we believe health is everything. Our strength in healthcare innovation",
+    "source": "J&J press release, December 2026",
+    "url": "https://s203.q4cdn.com/636242992/files/doc_events/2026/Dec/08/Press-Release.pdf"
+   }
+  },
+  "Novartis": {
+   "text": "Swiss drugmaker focused on immune, heart and cancer drugs. Known for Gleevec.",
+   "source": "Novartis 2025 annual report",
+   "url": "https://www.novartis.com/sites/novartis_com/files/novartis-annual-report-2025.pdf",
+   "quote": "cardiovascular, renal and metabolic; immunology; neuroscience; and oncology",
+   "known": {
+    "drug": "Gleevec",
+    "why": "Gleevec was the first cancer drug designed to hit a specific genetic fault.",
+    "source": "Cancer Research UK, 2012",
+    "url": "https://news.cancerresearchuk.org/2012/10/25/imatinib-the-dawn-of-targeted-treatments/",
+    "quote": "the first genetically tailored cancer drug, imatinib"
+   },
+   "calls": {
+    "words": "innovative medicines company",
+    "source": "Novartis 2025 results",
+    "url": "https://www.novartis.com/sites/novartis_com/files/q4-2025-interim-financial-report-en.pdf"
+   }
+  },
+  "Eli Lilly": {
+   "text": "American drugmaker focused on diabetes, obesity and cancer. Known for insulin.",
+   "source": "Lilly press release, 2026",
+   "url": "https://www.biospace.com/press-releases/lilly-to-showcase-depth-and-breadth-of-clinical-stage-pipeline-at-innovation-day-2026",
+   "quote": "redefining diabetes care; treating obesity",
+   "known": {
+    "drug": "insulin",
+    "why": "A Lilly chemist’s 1922 method made it possible to sell insulin widely.",
+    "source": "Insulin history paper, 2022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915140/",
+    "quote": "This was the discovery that made insulin commercially viable"
+   },
+   "calls": {
+    "words": "We are a medicine company",
+    "source": "Lilly website",
+    "url": "https://www.lilly.com/about"
+   }
+  },
+  "Bristol Myers Squibb": {
+   "text": "American drugmaker focused on heart, cancer and immune drugs. Known for Yervoy.",
+   "source": "BMS website",
+   "url": "https://www.bms.com/",
+   "quote": "take cardiovascular research to the next level",
+   "known": {
+    "drug": "Yervoy",
+    "why": "Yervoy was the first checkpoint inhibitor, a drug that frees the immune system to fight cancer.",
+    "source": "Checkpoint inhibitor review, 2022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8901707/",
+    "quote": "the FDA approved ipilimumab as the first ICI, thus opening the era of cancer immunotherapy"
+   },
+   "calls": {
+    "words": "Global Biopharmaceutical Company",
+    "source": "BMS website",
+    "url": "https://www.bms.com/"
+   }
+  },
+  "Amgen": {
+   "text": "American biotech focused on bone, immune and heart drugs. Known for Epogen.",
+   "source": "Amgen website",
+   "url": "https://www.amgen.com/about/amgen-history",
+   "quote": "Cardiovascular Metabolic Bone Health Inflammation Oncology",
+   "known": {
+    "drug": "Epogen",
+    "why": "Epogen, approved in 1989, treats anemia caused by kidney failure.",
+    "source": "EPO history paper, 2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047939/",
+    "quote": "Amgen received approval for Epogen from the FDA in June 1989 for the treatment of anemia in patients with chronic kidney failure"
+   },
+   "calls": {
+    "words": "one of the world's leading independent biotechnology companies",
+    "source": "Amgen website",
+    "url": "https://www.amgen.com/about"
+   }
+  },
+  "Pfizer": {
+   "text": "American drugmaker focused on heart drugs, vaccines and cancer drugs. Known for penicillin.",
+   "source": "Pfizer 2025 annual report",
+   "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2025/q4/2025-Form-10-K.pdf",
+   "quote": "our main therapeutic areas, which are oncology, internal medicine (including cardiometabolic",
+   "known": {
+    "drug": "penicillin",
+    "why": "Pfizer’s 1944 tank method took penicillin, an antibiotic, from tiny batches to mass production.",
+    "source": "Bulletin for the History of Chemistry, 2000",
+    "url": "https://nanopore4edu.org/latest/files/pfizer_paper.pdf",
+    "quote": "By December, 1944 Pfizer was producing 125 billion Oxford Units"
+   },
+   "calls": {
+    "words": "a research-based, global biopharmaceutical company",
+    "source": "Pfizer 2025 annual report",
+    "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2025/q4/2025-Form-10-K.pdf"
+   }
+  },
+  "Takeda": {
+   "text": "Japanese drugmaker focused on gut diseases, rare diseases and plasma therapies.",
+   "source": "Takeda FY2025 report",
+   "url": "https://assets-dam.takeda.com/image/upload/v1780626052/Global/Investor/Financial-Results/FY2025/Q4_0605/qr2025_q4_qfr_en_20260605.pdf",
+   "quote": "Gastroenterology (“GI”), Rare Disease, Plasma-Derived Therapies (“PDT”), Oncology and Vaccines",
+   "calls": {
+    "words": "R&D-driven biopharmaceutical company headquartered in Japan",
+    "source": "Takeda press release, 2026",
+    "url": "https://www.takeda.com/newsroom/newsreleases/2026/global-csr-partner-selection-climate-resilient-health-systems/"
+   }
+  },
+  "UCB": {
+   "text": "Belgian drugmaker focused on immune, brain and nerve diseases. Known for Keppra.",
+   "source": "UCB 2025 results",
+   "url": "https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf",
+   "quote": "severe diseases of the immune system or of the central nervous system",
+   "known": {
+    "drug": "Keppra",
+    "why": "Keppra was the first epilepsy drug of its kind, acting on a protein called SV2A.",
+    "source": "UCB researchers’ paper, 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23484603/",
+    "quote": "the first SV2A ligand for the treatment of epilepsy"
+   },
+   "calls": {
+    "words": "a global biopharmaceutical company",
+    "source": "UCB 2025 results",
+    "url": "https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf"
+   }
+  },
+  "Biogen": {
+   "text": "American biotech focused on multiple sclerosis, SMA and Alzheimer’s. Known for Spinraza.",
+   "source": "Biogen 2025 annual report",
+   "url": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013",
+   "quote": "We have a broad portfolio of medicines to treat MS, have introduced the first approved treatment for SMA, co-developed treatments to address a defining pathology of Alzheimer’s disease",
+   "known": {
+    "drug": "Spinraza",
+    "why": "Spinraza was the first drug for spinal muscular atrophy (SMA), a rare muscle-wasting disease.",
+    "source": "NIH",
+    "url": "https://www.ninds.nih.gov/about-ninds/what-we-do/impact/ninds-contributions-approved-therapies/nusinersen-spinrazar-spinal-muscular-atrophy-sma",
+    "quote": "is the first therapy approved for the treatment of SMA"
+   },
+   "calls": {
+    "words": "a leading biotechnology company",
+    "source": "Biogen press release, December 2026",
+    "url": "https://www.biospace.com/press-releases/biogen-marks-a-decade-of-innovation-in-spinal-muscular-atrophy-from-pioneering-spinraza-nusinersen-to-shaping-the-next-era-of-care"
+   }
+  },
+  "Merck": {
+   "text": "American drugmaker focused on cancer drugs, vaccines and animal health. Known for Mevacor.",
+   "source": "Merck 2025 results",
+   "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/02/4Q25-Merck-Earnings-Announcement.pdf",
+   "quote": "Reports Strength in Oncology and Animal Health",
+   "known": {
+    "drug": "Mevacor",
+    "why": "Mevacor was the first statin, the drugs that lower cholesterol.",
+    "source": "Statin history paper, 2011",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3345145/",
+    "quote": "LOVASTATIN – THE FIRST STATIN"
+   },
+   "calls": {
+    "words": "the premier research-intensive biopharmaceutical company",
+    "source": "Merck 2025 results",
+    "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/02/4Q25-Merck-Earnings-Announcement.pdf"
+   }
+  },
+  "AstraZeneca": {
+   "text": "British drugmaker focused on cancer, rare diseases and heart drugs. Known for Prilosec.",
+   "source": "AstraZeneca 2025 results",
+   "url": "https://mb.cision.com/Public/309/4305098/80ce8f98cc37eca1.pdf",
+   "quote": "Oncology, Rare Diseases, and BioPharmaceuticals, including Cardiovascular, Renal & Metabolism, and Respiratory & Immunology",
+   "known": {
+    "drug": "Prilosec",
+    "why": "Prilosec was the first proton pump inhibitor, a stronger kind of acid reducer.",
+    "source": "Acid reducer review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13549131/",
+    "quote": "Omeprazole, the first PPI implemented into clinical practice"
+   },
+   "calls": {
+    "words": "a global, science-led biopharmaceutical company",
+    "source": "AstraZeneca press release",
+    "url": "https://mb.cision.com/Public/309/4305098/80ce8f98cc37eca1.pdf"
+   }
+  },
+  "Sanofi": {
+   "text": "French drugmaker focused on immune diseases, vaccines and rare diseases. Known for Lantus.",
+   "source": "Sanofi strategy update, 2026",
+   "url": "https://www.sanofi.com/assets/dotcom/content-app/events/investor-presentation/2026/2026-year-end-strategy-update-call/Sanofi-year-end-strategy-update-9-dec-2026.pdf",
+   "quote": "Core areas of focus: Immunology, Rare diseases, Vaccines",
+   "known": {
+    "drug": "Lantus",
+    "why": "Lantus was the first long-acting insulin taken once a day.",
+    "source": "Insulin glargine review, 2014",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4045187/",
+    "quote": "Insulin glargine was the first once-daily, long-acting insulin analog"
+   },
+   "calls": {
+    "words": "an R&D driven, AI-powered biopharma company",
+    "source": "Sanofi website",
+    "url": "https://www.sanofi.com/en/about-us"
+   }
+  },
+  "Roche/Genentech": {
+   "text": "Swiss drugmaker focused on brain, eye and cancer drugs, plus medical tests. Known for Herceptin.",
+   "source": "Roche website",
+   "url": "https://www.roche.com/about",
+   "quote": "Across its Diagnostics and Pharmaceutical divisions, Roche focused on areas including oncology, neurology, cardiovascular and metabolic diseases, ophthalmology",
+   "known": {
+    "drug": "Herceptin",
+    "why": "Herceptin, from its US arm Genentech, was the first drug for HER2-positive breast cancer.",
+    "source": "HER2 drug review, 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10610116/",
+    "quote": "Since the approval of the first HER2 inhibitor, trastuzumab, in 1998"
+   },
+   "calls": {
+    "words": "a healthcare company uniquely placed to prevent, stop and cure diseases",
+    "source": "Roche press release, September 2026",
+    "url": "https://www.roche.com/media/releases/med-cor-2026-09-22"
+   }
+  },
+  "Gilead": {
+   "text": "American drugmaker focused on HIV, hepatitis and cancer. Known for Atripla.",
+   "source": "Gilead 2025 results",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results",
+   "quote": "including HIV, viral hepatitis, COVID-19, cancer and inflammation",
+   "known": {
+    "drug": "Atripla",
+    "why": "Atripla was the first complete HIV treatment in one daily pill.",
+    "source": "Gilead press release, 2006",
+    "url": "https://www.gilead.com/news/news-details/2006/us-food-and-drug-administration-fda-approves-atriplatm-efavirenz-600-mg-emtricitabine-200-mg-tenofovir-disoproxil-fumarate-300-mg-the-first-once-daily-single-tablet-regimen-for-adults-with-h",
+    "quote": "The First Once-Daily Single Tablet Regimen for Adults with HIV-1 Infection"
+   },
+   "calls": {
+    "words": "a biopharmaceutical company",
+    "source": "Gilead 2025 results",
+    "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results"
+   }
+  },
+  "Regeneron": {
+   "text": "American biotech focused on eye diseases, immune diseases and cancer. Known for Dupixent.",
+   "source": "Regeneron 2025 results",
+   "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-fourth-quarter-and-full-year-2025-financial",
+   "quote": "eye diseases, allergic and inflammatory diseases, cancer",
+   "known": {
+    "drug": "Dupixent",
+    "why": "Dupixent, shared with Sanofi, was the first biologic for eczema.",
+    "source": "Eczema biologics review, 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8439107/",
+    "quote": "Dupilumab was the first biologic for the treatment of AD"
+   },
+   "calls": {
+    "words": "a leading biotechnology company",
+    "source": "Regeneron 2025 results",
+    "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-fourth-quarter-and-full-year-2025-financial"
+   }
+  },
+  "GSK": {
+   "text": "British drugmaker focused on HIV, lung drugs and vaccines. Known for AZT.",
+   "source": "GSK 2025 results",
+   "url": "https://www.investegate.co.uk/announcement/rns/gsk--gsk/final-results/9406766",
+   "quote": "Respiratory, Immunology & Inflammation (RI&I), Oncology and HIV",
+   "known": {
+    "drug": "AZT",
+    "why": "AZT, from its forerunner Burroughs Wellcome, was the first HIV drug.",
+    "source": "NIH",
+    "url": "https://www.niaid.nih.gov/diseases-conditions/antiretroviral-drug-development",
+    "quote": "AZT: The First Drug to Treat HIV Infection"
+   },
+   "calls": {
+    "words": "a global biopharma company",
+    "source": "GSK 2025 results",
+    "url": "https://www.investegate.co.uk/announcement/rns/gsk--gsk/final-results/9406766"
+   }
+  },
+  "Novo Nordisk": {
+   "text": "Danish drugmaker focused on diabetes, obesity and rare diseases. Known for insulin.",
+   "source": "Novo Nordisk 2025 annual report",
+   "url": "https://annualreport.novonordisk.com/2025/_assets/downloads/novo-nordisk-annual-report-2025.pdf",
+   "quote": "obesity, diabetes and rare diseases",
+   "known": {
+    "drug": "insulin",
+    "why": "It has made insulin since 1923 and launched the first insulin pen.",
+    "source": "Novo Nordisk history",
+    "url": "https://www.novonordisk.com/about/our-heritage.html",
+    "quote": "launched as the first insulin pen device"
+   },
+   "calls": {
+    "words": "a leading global healthcare company",
+    "source": "Novo Nordisk 2025 annual report",
+    "url": "https://annualreport.novonordisk.com/2025/_assets/downloads/novo-nordisk-annual-report-2025.pdf"
+   }
+  },
+  "Sun Pharma": {
+   "text": "Indian drugmaker focused on generics, skin drugs and eye drugs.",
+   "source": "Sun Pharma FY26 annual report",
+   "url": "https://sunpharma.com/wp-content/uploads/2026/07/Chairman-MDs-Message-and-Management-Discussion-Analysis.pdf",
+   "quote": "particularly in dermatology, ophthalmology and onco-dermatology",
+   "calls": {
+    "words": "a global pharmaceutical company",
+    "source": "Sun Pharma 2026 annual report",
+    "url": "https://sunpharma.com/wp-content/uploads/2026/07/Chairman-MDs-Message-and-Management-Discussion-Analysis.pdf"
+   }
+  },
+  "Bausch Health": {
+   "text": "Canadian drugmaker focused on gut, liver and skin drugs. It controls Bausch + Lomb.",
+   "source": "Bausch Health press release, 2026",
+   "url": "https://www.prnewswire.com/news-releases/bausch-health-announces-third-quarter-2026-results-raises-guidance-302922662.html",
+   "quote": "primarily in gastroenterology, hepatology, neuroscience, dermatology",
+   "calls": {
+    "words": "a global, diversified pharmaceutical company",
+    "source": "Bausch Health press release, 2026",
+    "url": "https://www.prnewswire.com/news-releases/bausch-health-announces-third-quarter-2026-results-raises-guidance-302922662.html"
+   }
+  },
+  "Vertex": {
+   "text": "American biotech focused on cystic fibrosis, sickle cell disease and pain. Known for Kalydeco.",
+   "source": "Vertex press release, 2026",
+   "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results",
+   "quote": "continued performance of cystic fibrosis (CF) therapies",
+   "known": {
+    "drug": "Kalydeco",
+    "why": "Kalydeco was the first drug to treat the cause of cystic fibrosis, not just the symptoms.",
+    "source": "Kalydeco review, 2013",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3770629/",
+    "quote": "is the first available treatment to address directly the underlying genetic defect"
+   },
+   "calls": {
+    "words": "a global biotechnology company",
+    "source": "Vertex press release, November 2026",
+    "url": "https://www.biospace.com/press-releases/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-biologics-license-application-for-povetacicept-in-iga-nephropathy"
+   }
+  },
+  "Vanda": {
+   "text": "American drugmaker focused on schizophrenia, bipolar disorder and sleep. Known for Hetlioz.",
+   "source": "Vanda 2025 results",
+   "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results-302685633.html",
+   "quote": "reflecting accelerating growth in schizophrenia and bipolar I disorder",
+   "known": {
+    "drug": "Hetlioz",
+    "why": "Hetlioz was the first drug for Non-24, a body clock disorder common in blind people.",
+    "source": "Vanda press release, 2014",
+    "url": "https://www.prnewswire.com/news-releases/fda-approves-hetlioz-tasimelteon-for-the-treatment-of-non-24-hour-sleep-wake-disorder-242961891.html",
+    "quote": "is the first FDA approved medication for Non-24"
+   },
+   "calls": {
+    "words": "a leading global biopharmaceutical company",
+    "source": "Vanda 2025 results",
+    "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results-302685633.html"
+   }
+  },
+  "Alumis": {
+   "text": "American drugmaker focused on psoriasis and other immune diseases.",
+   "source": "Alumis press release, 2026",
+   "url": "https://investors.alumis.com/news-releases/news-release-details/alumis-announces-us-nda-submission-envudeucitinib-moderate",
+   "quote": "developing next-generation targeted therapies for patients with immune-mediated",
+   "calls": {
+    "words": "a late-stage biopharma company",
+    "source": "Alumis press release, 2026",
+    "url": "https://investors.alumis.com/news-releases/news-release-details/alumis-announces-us-nda-submission-envudeucitinib-moderate"
+   }
+  },
+  "Oruka": {
+   "text": "American biotech focused on psoriasis and other long-term skin diseases.",
+   "source": "Oruka press release, 2026",
+   "url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-announces-positive-week-16-results-orka-001",
+   "quote": "designed to set a new standard for the treatment of chronic skin diseases",
+   "calls": {
+    "words": "a clinical-stage biotechnology company",
+    "source": "Oruka press release, 2026",
+    "url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-announces-positive-week-16-results-orka-001"
+   }
+  },
+  "Abivax": {
+   "text": "French biotech focused on ulcerative colitis and Crohn’s disease.",
+   "source": "Abivax press release, 2026",
+   "url": "https://ir.abivax.com/news-releases/news-release-details/abivax-submits-new-drug-application-us-fda-obefazimod-treatment",
+   "quote": "ulcerative colitis and is in Phase 2b development in Crohn’s disease",
+   "calls": {
+    "words": "a clinical-stage biotechnology company",
+    "source": "Abivax press release, 2026",
+    "url": "https://ir.abivax.com/news-releases/news-release-details/abivax-submits-new-drug-application-us-fda-obefazimod-treatment"
+   }
+  },
+  "Can-Fite": {
+   "text": "Israeli biotech focused on cancer, liver disease and psoriasis.",
+   "source": "Can-Fite press release, 2026",
+   "url": "https://ir.canfite.com/news-events/press-releases/detail/1134/can-fite-reports-q3-financials-clinical-progress",
+   "quote": "treatment of cancer, liver, and inflammatory disease",
+   "calls": {
+    "words": "a clinical-stage biotechnology company",
+    "source": "Can-Fite press release, 2026",
+    "url": "https://ir.canfite.com/news-events/press-releases/detail/1134/can-fite-reports-q3-financials-clinical-progress"
+   }
+  }
+ }
+}

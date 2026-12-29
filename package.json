@@ -1,0 +1,26 @@
+{
+  "name": "pharma-pipeline-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "weekly": "node scripts/weekly.mjs",
+    "news": "node scripts/news.mjs",
+    "refresh": "node scripts/refresh.mjs && node scripts/topics.mjs && node scripts/companies.mjs && node scripts/uses.mjs && node scripts/made.mjs && node scripts/biosimilars.mjs && node scripts/rivals.mjs && node scripts/names.mjs",
+    "ridge": "node scripts/ridge.mjs",
+    "check": "node scripts/check.mjs && node scripts/check-summaries.mjs && node scripts/check-revenue.mjs && node scripts/check-patents.mjs && node scripts/check-companies.mjs && node scripts/check-made.mjs && node scripts/check-apart.mjs && node scripts/check-about.mjs && node scripts/check-new.mjs && node scripts/check-rivals.mjs && node scripts/check-targets.mjs && node scripts/check-uses.mjs && node scripts/check-people.mjs && node scripts/check-also.mjs && node scripts/check-deals.mjs && tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}

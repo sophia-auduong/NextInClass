@@ -1,0 +1,360 @@
+{
+ "psoriasis": {
+  "drafted": "2026-12-23",
+  "reviewed": "2026-12-26",
+  "sections": [
+   {
+    "title": "Know before an interview",
+    "items": [
+     {
+      "text": "Most crowded: 9 of 15 biologics and newer pills act on IL-23 or IL-17.",
+      "cites": [
+       "crowding"
+      ],
+      "counts": [
+       {
+        "inds": [
+         "pso"
+        ],
+        "status": "Marketed",
+        "pathway": "IL-23/IL-17 axis",
+        "n": 9
+       },
+       {
+        "inds": [
+         "pso"
+        ],
+        "status": "Marketed",
+        "n": 15
+       }
+      ]
+     },
+     {
+      "text": "Tremfya (J&J): every 8 weeks. Skyrizi (AbbVie) and Ilumya (Sun Pharma): every 12 weeks.",
+      "cites": [
+       "skyrizi:pso.label",
+       "ilumya:pso.label",
+       "tremfya:pso.label"
+      ],
+      "counts": []
+     },
+     {
+      "text": "Icotyde (J&J), approved in March 2026, brings a daily pill to IL-23.",
+      "cites": [
+       "icotyde:pso.label"
+      ],
+      "counts": []
+     },
+     {
+      "text": "Clear or nearly clear at week 16: Icotyde (J&J) 68%, Sotyktu (Bristol Myers Squibb) 50%, placebo 11%.",
+      "cites": [
+       "icotyde:pso.efficacy",
+       "sotyktu:pso.label"
+      ],
+      "counts": []
+     }
+    ]
+   },
+   {
+    "title": "What a brand lead watches",
+    "items": [
+     {
+      "text": "Newer pills are the busy front: 3 marketed, 2 filed with the FDA.",
+      "cites": [
+       "crowding"
+      ],
+      "counts": [
+       {
+        "inds": [
+         "pso"
+        ],
+        "status": "Marketed",
+        "route": "Oral",
+        "n": 3
+       },
+       {
+        "inds": [
+         "pso"
+        ],
+        "status": "Filed",
+        "route": "Oral",
+        "n": 2
+       }
+      ]
+     },
+     {
+      "text": "Filed pills hit Sotyktu’s (Bristol Myers Squibb) target. Zasocitinib (Takeda) beat it head to head.",
+      "cites": [
+       "crowding",
+       "zasocitinib:pso.efficacy"
+      ],
+      "counts": [
+       {
+        "inds": [
+         "pso"
+        ],
+        "mechanism": "TYK2",
+        "n": 3,
+        "silent": true
+       }
+      ]
+     },
+     {
+      "text": "Boxed warnings: Siliq (Bausch Health) and all 4 TNF blockers.",
+      "cites": [
+       "siliq:pso.label",
+       "humira:pso.label",
+       "enbrel:pso.label",
+       "cimzia:pso.label",
+       "remicade:pso.label"
+      ],
+      "counts": [
+       {
+        "inds": [
+         "pso"
+        ],
+        "status": "Marketed",
+        "mechanism": "TNF-α",
+        "boxed": true,
+        "n": 4
+       },
+       {
+        "inds": [
+         "pso"
+        ],
+        "status": "Marketed",
+        "boxed": true,
+        "n": 5,
+        "silent": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Next 12 months",
+    "items": [
+     {
+      "text": "Q1 2027: FDA decision due on zasocitinib (Takeda).",
+      "cites": [
+       "zasocitinib:pso.catalyst"
+      ],
+      "counts": []
+     },
+     {
+      "text": "Q1 2027: early look at the second phase 3 trial of piclidenoson (Can-Fite).",
+      "cites": [
+       "piclidenoson:pso.catalyst"
+      ],
+      "counts": []
+     },
+     {
+      "text": "No date yet: whether the FDA accepts the filing for envudeucitinib (Alumis).",
+      "cites": [
+       "envudeucitinib:pso.catalyst"
+      ],
+      "counts": []
+     }
+    ]
+   }
+  ]
+ },
+ "ibd": {
+  "drafted": "2026-12-23",
+  "reviewed": "2026-12-26",
+  "sections": [
+   {
+    "title": "Know before an interview",
+    "items": [
+     {
+      "text": "Biologics and newer pills: 12 for colitis, 10 for Crohn’s, 8 for both.",
+      "cites": [
+       "crowding"
+      ],
+      "counts": [
+       {
+        "inds": [
+         "uc"
+        ],
+        "status": "Marketed",
+        "n": 12
+       },
+       {
+        "inds": [
+         "cd"
+        ],
+        "status": "Marketed",
+        "n": 10
+       },
+       {
+        "inds": [
+         "uc",
+         "cd"
+        ],
+        "status": "Marketed",
+        "all": true,
+        "n": 8
+       }
+      ]
+     },
+     {
+      "text": "Skyrizi (AbbVie), Tremfya (J&J) and Omvoh (Eli Lilly) share a target and compete in both diseases.",
+      "cites": [
+       "skyrizi:uc.label",
+       "tremfya:uc.label",
+       "omvoh:uc.label",
+       "skyrizi:cd.label",
+       "tremfya:cd.label",
+       "omvoh:cd.label"
+      ],
+      "counts": [
+       {
+        "inds": [
+         "uc",
+         "cd"
+        ],
+        "status": "Marketed",
+        "mechanism": "IL-23 p19",
+        "all": true,
+        "n": 3,
+        "silent": true
+       }
+      ]
+     },
+     {
+      "text": "Newer pills: 4 for ulcerative colitis, 1 for Crohn’s: Rinvoq (AbbVie).",
+      "cites": [
+       "crowding",
+       "rinvoq:cd.label"
+      ],
+      "counts": [
+       {
+        "inds": [
+         "uc"
+        ],
+        "status": "Marketed",
+        "route": "Oral",
+        "n": 4
+       },
+       {
+        "inds": [
+         "cd"
+        ],
+        "status": "Marketed",
+        "route": "Oral",
+        "n": 1
+       }
+      ]
+     },
+     {
+      "text": "Boxed warnings: Rinvoq (AbbVie), Xeljanz (Pfizer). None: Velsipity (Pfizer), Zeposia (Bristol Myers Squibb).",
+      "cites": [
+       "rinvoq:uc.label",
+       "xeljanz:uc.label",
+       "velsipity:uc.label",
+       "zeposia:uc.label"
+      ],
+      "counts": []
+     }
+    ]
+   },
+   {
+    "title": "What a brand lead watches",
+    "items": [
+     {
+      "text": "New class, TL1A: 3 drugs in phase 3 for both, none approved.",
+      "cites": [
+       "crowding"
+      ],
+      "counts": [
+       {
+        "inds": [
+         "uc",
+         "cd"
+        ],
+        "status": "Phase 3",
+        "mechanism": "TL1A",
+        "all": true,
+        "n": 3
+       },
+       {
+        "inds": [
+         "uc",
+         "cd"
+        ],
+        "status": "Marketed",
+        "mechanism": "TL1A",
+        "n": 0,
+        "silent": true
+       }
+      ]
+     },
+     {
+      "text": "Tulisokibart (Merck), high dose, phase 3: 25% in remission vs 8% on placebo.",
+      "cites": [
+       "tulisokibart:uc.efficacy"
+      ],
+      "counts": []
+     },
+     {
+      "text": "J&J is putting Tremfya and Simponi into one injection (JNJ-78934804).",
+      "cites": [
+       "jnj-78934804:uc.catalyst",
+       "tremfya:uc.label",
+       "simponi:uc.label"
+      ],
+      "counts": []
+     },
+     {
+      "text": "Lilly is testing Omvoh plus Zepbound in people with excess weight.",
+      "cites": [
+       "tirzepatide:uc.catalyst",
+       "omvoh:uc.label"
+      ],
+      "counts": []
+     }
+    ]
+   },
+   {
+    "title": "Next 12 months",
+    "items": [
+     {
+      "text": "Results are next for afimkibart (Roche/Genentech) in its longer colitis trial.",
+      "cites": [
+       "afimkibart:uc.catalyst"
+      ],
+      "counts": []
+     },
+     {
+      "text": "May 2027: main data complete in the Crohn’s trial of tulisokibart (Merck).",
+      "cites": [
+       "tulisokibart:cd.catalyst"
+      ],
+      "counts": []
+     },
+     {
+      "text": "Crohn’s results for obefazimod (Abivax) are expected in mid-2027.",
+      "cites": [
+       "obefazimod:cd.catalyst"
+      ],
+      "counts": []
+     },
+     {
+      "text": "Abivax filed obefazimod with the FDA in Dec 2026. No decision date yet.",
+      "cites": [
+       "obefazimod:uc.catalyst"
+      ],
+      "counts": []
+     },
+     {
+      "text": "Merck plans to file tulisokibart for ulcerative colitis. No date yet.",
+      "cites": [
+       "tulisokibart:uc.catalyst"
+      ],
+      "counts": []
+     }
+    ]
+   }
+  ]
+ }
+}

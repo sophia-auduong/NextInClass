@@ -1,0 +1,186 @@
+{
+ "reviewed": "2026-12-27",
+ "diseases": {
+  "Asthma": {
+   "names": [
+    "asthma",
+    "bronchial asthma"
+   ],
+   "us": {
+    "text": "27.1 million",
+    "who": "adults and children (2024)",
+    "source": "CDC, 2024",
+    "url": "https://www.cdc.gov/asthma-data/nhis/2024-current-asthma.html",
+    "quote": "Total 27,061,749"
+   },
+   "trend": {
+    "dir": "mixed",
+    "label": "Mixed",
+    "text": "Growing in adults from 2013 to 2021, but shrinking in children from 2010 to 2021.",
+    "source": "CDC study, 2024",
+    "url": "https://www.cdc.gov/pcd/issues/2024/24_0005.htm",
+    "quote": "increased significantly among adults from 2013 through 2021"
+   }
+  },
+  "Type 2 diabetes": {
+   "names": [
+    "type 2 diabetes",
+    "diabetes type 2",
+    "type ii diabetes",
+    "type 2 diabetes mellitus",
+    "diabetes mellitus, type 2",
+    "t2d",
+    "t2dm"
+   ],
+   "us": {
+    "text": "Over 40 million",
+    "who": "with any diabetes. About 90% to 95% of them have type 2.",
+    "source": "CDC",
+    "url": "https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html",
+    "quote": "More than 40 million Americans have diabetes (about 1 in 8)"
+   },
+   "trend": {
+    "dir": "up",
+    "label": "Growing",
+    "text": "The share of adults with any diabetes rose from 11.2% in 2001–2004 to 13.5% in 2021–2023.",
+    "source": "CDC diabetes report",
+    "url": "https://usdss.cdc.gov/diabetes/report.html",
+    "quote": "11.2% in 2001–2004 and 13.5% in 2021–2023"
+   }
+  },
+  "Obesity": {
+   "names": [
+    "obesity"
+   ],
+   "us": {
+    "text": "40.3% of adults",
+    "who": "about 2 in 5 (2021–2023)",
+    "source": "CDC, 2024",
+    "url": "https://www.cdc.gov/nchs/products/databriefs/db508.htm",
+    "quote": "the prevalence of obesity in adults was 40.3%"
+   },
+   "trend": {
+    "dir": "flat",
+    "label": "Steady",
+    "text": "Steady since 2013–2014, but severe obesity rose from 7.7% to 9.7% of adults.",
+    "source": "CDC, 2024",
+    "url": "https://www.cdc.gov/nchs/products/databriefs/db508.htm",
+    "quote": "the age-adjusted prevalence of obesity did not change significantly"
+   }
+  },
+  "COPD": {
+   "names": [
+    "copd",
+    "chronic obstructive pulmonary disease"
+   ],
+   "us": {
+    "text": "14.2 million",
+    "who": "adults (2021)",
+    "source": "CDC report, 2023",
+    "url": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm",
+    "quote": "6.5% (14.2 million) in 2021 had COPD"
+   },
+   "trend": {
+    "dir": "flat",
+    "label": "Steady",
+    "text": "Steady overall from 2011 to 2021, but growing in adults 75 and older.",
+    "source": "CDC report, 2023",
+    "url": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm",
+    "quote": "prevalence of COPD among adults remained stable overall"
+   }
+  },
+  "Migraine": {
+   "names": [
+    "migraine",
+    "migraines",
+    "migraine disorders"
+   ],
+   "us": {
+    "text": "12% to 15% of people",
+    "who": "across 11 US studies, and more common in women",
+    "source": "Headache review of studies, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38700185/",
+    "quote": "ranging from 11.7% to 14.7% overall"
+   },
+   "trend": {
+    "dir": "flat",
+    "label": "Steady",
+    "text": "About the same share of people for the past 30 years.",
+    "source": "Headache review of studies, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38700185/",
+    "quote": "has remained relatively consistent for the past 30 years"
+   }
+  },
+  "Eczema": {
+   "names": [
+    "eczema",
+    "atopic dermatitis",
+    "atopic eczema"
+   ],
+   "us": {
+    "text": "7.7% of adults",
+    "who": "and 12.7% of children (2024)",
+    "source": "CDC, 2026",
+    "url": "https://www.cdc.gov/nchs/products/databriefs/db545.htm",
+    "quote": "7.7% had eczema",
+    "also": {
+     "source": "CDC children’s report, 2026",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db546.htm",
+     "quote": "followed by diagnosed eczema (12.7%)"
+    }
+   },
+   "trend": {
+    "dir": "up",
+    "label": "Growing in children",
+    "text": "More common in children over the last several decades. No clear trend found for adults.",
+    "source": "CDC, 2026",
+    "url": "https://www.cdc.gov/nchs/products/databriefs/db546.htm",
+    "quote": "has increased over the last several decades"
+   }
+  },
+  "Rheumatoid arthritis": {
+   "names": [
+    "rheumatoid arthritis",
+    "ra",
+    "arthritis, rheumatoid"
+   ],
+   "us": {
+    "text": "About 1.3 million",
+    "who": "adults, from insurance records (2014)",
+    "source": "Rheumatology International study, 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28455559/",
+    "quote": "affecting a conservative estimate of 1.28-1.36 million adults"
+   },
+   "trend": {
+    "dir": "up",
+    "label": "Growing",
+    "text": "Appeared to become more common from 2004 to 2014, the newest data we found.",
+    "source": "Rheumatology International study, 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28455559/",
+    "quote": "appeared to increase during the period from 2004 to 2014"
+   }
+  },
+  "Breast cancer": {
+   "names": [
+    "breast cancer",
+    "breast neoplasms",
+    "female breast cancer"
+   ],
+   "us": {
+    "text": "4.2 million",
+    "who": "women who have it or have had it (2023)",
+    "source": "National Cancer Institute",
+    "url": "https://seer.cancer.gov/statfacts/html/breast.html",
+    "quote": "an estimated 4,238,585 women living with female breast cancer"
+   },
+   "trend": {
+    "dir": "up",
+    "label": "Growing",
+    "text": "The rate of new cases rose about 0.7% a year from 2014 to 2023. Death rates are falling.",
+    "source": "National Cancer Institute",
+    "url": "https://seer.cancer.gov/statfacts/html/breast.html",
+    "quote": "have been rising on average 0.7% each year over 2014–2023"
+   }
+  }
+ }
+}

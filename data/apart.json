@@ -1,0 +1,1013 @@
+{
+ "reviewed": "2026-12-26",
+ "drugs": {
+  "skyrizi": {
+   "line": "Beat Stelara (J&J) in head-to-head trials in both psoriasis and Crohn’s disease.",
+   "how": "It attaches to p19, a part of IL-23. Stelara (J&J) attaches to p40, a part that IL-23 shares with IL-12.",
+   "limit": "Not unique: Tremfya (J&J), Ilumya (Sun Pharma) and Omvoh (Eli Lilly) block the same target.",
+   "cites": [
+    {
+     "label": "skyrizi",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "stelara",
+     "part": "mech",
+     "quote": "p40 protein subunit used by both the IL-12 and IL-23 cytokines"
+    },
+    {
+     "label": "tremfya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "ilumya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "omvoh",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "source": "Lancet, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30097359/",
+     "quote": "p<0·0001 vs placebo and ustekinumab"
+    },
+    {
+     "source": "New England Journal of Medicine, 2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39018531/",
+     "quote": "superior with respect to endoscopic remission at week 48"
+    }
+   ]
+  },
+  "tremfya": {
+   "line": "In bowel disease, patients can start with injections. For colitis, Skyrizi (AbbVie) starts by IV.",
+   "how": "It attaches to p19, a part of IL-23. Stelara (J&J) attaches to p40, a part that IL-23 shares with IL-12.",
+   "limit": "Not unique: Skyrizi (AbbVie), Ilumya (Sun Pharma) and Omvoh (Eli Lilly) block the same target.",
+   "cites": [
+    {
+     "label": "tremfya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "stelara",
+     "part": "mech",
+     "quote": "p40 protein subunit used by both the IL-12 and IL-23 cytokines"
+    },
+    {
+     "label": "skyrizi",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "ilumya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "omvoh",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "tremfya",
+     "part": "dose",
+     "quote": "or 400 mg administered by subcutaneous injection at Week 0, Week 4, and Week 8"
+    },
+    {
+     "label": "skyrizi",
+     "part": "dose",
+     "quote": "Induction: 1,200 mg administered by intravenous infusion over at least two hours"
+    }
+   ]
+  },
+  "ilumya": {
+   "line": "Only a healthcare provider can give it, so patients can’t inject it at home.",
+   "how": "It attaches to p19, a part of IL-23. Stelara (J&J) attaches to p40, a part that IL-23 shares with IL-12.",
+   "limit": "Same target as Skyrizi (AbbVie) and Tremfya (J&J), which are also approved for bowel disease.",
+   "cites": [
+    {
+     "label": "ilumya",
+     "part": "dose",
+     "quote": "should only be administered by a healthcare provider"
+    },
+    {
+     "label": "ilumya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "stelara",
+     "part": "mech",
+     "quote": "p40 protein subunit used by both the IL-12 and IL-23 cytokines"
+    },
+    {
+     "label": "skyrizi",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "tremfya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    }
+   ]
+  },
+  "omvoh": {
+   "line": "Approved for bowel disease only. Skyrizi (AbbVie) and Tremfya (J&J) also treat psoriasis.",
+   "how": "It attaches to p19, a part of IL-23. Stelara (J&J) attaches to p40, a part that IL-23 shares with IL-12.",
+   "limit": "Same target as Skyrizi (AbbVie), Tremfya (J&J) and Ilumya (Sun Pharma).",
+   "cites": [
+    {
+     "label": "omvoh",
+     "part": "use",
+     "quote": "moderately to severely active Crohn's disease in adults"
+    },
+    {
+     "label": "skyrizi",
+     "part": "use",
+     "quote": "moderate-to-severe plaque psoriasis"
+    },
+    {
+     "label": "tremfya",
+     "part": "use",
+     "quote": "moderate-to-severe plaque psoriasis"
+    },
+    {
+     "label": "omvoh",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "stelara",
+     "part": "mech",
+     "quote": "p40 protein subunit used by both the IL-12 and IL-23 cytokines"
+    },
+    {
+     "label": "ilumya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    }
+   ]
+  },
+  "icotyde": {
+   "line": "A pill for the IL-23 pathway. Skyrizi (AbbVie) and Tremfya (J&J) are given by injection or IV.",
+   "how": "It’s a small chain of amino acids that blocks the IL-23 receptor. Skyrizi (AbbVie) blocks IL-23 itself.",
+   "limit": "It matched but didn’t beat Stelara (J&J), an injection, in a head-to-head trial. No full paper yet.",
+   "cites": [
+    {
+     "label": "icotyde",
+     "part": "mech",
+     "quote": "a peptide that selectively binds to the IL-23 receptor"
+    },
+    {
+     "label": "skyrizi",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "source": "American Journal of Clinical Dermatology, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41817926/",
+     "quote": "first-in-class, orally administered macrocyclic peptide"
+    },
+    {
+     "label": "tremfya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "source": "HCPLive, November 2026",
+     "url": "https://www.hcplive.com/view/iconic-ascend-icotrokinra-tops-placebo-matches-ustekinumab-psoriasis",
+     "quote": "noninferior to ustekinumab at week 28, with numerically higher clearance rates, but statistical superiority was not demonstrated"
+    }
+   ]
+  },
+  "stelara": {
+   "line": "Blocks two signals, IL-12 and IL-23. Newer drugs such as Skyrizi (AbbVie) block only IL-23.",
+   "how": "It attaches to p40, a part both signals share. Skyrizi (AbbVie) attaches to p19, a part of IL-23.",
+   "limit": "Biosimilars are already on sale, so it competes on price too.",
+   "cites": [
+    {
+     "label": "stelara",
+     "part": "mech",
+     "quote": "p40 protein subunit used by both the IL-12 and IL-23 cytokines"
+    },
+    {
+     "label": "skyrizi",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    }
+   ]
+  },
+  "cosentyx": {
+   "line": "Approved for more diseases than Taltz (Eli Lilly), such as hidradenitis suppurativa.",
+   "how": "It blocks one signal, IL-17A, which calms inflammation. Bimzelx (UCB) blocks IL-17A and IL-17F.",
+   "limit": "Bimzelx (UCB), Skyrizi (AbbVie) and Tremfya (J&J) have each beaten it on clear or nearly clear skin.",
+   "cites": [
+    {
+     "label": "cosentyx",
+     "part": "mech",
+     "quote": "selectively binds to the interleukin-17A (IL-17A) cytokine"
+    },
+    {
+     "label": "bimzelx",
+     "part": "mech",
+     "quote": "interleukin 17F (IL-17F)"
+    },
+    {
+     "label": "taltz",
+     "part": "mech",
+     "quote": "interleukin"
+    },
+    {
+     "label": "cosentyx",
+     "part": "use",
+     "quote": "hidradenitis suppurativa"
+    },
+    {
+     "label": "taltz",
+     "part": "use",
+     "not": "hidradenitis"
+    },
+    {
+     "source": "New England Journal of Medicine, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33891380/",
+     "quote": "bimekizumab was shown to be noninferior and superior to secukinumab"
+    },
+    {
+     "source": "British Journal of Dermatology, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32594522/",
+     "quote": "superior to secukinumab at week 52"
+    },
+    {
+     "source": "Lancet, 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31402114/",
+     "quote": "Guselkumab showed superior long-term efficacy based on PASI 90 at week 48"
+    }
+   ]
+  },
+  "taltz": {
+   "line": "Blocks one signal, IL-17A. Bimzelx (UCB) blocks IL-17A and IL-17F.",
+   "how": "It attaches to IL-17A so it can’t reach its receptor, which calms inflammation.",
+   "limit": "Not unique: Cosentyx (Novartis) blocks the same target.",
+   "cites": [
+    {
+     "label": "taltz",
+     "part": "mech",
+     "quote": "selectively binds with the interleukin 17A (IL-17A) cytokine"
+    },
+    {
+     "label": "bimzelx",
+     "part": "mech",
+     "quote": "interleukin 17F (IL-17F)"
+    },
+    {
+     "label": "cosentyx",
+     "part": "mech",
+     "quote": "interleukin"
+    }
+   ]
+  },
+  "bimzelx": {
+   "line": "Beat Cosentyx (Novartis) head to head: 62% had fully clear skin at week 16, against 49%.",
+   "how": "It blocks two signals, IL-17A and IL-17F. Cosentyx (Novartis) and Taltz (Eli Lilly) block only IL-17A.",
+   "limit": "It caused more thrush, a yeast infection of the mouth: 19%, against 3% on Cosentyx (Novartis).",
+   "cites": [
+    {
+     "label": "bimzelx",
+     "part": "mech",
+     "quote": "interleukin 17F (IL-17F)"
+    },
+    {
+     "label": "cosentyx",
+     "part": "mech",
+     "quote": "selectively binds to the interleukin-17A (IL-17A) cytokine"
+    },
+    {
+     "label": "taltz",
+     "part": "mech",
+     "quote": "selectively binds with the interleukin 17A (IL-17A) cytokine"
+    },
+    {
+     "source": "New England Journal of Medicine, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33891380/",
+     "quote": "230 patients (61.7%) in the bimekizumab group and 181 (48.9%) in the secukinumab group"
+    },
+    {
+     "source": "New England Journal of Medicine, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33891380/",
+     "quote": "Oral candidiasis occurred more often with bimekizumab (72 patients, 19.3%) than with secukinumab (11 patients, 3.0%)"
+    }
+   ]
+  },
+  "siliq": {
+   "line": "Blocks the IL-17 receptor, so it stops several IL-17 signals. Cosentyx (Novartis) stops one.",
+   "how": "The receptor is where the signals land. Blocking it shuts out IL-17A, F, C and IL-25.",
+   "limit": "Boxed warning: suicidal thoughts and behavior.",
+   "cites": [
+    {
+     "label": "siliq",
+     "part": "mech",
+     "quote": "inhibits its interactions with cytokines IL-17A, IL-17F, IL-17C, IL-17A/F heterodimer, and IL-25"
+    },
+    {
+     "label": "cosentyx",
+     "part": "mech",
+     "quote": "selectively binds to the interleukin-17A (IL-17A) cytokine"
+    },
+    {
+     "label": "siliq",
+     "part": "box",
+     "quote": "SUICIDAL IDEATION AND BEHAVIOR"
+    }
+   ]
+  },
+  "sotyktu": {
+   "line": "No boxed warning, unlike the JAK pills Rinvoq (AbbVie) and Xeljanz (Pfizer).",
+   "how": "It blocks TYK2, one member of the JAK family, by binding its control region.",
+   "limit": "Icotyde (J&J) and zasocitinib (Takeda), both pills, have beaten it in head-to-head trials.",
+   "cites": [
+    {
+     "label": "sotyktu",
+     "part": "box",
+     "quote": null
+    },
+    {
+     "label": "rinvoq",
+     "part": "box",
+     "quote": "SERIOUS INFECTIONS"
+    },
+    {
+     "label": "xeljanz",
+     "part": "box",
+     "quote": "SERIOUS INFECTIONS"
+    },
+    {
+     "label": "sotyktu",
+     "part": "mech",
+     "quote": "binds to the regulatory domain of TYK2"
+    },
+    {
+     "source": "Takeda, September 2026",
+     "url": "https://www.takeda.com/newsroom/newsreleases/2026/zasocitinib-superior-efficacy/",
+     "quote": "statistical superiority to deucravacitinib"
+    },
+    {
+     "label": "icotyde",
+     "part": "study",
+     "quote": "Difference from Deucravacitinib"
+    }
+   ]
+  },
+  "otezla": {
+   "line": "The only drug here that blocks PDE4, an enzyme inside cells.",
+   "how": "Blocking PDE4 raises a messenger called cAMP inside cells.",
+   "limit": "The label says exactly how it helps isn’t well defined.",
+   "cites": [
+    {
+     "label": "otezla",
+     "part": "mech",
+     "quote": "PDE4 inhibition results in increased intracellular cAMP levels"
+    },
+    {
+     "label": "otezla",
+     "part": "mech",
+     "quote": "is not well defined"
+    }
+   ]
+  },
+  "humira": {
+   "line": "Blocks TNF-α only. Enbrel (Amgen) also binds a related signal, TNF-β.",
+   "how": "It attaches to TNF-α so it can’t reach its receptors, which calms inflammation.",
+   "limit": "Biosimilars are already on sale, so it competes on price too.",
+   "cites": [
+    {
+     "label": "humira",
+     "part": "mech",
+     "quote": "does not bind or inactivate lymphotoxin (TNF-beta)"
+    },
+    {
+     "label": "enbrel",
+     "part": "mech",
+     "quote": "inhibits binding of TNF-α and TNF-β"
+    }
+   ]
+  },
+  "remicade": {
+   "line": "Given only by IV. Humira (AbbVie) is an injection.",
+   "how": "It attaches to TNF-α, both loose in the blood and on cells, and blocks it.",
+   "limit": "Same target as Humira (AbbVie), Simponi (J&J), Cimzia (UCB) and Enbrel (Amgen).",
+   "cites": [
+    {
+     "label": "remicade",
+     "part": "dose",
+     "quote": "intravenous"
+    },
+    {
+     "label": "humira",
+     "part": "dose",
+     "quote": "subcutaneous"
+    },
+    {
+     "label": "remicade",
+     "part": "mech",
+     "quote": "soluble and transmembrane forms of TNFα"
+    },
+    {
+     "label": "simponi",
+     "part": "mech",
+     "quote": "TNF"
+    },
+    {
+     "label": "enbrel",
+     "part": "mech",
+     "quote": "TNF"
+    },
+    {
+     "label": "cimzia",
+     "part": "mech",
+     "quote": "TNF"
+    }
+   ]
+  },
+  "simponi": {
+   "line": "Injected every 4 weeks for colitis. Humira (AbbVie) is every other week.",
+   "how": "It attaches to TNF-α, both loose in the blood and on cells, and blocks it.",
+   "limit": "Same target as Humira (AbbVie) and Remicade (J&J).",
+   "cites": [
+    {
+     "label": "simponi",
+     "part": "dose",
+     "quote": "every 4 weeks thereafter"
+    },
+    {
+     "label": "humira",
+     "part": "dose",
+     "quote": "every other week"
+    },
+    {
+     "label": "simponi",
+     "part": "mech",
+     "quote": "soluble and transmembrane bioactive forms of human TNFα"
+    },
+    {
+     "label": "remicade",
+     "part": "mech",
+     "quote": "TNF"
+    }
+   ]
+  },
+  "enbrel": {
+   "line": "Made from a TNF receptor, not an antibody. It also binds TNF-β, which Humira (AbbVie) doesn’t.",
+   "how": "It acts as a decoy: TNF sticks to the drug instead of to cells.",
+   "limit": "Being built differently isn’t proof of a better result.",
+   "cites": [
+    {
+     "label": "enbrel",
+     "part": "mech",
+     "quote": "dimeric soluble form of the p75 TNF receptor"
+    },
+    {
+     "label": "enbrel",
+     "part": "mech",
+     "quote": "inhibits binding of TNF-α and TNF-β"
+    },
+    {
+     "label": "humira",
+     "part": "mech",
+     "quote": "does not bind or inactivate lymphotoxin (TNF-beta)"
+    }
+   ]
+  },
+  "cimzia": {
+   "line": "Only a piece of an antibody, without the tail (Fc) that Humira (AbbVie) has.",
+   "how": "The Fc tail can trigger other immune attacks on cells. Without it, Cimzia didn’t in lab tests.",
+   "limit": "That is a lab finding, not proof of a better result for patients.",
+   "cites": [
+    {
+     "label": "cimzia",
+     "part": "mech",
+     "quote": "does not contain a fragment crystallizable (Fc) region"
+    },
+    {
+     "label": "humira",
+     "part": "desc",
+     "quote": "recombinant human IgG1 monoclonal antibody"
+    }
+   ]
+  },
+  "entyvio": {
+   "line": "Targets immune cells heading for the gut. Tysabri (Biogen) blocks a wider group of cells.",
+   "how": "It blocks one homing signal, α4β7. Tysabri (Biogen) blocks α4β7 and α4β1.",
+   "limit": "In colitis it beat Humira (AbbVie) on remission, but not on remission without steroids.",
+   "cites": [
+    {
+     "label": "entyvio",
+     "part": "mech",
+     "quote": "does not bind to or inhibit function of the α4β1"
+    },
+    {
+     "label": "tysabri",
+     "part": "mech",
+     "quote": "α4-subunit of α4β1 and α4β7 integrins"
+    },
+    {
+     "source": "New England Journal of Medicine, 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31553834/",
+     "quote": "vedolizumab was superior to adalimumab with respect to achievement of clinical remission and endoscopic improvement, but not corticosteroid-free clinical remission"
+    }
+   ]
+  },
+  "tysabri": {
+   "line": "Blocks two homing signals on immune cells. Entyvio (Takeda) blocks only the gut one.",
+   "how": "It blocks α4β1 and α4β7, so it also treats multiple sclerosis.",
+   "limit": "Boxed warning: a rare, serious brain infection called PML.",
+   "cites": [
+    {
+     "label": "tysabri",
+     "part": "mech",
+     "quote": "α4-subunit of α4β1 and α4β7 integrins"
+    },
+    {
+     "label": "entyvio",
+     "part": "mech",
+     "quote": "does not bind to or inhibit function of the α4β1"
+    },
+    {
+     "label": "tysabri",
+     "part": "use",
+     "quote": "Multiple Sclerosis"
+    },
+    {
+     "label": "tysabri",
+     "part": "box",
+     "quote": "PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY"
+    }
+   ]
+  },
+  "rinvoq": {
+   "line": "The only newer pill approved for Crohn’s. Xeljanz (Pfizer) covers colitis but not Crohn’s.",
+   "how": "It blocks JAK enzymes inside cells, which many immune signals rely on.",
+   "limit": "Boxed warning: serious infections, cancer, heart problems and blood clots.",
+   "cites": [
+    {
+     "label": "rinvoq",
+     "part": "use",
+     "quote": "Crohn"
+    },
+    {
+     "label": "xeljanz",
+     "part": "use",
+     "not": "Crohn"
+    },
+    {
+     "label": "rinvoq",
+     "part": "mech",
+     "quote": "is a Janus kinase (JAK) inhibitor"
+    },
+    {
+     "label": "rinvoq",
+     "part": "box",
+     "quote": "THROMBOSIS"
+    }
+   ]
+  },
+  "xeljanz": {
+   "line": "A JAK pill for colitis but not Crohn’s. Rinvoq (AbbVie) covers both.",
+   "how": "It blocks JAK enzymes inside cells, which many immune signals rely on.",
+   "limit": "Boxed warning: serious infections, cancer, heart problems and blood clots.",
+   "cites": [
+    {
+     "label": "xeljanz",
+     "part": "use",
+     "quote": "ulcerative colitis"
+    },
+    {
+     "label": "xeljanz",
+     "part": "use",
+     "not": "Crohn"
+    },
+    {
+     "label": "rinvoq",
+     "part": "use",
+     "quote": "Crohn"
+    },
+    {
+     "label": "xeljanz",
+     "part": "mech",
+     "quote": "is a Janus kinase (JAK) inhibitor"
+    },
+    {
+     "label": "xeljanz",
+     "part": "box",
+     "quote": "THROMBOSIS"
+    }
+   ]
+  },
+  "velsipity": {
+   "line": "One dose from day one. Zeposia (Bristol Myers Squibb) has to be built up at the start.",
+   "how": "It keeps some immune cells inside the lymph nodes, so fewer may reach the gut.",
+   "limit": "Same type of drug as Zeposia (Bristol Myers Squibb), and the label says its exact effect is unknown.",
+   "cites": [
+    {
+     "label": "velsipity",
+     "part": "dose",
+     "quote": "The recommended dosage is 2 mg orally once daily"
+    },
+    {
+     "label": "zeposia",
+     "part": "dose",
+     "quote": "Titration is required for treatment initiation"
+    },
+    {
+     "label": "velsipity",
+     "part": "mech",
+     "quote": "reducing the number of lymphocytes in peripheral blood"
+    }
+   ]
+  },
+  "zeposia": {
+   "line": "Also approved for multiple sclerosis. Velsipity (Pfizer) is for colitis only.",
+   "how": "It keeps some immune cells inside the lymph nodes, so fewer may reach the gut.",
+   "limit": "The dose has to be built up at the start. Velsipity (Pfizer) doesn’t need that.",
+   "cites": [
+    {
+     "label": "zeposia",
+     "part": "use",
+     "quote": "relapsing forms of multiple sclerosis"
+    },
+    {
+     "label": "velsipity",
+     "part": "use",
+     "quote": "moderately to severely active ulcerative colitis (UC) in adults"
+    },
+    {
+     "label": "zeposia",
+     "part": "dose",
+     "quote": "Titration is required for treatment initiation"
+    },
+    {
+     "label": "zeposia",
+     "part": "mech",
+     "quote": "reducing the number of lymphocytes in peripheral blood"
+    }
+   ]
+  },
+  "zasocitinib": {
+   "line": "Beat Sotyktu (Bristol Myers Squibb), a pill with the same target, on clear skin head to head.",
+   "how": "In lab tests it blocked TYK2 for a full day with no effect on JAK1, 2 or 3.",
+   "limit": "That trial was shown at a meeting, not published in a journal. It hasn’t been tested against Icotyde (J&J).",
+   "cites": [
+    {
+     "source": "Journal of Investigative Dermatology, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40441292/",
+     "quote": "maintaining >90% daily inhibition, with no Jak1/2/3 inhibition"
+    },
+    {
+     "label": "sotyktu",
+     "part": "mech",
+     "quote": "inhibitor of tyrosine kinase 2"
+    },
+    {
+     "source": "Takeda, September 2026",
+     "url": "https://www.takeda.com/newsroom/newsreleases/2026/zasocitinib-superior-efficacy/",
+     "quote": "statistical superiority to deucravacitinib"
+    }
+   ]
+  },
+  "envudeucitinib": {
+   "line": "Designed to block TYK2 as fully as possible, but taken twice a day. Sotyktu (Bristol Myers Squibb) is once.",
+   "how": "TYK2 passes along several immune signals. This pill switches it off.",
+   "limit": "Not tested against Sotyktu (Bristol Myers Squibb), which has the same target. Zasocitinib (Takeda) was, and won.",
+   "cites": [
+    {
+     "source": "Clinical and Translational Science, 2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39604226/",
+     "quote": "maximally inhibited TYK2-dependent pathways"
+    },
+    {
+     "label": "sotyktu",
+     "part": "dose",
+     "quote": "once daily"
+    },
+    {
+     "source": "Lancet, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43098154/",
+     "quote": "oral envudeucitinib 40 mg twice daily"
+    },
+    {
+     "source": "Takeda, September 2026",
+     "url": "https://www.takeda.com/newsroom/newsreleases/2026/zasocitinib-superior-efficacy/",
+     "quote": "statistical superiority to deucravacitinib"
+    }
+   ]
+  },
+  "orka-001": {
+   "line": "Built to last, with the goal of one or two doses a year.",
+   "how": "Changes to the antibody’s tail slow its removal. Half is still in the body after about 100 days.",
+   "limit": "Same target as Skyrizi (AbbVie) and Tremfya (J&J). Yearly dosing has held up only in a small trial so far.",
+   "cites": [
+    {
+     "source": "Dermatology and Therapy, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41774406/",
+     "quote": "terminal half-life of approximately 100 days"
+    },
+    {
+     "source": "Oruka, 2026",
+     "url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-announces-positive-week-16-results-orka-001",
+     "quote": "dosing as infrequently as once or twice a year"
+    },
+    {
+     "label": "skyrizi",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "tremfya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "source": "Oruka, December 2026",
+     "url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-announces-positive-week-52-results-everlast",
+     "quote": "EVERLAST-A Supporting Yearly Dosing of ORKA-001"
+    }
+   ]
+  },
+  "tulisokibart": {
+   "line": "First of the three TL1A drugs here with phase 3 results. No approved drug here has this target.",
+   "how": "TL1A drives both inflammation and scarring in the gut. Blocking it aims at both.",
+   "limit": "Not unique: duvakitug (Sanofi and Teva) and afimkibart (Roche/Genentech) share the target.",
+   "cites": [
+    {
+     "source": "Lancet Gastroenterology & Hepatology, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40456235/",
+     "quote": "a key mediator of inflammation and fibrosis"
+    },
+    {
+     "source": "New England Journal of Medicine, 2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39321363/",
+     "quote": "Anti-TL1A Monoclonal Antibody Tulisokibart"
+    },
+    {
+     "source": "Merck, December 2026",
+     "url": "https://merck.com/news/mercks-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc",
+     "quote": "Met Primary and Ranked Secondary Endpoints in Phase 3 ATLAS-UC"
+    }
+   ]
+  },
+  "duvakitug": {
+   "line": "No clear edge yet over tulisokibart (Merck), which has the same target and is further ahead.",
+   "how": "TL1A drives both inflammation and scarring in the gut. Blocking it aims at both.",
+   "limit": "Afimkibart (Roche/Genentech) is in the same race. The TL1A target is what’s new.",
+   "cites": [
+    {
+     "source": "Lancet Gastroenterology & Hepatology, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40456235/",
+     "quote": "a key mediator of inflammation and fibrosis"
+    }
+   ]
+  },
+  "afimkibart": {
+   "line": "No clear edge yet over tulisokibart (Merck), which has the same target and is further ahead.",
+   "how": "TL1A drives both inflammation and scarring in the gut. Blocking it aims at both.",
+   "limit": "Duvakitug (Sanofi and Teva) is in the same race. The TL1A target is what’s new.",
+   "cites": [
+    {
+     "source": "Lancet Gastroenterology & Hepatology, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40456235/",
+     "quote": "a key mediator of inflammation and fibrosis"
+    }
+   ]
+  },
+  "obefazimod": {
+   "line": "First of its kind: a pill that raises miR-124, which turns down immune signals.",
+   "how": "miR-124 is a small piece of genetic code. More of it means less of two inflammation signals.",
+   "limit": "A new way of working isn’t proof of a better result.",
+   "cites": [
+    {
+     "source": "Current Opinion in Pharmacology, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42777529/",
+     "quote": "first-in-class, oral small molecule that enhances microRNA-124 (miR-124) biogenesis, suppressing STAT3 and CCL2 signaling"
+    }
+   ]
+  },
+  "jnj-78934804": {
+   "line": "Two J&J drugs in one: Tremfya blocks IL-23 and Simponi blocks TNF-α.",
+   "how": "The idea is that blocking two signals helps people one drug hasn’t.",
+   "limit": "J&J hasn’t shown it is clearly better than Tremfya alone.",
+   "cites": [
+    {
+     "label": "tremfya",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    },
+    {
+     "label": "simponi",
+     "part": "mech",
+     "quote": "binds to both the soluble and transmembrane bioactive forms of human TNFα"
+    },
+    {
+     "source": "Lancet Gastroenterology & Hepatology, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36738762/",
+     "quote": "guselkumab plus golimumab combination therapy"
+    }
+   ]
+  },
+  "tirzepatide": {
+   "line": "A weight-loss drug, not an immune drug. It’s being tested on top of Omvoh (Eli Lilly).",
+   "how": "It copies two gut hormones, GIP and GLP-1, that control appetite.",
+   "limit": "It isn’t approved for bowel disease.",
+   "cites": [
+    {
+     "label": "tirzepatide",
+     "part": "mech",
+     "quote": "GIP receptor and GLP-1 receptor agonist"
+    },
+    {
+     "label": "omvoh",
+     "part": "mech",
+     "quote": "selectively binds to the p19 subunit"
+    }
+   ]
+  },
+  "ponesimod": {
+   "line": "Acts on S1P receptor 1 only. Zeposia (Bristol Myers Squibb) acts on 1 and 5, Velsipity (Pfizer) on 1, 4 and 5.",
+   "how": "It keeps some immune cells inside the lymph nodes, so fewer are in the blood.",
+   "limit": "Approved only for multiple sclerosis so far.",
+   "cites": [
+    {
+     "label": "ponesimod",
+     "part": "mech",
+     "quote": "binds with high affinity to S1P receptor 1"
+    },
+    {
+     "label": "zeposia",
+     "part": "mech",
+     "quote": "binds with high affinity to S1P receptors 1 and 5"
+    },
+    {
+     "label": "velsipity",
+     "part": "mech",
+     "quote": "binds with high affinity to S1P receptors 1, 4, and 5"
+    },
+    {
+     "label": "ponesimod",
+     "part": "use",
+     "quote": "relapsing forms of multiple sclerosis"
+    }
+   ]
+  },
+  "piclidenoson": {
+   "line": "The only drug here that targets the A3 adenosine receptor.",
+   "how": "People with psoriasis have more of that receptor. Turning it on lowers IL-17 and IL-23 in skin cells.",
+   "limit": "In its first phase 3 trial it beat placebo by only a little.",
+   "cites": [
+    {
+     "source": "JEADV, 2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38279575/",
+     "quote": "A3AR agonist that inhibits IL-17 and IL-23 production in keratinocytes"
+    }
+   ]
+  },
+  "alyftrek": {
+   "line": "Taken once a day. Trikafta (Vertex) is taken twice a day.",
+   "how": "Correctors bring more CFTR protein to the cell surface. The potentiator helps it stay open. It has two correctors and one potentiator.",
+   "limit": "Both are Vertex’s own, and both carry a boxed warning about liver damage.",
+   "cites": [
+    {
+     "label": "alyftrek",
+     "part": "dose",
+     "quote": "once daily"
+    },
+    {
+     "label": "trikafta",
+     "part": "dose",
+     "quote": "in the morning and in the evening approximately 12 hours apart"
+    },
+    {
+     "label": "alyftrek",
+     "part": "mech",
+     "quote": "bind to different sites on the CFTR protein"
+    },
+    {
+     "label": "alyftrek",
+     "part": "box",
+     "quote": "LIVER INJURY"
+    },
+    {
+     "label": "trikafta",
+     "part": "box",
+     "quote": "LIVER INJURY"
+    }
+   ]
+  },
+  "trikafta": {
+   "line": "Uses two correctors. Symdeko (Vertex) and Orkambi (Vertex) use one.",
+   "how": "Correctors bring more CFTR protein to the cell surface. The potentiator helps it stay open.",
+   "limit": "Boxed warning: liver damage. Alyftrek (Vertex) has the same one but is once a day.",
+   "cites": [
+    {
+     "label": "trikafta",
+     "part": "mech",
+     "quote": "Elexacaftor and tezacaftor bind to different sites on the CFTR protein"
+    },
+    {
+     "label": "symdeko",
+     "part": "mech",
+     "quote": "Tezacaftor facilitates the cellular processing"
+    },
+    {
+     "label": "orkambi",
+     "part": "mech",
+     "quote": "Lumacaftor improves the conformational stability"
+    },
+    {
+     "label": "trikafta",
+     "part": "box",
+     "quote": "LIVER INJURY"
+    },
+    {
+     "label": "alyftrek",
+     "part": "dose",
+     "quote": "once daily"
+    }
+   ]
+  },
+  "symdeko": {
+   "line": "Uses one corrector. Trikafta (Vertex) adds a second.",
+   "how": "Correctors bring more CFTR protein to the cell surface. The potentiator helps it stay open.",
+   "limit": "It has no boxed warning, while Trikafta (Vertex) has one for liver damage.",
+   "cites": [
+    {
+     "label": "symdeko",
+     "part": "mech",
+     "quote": "Tezacaftor facilitates the cellular processing"
+    },
+    {
+     "label": "trikafta",
+     "part": "mech",
+     "quote": "Elexacaftor and tezacaftor bind to different sites on the CFTR protein"
+    },
+    {
+     "label": "symdeko",
+     "part": "box",
+     "quote": null
+    },
+    {
+     "label": "trikafta",
+     "part": "box",
+     "quote": "LIVER INJURY"
+    }
+   ]
+  },
+  "orkambi": {
+   "line": "Only for people with two copies of the F508del mutation.",
+   "how": "Correctors bring more CFTR protein to the cell surface. The potentiator helps it stay open. It has one corrector.",
+   "limit": "Trikafta (Vertex) uses two correctors.",
+   "cites": [
+    {
+     "label": "orkambi",
+     "part": "use",
+     "quote": "homozygous for the F508del mutation"
+    },
+    {
+     "label": "orkambi",
+     "part": "mech",
+     "quote": "Lumacaftor improves the conformational stability"
+    },
+    {
+     "label": "trikafta",
+     "part": "mech",
+     "quote": "Elexacaftor and tezacaftor bind to different sites on the CFTR protein"
+    }
+   ]
+  },
+  "kalydeco": {
+   "line": "Helps CFTR protein already at the cell surface. Trikafta (Vertex) also brings more of it there.",
+   "how": "It’s a potentiator: it helps the protein stay open. It has no corrector.",
+   "limit": "It only works if enough of the protein reaches the surface.",
+   "cites": [
+    {
+     "label": "kalydeco",
+     "part": "mech",
+     "quote": "located at the cell surface"
+    },
+    {
+     "label": "kalydeco",
+     "part": "mech",
+     "quote": "dependent on the amount of CFTR protein at the cell surface"
+    },
+    {
+     "label": "trikafta",
+     "part": "mech",
+     "quote": "increase the amount of CFTR protein delivered to the cell surface"
+    }
+   ]
+  }
+ }
+}

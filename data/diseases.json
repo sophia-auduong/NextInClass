@@ -1,0 +1,267 @@
+{
+ "drafted": "2026-12-23",
+ "reviewed": "2026-12-26",
+ "rare": {
+  "under": 200000,
+  "text": "Rare means fewer than 200,000 people in the US.",
+  "source": "FDA",
+  "url": "https://www.fda.gov/patients/rare-diseases-fda"
+ },
+ "people": {
+  "pso": {
+   "us": {
+    "n": 7550000,
+    "text": "7.5 million",
+    "who": "US adults with any type of psoriasis (2020)",
+    "source": "JAMA Dermatology study, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34190957/"
+   },
+   "world": {
+    "n": 125000000,
+    "text": "125 million",
+    "who": "worldwide",
+    "source": "JAMA review, 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32427307/"
+   }
+  },
+  "uc": {
+   "us": {
+    "n": 1253000,
+    "text": "1.25 million",
+    "who": "people in the US (2020)",
+    "source": "Gastroenterology study, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37481117/"
+   },
+   "world": {
+    "n": 5000000,
+    "text": "5 million",
+    "who": "worldwide (2023)",
+    "source": "Lancet review, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37573077/"
+   }
+  },
+  "cd": {
+   "us": {
+    "n": 1011000,
+    "text": "1 million",
+    "who": "people in the US (2020)",
+    "source": "Gastroenterology study, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37481117/"
+   },
+   "world": null
+  }
+ },
+ "diseases": {
+  "pso": {
+   "what": {
+    "text": "The most common type of psoriasis, an inflammatory skin disease.",
+    "source": "JAMA review, 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32427307/"
+   },
+   "trend": {
+    "dir": "flat",
+    "label": "Steady",
+    "text": "The share of US adults with psoriasis held steady from 2003 to 2014.",
+    "source": "JAMA Dermatology study, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34190957/"
+   },
+   "burden": [
+    {
+     "text": "Linked to joint disease, heart and metabolic disease, and depression.",
+     "source": "JAMA review, 2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32427307/"
+    },
+    {
+     "text": "About 1 in 5 also get psoriatic arthritis.",
+     "source": "JAAD review of studies, 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29928910/"
+    }
+   ],
+   "levels": [
+    {
+     "name": "Mild",
+     "means": {
+      "text": "Up to 2% of the skin is affected.",
+      "source": "British Journal of Dermatology study, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31840228/"
+     },
+     "treat": {
+      "text": "Creams and ointments",
+      "source": "JAMA review, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32427307/"
+     }
+    },
+    {
+     "name": "Moderate",
+     "means": {
+      "text": "3 to 10% of the skin is affected.",
+      "source": "British Journal of Dermatology study, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31840228/"
+     },
+     "treat": {
+      "text": "Biologics, pills or light therapy",
+      "source": "JAMA review, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32427307/"
+     }
+    },
+    {
+     "name": "Severe",
+     "means": {
+      "text": "More than 10% of the skin is affected.",
+      "source": "British Journal of Dermatology study, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31840228/"
+     },
+     "treat": {
+      "text": "Biologics, pills or light therapy",
+      "source": "JAMA review, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32427307/"
+     }
+    }
+   ]
+  },
+  "uc": {
+   "what": {
+    "text": "Lifelong inflammation of the rectum and colon.",
+    "source": "Lancet review, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37573077/"
+   },
+   "trend": {
+    "dir": "up",
+    "label": "Growing",
+    "text": "The share of Americans with bowel disease (IBD) rose from 2011 to 2020.",
+    "source": "Gastroenterology study, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37481117/"
+   },
+   "burden": [
+    {
+     "text": "Main signs: ongoing diarrhea and rectal bleeding.",
+     "source": "JAMA review, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37698559/"
+    },
+    {
+     "text": "Life expectancy is about 5 years shorter.",
+     "source": "JAMA review, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37698559/"
+    },
+    {
+     "text": "Within 5 years, about 20% are hospitalized and 7% lose their colon.",
+     "source": "JAMA review, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37698559/"
+    }
+   ],
+   "levels": [
+    {
+     "name": "Mild",
+     "means": {
+      "text": "Fewer than 4 stools a day, with or without blood.",
+      "source": "Drugs in Context review, 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31065290/"
+     },
+     "treat": {
+      "text": "Anti-inflammatory 5-ASA drugs",
+      "source": "JAMA review, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37698559/"
+     }
+    },
+    {
+     "name": "Moderate to severe",
+     "means": {
+      "text": "Often more than 4 bloody stools a day, with belly pain.",
+      "source": "Drugs in Context review, 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31065290/"
+     },
+     "treat": {
+      "text": "Short-term steroids, then biologics or newer pills",
+      "source": "JAMA review, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37698559/"
+     }
+    },
+    {
+     "name": "Acute severe",
+     "means": {
+      "text": "A flare that needs the hospital. Up to 25% of patients have one.",
+      "source": "UEG Journal review, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37475143/"
+     },
+     "treat": {
+      "text": "Hospital care with steroids by IV",
+      "source": "Drugs in Context review, 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31065290/"
+     }
+    }
+   ]
+  },
+  "cd": {
+   "what": {
+    "text": "Long-term inflammation of the gut, often in separate patches.",
+    "source": "Lancet review, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38437854/"
+   },
+   "trend": {
+    "dir": "up",
+    "label": "Growing",
+    "text": "It has become more common in the US.",
+    "source": "NIH (NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease/definition-facts"
+   },
+   "burden": [
+    {
+     "text": "It can go through the full thickness of the bowel wall.",
+     "source": "Lancet review, 2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38437854/"
+    },
+    {
+     "text": "More than half develop complications that need surgery.",
+     "source": "JAMA review, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33399844/"
+    },
+    {
+     "text": "About 56,000 US hospital stays in 2014.",
+     "source": "Applied Health Economics study, 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30259396/"
+    }
+   ],
+   "levels": [
+    {
+     "name": "Mild to moderate",
+     "means": {
+      "text": "Able to walk around, eat and drink normally.",
+      "source": "Cureus review, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32617224/"
+     },
+     "treat": {
+      "text": "Budesonide, a steroid that acts in the gut",
+      "source": "JAMA review, 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33399844/"
+     }
+    },
+    {
+     "name": "Moderate to severe",
+     "means": {
+      "text": "Fever, weight loss or belly pain, or earlier drugs failed.",
+      "source": "Cureus review, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32617224/"
+     },
+     "treat": {
+      "text": "Steroids at first, then biologics",
+      "source": "JAMA review, 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33399844/"
+     }
+    },
+    {
+     "name": "Severe",
+     "means": {
+      "text": "Symptoms persist despite steroids or biologics, or a blockage.",
+      "source": "Cureus review, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32617224/"
+     },
+     "treat": {
+      "text": "Other biologics, combinations or surgery",
+      "source": "JAMA review, 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33399844/"
+     }
+    }
+   ]
+  }
+ }
+}

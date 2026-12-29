@@ -1,0 +1,736 @@
+{
+ "drafted": "2026-12-26",
+ "reviewed": "2026-12-26",
+ "treats": {
+  "Glemway": {
+   "text": "obesity, or overweight with a related condition",
+   "quote": "adults with obesity or adults with overweight in the presence of at least one weight-related comorbid condition"
+  },
+  "Juvmo": {
+   "text": "Parkinson’s disease",
+   "quote": "treatment of Parkinson’s disease (PD) in adults"
+  },
+  "Decnupaz": {
+   "text": "BPDCN, a blood cancer",
+   "quote": "blastic plasmacytoid dendritic cell neoplasm (BPDCN)"
+  },
+  "Onswik": {
+   "text": "type 2 diabetes",
+   "quote": "a long-acting insulin analog indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes"
+  },
+  "Foundayo": {
+   "text": "obesity, or overweight with a related condition",
+   "quote": "adults with obesity or adults with overweight in the presence of at least one weight-related comorbid condition"
+  },
+  "Icotyde": {
+   "text": "plaque psoriasis, from age 12",
+   "quote": "moderate-to-severe plaque psoriasis in adults and pediatric patients 12 years of age and older"
+  },
+  "Lipfendra": {
+   "text": "high LDL (“bad”) cholesterol",
+   "quote": "to reduce low-density lipoprotein cholesterol (LDL-C) in adults with hypercholesterolemia"
+  },
+  "Idvynso": {
+   "text": "HIV, for adults switching from another treatment",
+   "quote": "to replace the current antiretroviral regimen in those who are virologically-suppressed"
+  },
+  "Zenbexus": {
+   "text": "multiple myeloma, after earlier treatment",
+   "quote": "adult patients with multiple myeloma who have received at least 1 prior line of therapy"
+  },
+  "Mimrylo": {
+   "text": "polycythemia vera, a disease of too many red blood cells",
+   "quote": "treatment of erythrocytosis in adults with polycythemia vera (PV)"
+  },
+  "Orzeyful": {
+   "text": "narcolepsy type 1",
+   "quote": "treatment of narcolepsy type 1 (narcolepsy with cataplexy) in adult patients"
+  },
+  "Khondaya": {
+   "text": "severe Sjögren’s disease",
+   "quote": "treatment of severe Sjögren's disease in adults"
+  },
+  "Klygefa": {
+   "text": "generalized myasthenia gravis",
+   "quote": "treatment of generalized myasthenia gravis (gMG) in adult patients"
+  },
+  "Etcamah": {
+   "text": "advanced breast cancer with an ESR1 mutation",
+   "quote": "locally advanced or metastatic breast cancer upon detection of ESR1 mutation"
+  },
+  "Baxfendy": {
+   "text": "high blood pressure that other drugs don’t control",
+   "quote": "to lower blood pressure in adults who are not adequately controlled on other agents"
+  },
+  "Infilbray": {
+   "text": "nerve symptoms of type 3 Gaucher disease",
+   "quote": "treatment of neurological manifestations of Type 3 Gaucher disease (GD3)"
+  },
+  "Sarclisa Escena": {
+   "text": "multiple myeloma, as a new form of Sarclisa",
+   "quote": "in combination with pomalidomide and dexamethasone, for the treatment of adult patients with multiple myeloma"
+  },
+  "Wilserdly": {
+   "text": "ER-positive, HER2-negative breast cancer",
+   "quote": "estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer"
+  },
+  "Bixlenvo": {
+   "text": "HIV, for adults switching from another treatment",
+   "quote": "to replace the current antiretroviral regimen in those who are virologically suppressed"
+  },
+  "Hepcludex": {
+   "text": "chronic hepatitis D",
+   "quote": "treatment of chronic hepatitis delta virus (HDV) infection in adults"
+  },
+  "Livsayis": {
+   "text": "generalized myasthenia gravis",
+   "quote": "treatment of generalized myasthenia gravis (gMG) in adult patients"
+  },
+  "Pasatru": {
+   "text": "FOP, a disease that forms bone where it shouldn’t be",
+   "quote": "to reduce formation of new heterotopic ossification (HO) lesions"
+  },
+  "Hibsago": {
+   "text": "chronic hepatitis B",
+   "quote": "treatment of chronic hepatitis B virus (HBV) infection in adult patients without cirrhosis"
+  },
+  "Utebzi": {
+   "text": "complicated urinary tract infections",
+   "quote": "treatment of complicated urinary tract infections (cUTI), including pyelonephritis"
+  },
+  "Awiqli": {
+   "text": "type 2 diabetes",
+   "quote": "to improve glycemic control in adults with type 2 diabetes mellitus"
+  },
+  "Bysanti": {
+   "text": "schizophrenia and bipolar I disorder",
+   "quote": "Treatment of schizophrenia in adults"
+  },
+  "Nereus": {
+   "text": "vomiting from motion sickness",
+   "quote": "prevention of vomiting induced by motion in adults"
+  },
+  "Zenddmya": {
+   "text": "multiple myeloma, after at least three earlier treatments",
+   "quote": "adult patients with relapsed or refractory multiple myeloma (RRMM) after three or more prior lines of therapy"
+  },
+  "Otarmeni": {
+   "text": "severe hearing loss caused by OTOF gene variants",
+   "quote": "severe-to-profound and profound sensorineural hearing loss (any frequency >90 dB HL) associated with molecularly confirmed biallelic variants in the OTOF gene"
+  }
+ },
+ "results": {
+  "tulisokibart:uc": "2026-12-15",
+  "icotyde:uc": "2026-10-15",
+  "envudeucitinib:pso": "2026-11-26",
+  "orka-001:pso": "2026-10-26",
+  "zasocitinib:pso": "2026-09-30",
+  "duvakitug:uc": "2026-07-16",
+  "duvakitug:cd": "2026-07-16",
+  "obefazimod:uc": "2026-06-01",
+  "jnj-78934804:uc": "2026-05-05",
+  "jnj-78934804:cd": "2026-05-05"
+ },
+ "uses": {
+  "Entyvio": [
+   {
+    "on": "2026-12",
+    "wider": true,
+    "text": "ulcerative colitis and Crohn’s disease, now from age 2",
+    "quote": "adult and pediatric patients 2 years of age and older"
+   }
+  ],
+  "Cablivi": [
+   {
+    "on": "2026-12",
+    "wider": true,
+    "text": "aTTP, a rare clotting disease, now from age 12",
+    "quote": "In pediatric patients 12 years of age and older in combination with immunosuppressive therapy and plasma exchange"
+   }
+  ],
+  "Breztri": [
+   {
+    "on": "2026-04",
+    "wider": false,
+    "text": "asthma, from age 12",
+    "quote": "maintenance treatment of asthma in adult and pediatric patients 12 years of age and older"
+   }
+  ],
+  "Rinvoq": [
+   {
+    "on": "2026-11",
+    "wider": false,
+    "text": "nonsegmental vitiligo, from age 12",
+    "quote": "adults and pediatric patients 12 years of age and older with nonsegmental vitiligo"
+   }
+  ],
+  "Skyrizi": [
+   {
+    "on": "2026-06",
+    "wider": true,
+    "text": "plaque psoriasis and psoriatic arthritis, now from age 6",
+    "quote": "active psoriatic arthritis in adults and pediatric patients 6 years of age and older"
+   }
+  ],
+  "Linzess": [
+   {
+    "on": "2026-05",
+    "wider": true,
+    "text": "functional constipation in children, now from age 2",
+    "quote": "functional constipation (FC) in pediatric patients 2 years of age and older"
+   }
+  ],
+  "Jaypirca": [
+   {
+    "on": "2026-10",
+    "wider": true,
+    "text": "chronic lymphocytic leukemia, now as a first treatment",
+    "quote": "previously untreated chronic lymphocytic leukemia or small lymphocytic lymphoma"
+   }
+  ],
+  "Verzenio": [
+   {
+    "on": "2026-09",
+    "wider": true,
+    "text": "ESR1-mutated advanced breast cancer, with Inluriyo",
+    "quote": "in combination with imlunestrant for the treatment of adults with"
+   }
+  ],
+  "Inluriyo": [
+   {
+    "on": "2026-09",
+    "wider": true,
+    "text": "ESR1-mutated advanced breast cancer, now with Verzenio",
+    "quote": "in combination with abemaciclib for the treatment of adults with"
+   }
+  ],
+  "Olumiant": [
+   {
+    "on": "2026-09",
+    "wider": true,
+    "text": "severe alopecia areata, now from age 12",
+    "quote": "severe alopecia areata in adults and pediatric patients 12 years of age and older"
+   }
+  ],
+  "Mounjaro": [
+   {
+    "on": "2026-08",
+    "wider": false,
+    "text": "lowering heart attack and stroke risk in type 2 diabetes",
+    "quote": "to reduce the risk of major adverse cardiovascular (CV) events"
+   }
+  ],
+  "Tukysa": [
+   {
+    "on": "2026-10",
+    "wider": false,
+    "text": "maintenance treatment of HER2-positive breast cancer",
+    "quote": "for the maintenance treatment of adult patients with unresectable locally advanced or metastatic HER2-positive breast cancer"
+   }
+  ],
+  "Talzenna": [
+   {
+    "on": "2026-10",
+    "wider": true,
+    "text": "HRR-mutated prostate cancer, now at an earlier stage",
+    "quote": "or -sensitive (mAPMN/S) prostate cancer with HRR gene mutations"
+   }
+  ],
+  "Padcev": [
+   {
+    "on": "2026-07",
+    "wider": true,
+    "text": "muscle-invasive bladder cancer, now also if cisplatin is an option",
+    "quote": "is indicated for the treatment of adult patients with muscle invasive bladder cancer (MIBC)."
+   }
+  ],
+  "Ibrance": [
+   {
+    "on": "2026-06",
+    "wider": false,
+    "text": "HER2-positive advanced breast cancer",
+    "quote": "HR-positive, HER2-positive locally advanced or metastatic breast cancer following induction treatment"
+   }
+  ],
+  "Hympavzi": [
+   {
+    "on": "2026-06",
+    "wider": true,
+    "text": "hemophilia with inhibitors, and now from age 6",
+    "quote": "with or without factor VIII inhibitors"
+   }
+  ],
+  "Ruxience": [
+   {
+    "on": "2026-09",
+    "wider": true,
+    "text": "GPA and MPA, two blood vessel diseases, now from age 2",
+    "quote": "pediatric patients 2 years of age and older with Granulomatosis with Polyangiitis"
+   }
+  ],
+  "Riabni": [
+   {
+    "on": "2026-09",
+    "wider": true,
+    "text": "GPA and MPA, two blood vessel diseases, now from age 2",
+    "quote": "pediatric patients 2 years of age and older with Granulomatosis with Polyangiitis"
+   }
+  ],
+  "Bkemv": [
+   {
+    "on": "2026-06",
+    "wider": false,
+    "text": "neuromyelitis optica spectrum disorder",
+    "quote": "treatment of neuromyelitis optica spectrum disorder (NMOSD) in adult patients"
+   }
+  ],
+  "Trikafta": [
+   {
+    "on": "2026-03",
+    "wider": true,
+    "text": "cystic fibrosis, now with more gene variants",
+    "quote": "at least one variant in the cystic fibrosis transmembrane conductance regulator"
+   }
+  ],
+  "Alyftrek": [
+   {
+    "on": "2026-03",
+    "wider": true,
+    "text": "cystic fibrosis, now with more gene variants",
+    "quote": "at least one variant in the cystic fibrosis transmembrane conductance regulator"
+   }
+  ],
+  "Zurzuvae": [
+   {
+    "on": "2026-11",
+    "wider": true,
+    "text": "postpartum depression, now from age 15",
+    "quote": "postpartum depression (PPD) in patients 15 years of age and older"
+   }
+  ],
+  "Tecvayli": [
+   {
+    "on": "2026-12",
+    "wider": true,
+    "text": "multiple myeloma, now after one earlier treatment instead of four",
+    "quote": "in patients who have received at least one prior line of therapy"
+   }
+  ],
+  "Talvey": [
+   {
+    "on": "2026-12",
+    "wider": true,
+    "text": "multiple myeloma after one earlier treatment, with Darzalex Faspro",
+    "quote": "with or without pomalidomide, in patients who have received at least one prior line of therapy"
+   }
+  ],
+  "Rybrevant Faspro": [
+   {
+    "on": "2026-11",
+    "wider": false,
+    "text": "head and neck cancer, after earlier treatment",
+    "quote": "recurrent or metastatic head and neck squamous cell carcinoma (HNSCC)"
+   }
+  ],
+  "Imaavy": [
+   {
+    "on": "2026-08",
+    "wider": false,
+    "text": "warm autoimmune hemolytic anemia, from age 12",
+    "quote": "warm autoimmune hemolytic anemia (wAIHA) in adult and pediatric patients 12 years of age and older"
+   }
+  ],
+  "Stelara": [
+   {
+    "on": "2026-08",
+    "wider": true,
+    "text": "ulcerative colitis, now from age 2",
+    "quote": "pediatric patients 2 years of age and older with moderately to severely active ulcerative colitis"
+   },
+   {
+    "on": "2026-04",
+    "wider": true,
+    "text": "Crohn’s disease, now from age 2",
+    "quote": "pediatric patients 2 years of age and older with moderately to severely active Crohn's disease"
+   }
+  ],
+  "Uptravi": [
+   {
+    "on": "2026-05",
+    "wider": true,
+    "text": "pulmonary arterial hypertension, now from age 2",
+    "quote": "in pediatric patients aged two years and older"
+   }
+  ],
+  "Prezcobix": [
+   {
+    "on": "2026-02",
+    "wider": true,
+    "text": "HIV, now from age 3 and 15 kg",
+    "quote": "pediatric patients 3 years of age and older weighing at least 15 kg"
+   }
+  ],
+  "Darzalex Faspro": [
+   {
+    "on": "2026-01",
+    "wider": true,
+    "text": "new multiple myeloma without a transplant, in one more combination",
+    "quote": "bortezomib, lenalidomide, and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant"
+   }
+  ],
+  "Keytruda": [
+   {
+    "on": "2026-10",
+    "wider": false,
+    "text": "ovarian cancer, plus new kidney and breast cancer combinations",
+    "quote": "platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal carcinoma"
+   }
+  ],
+  "Welireg": [
+   {
+    "on": "2026-09",
+    "wider": true,
+    "text": "kidney cancer, now after surgery with Keytruda",
+    "quote": "for the adjuvant treatment of adult patients with renal cell carcinoma with a clear cell component"
+   }
+  ],
+  "Lenvima": [
+   {
+    "on": "2026-09",
+    "wider": true,
+    "text": "advanced kidney cancer, now with Welireg",
+    "quote": "in combination with belzutifan, is indicated for the treatment of adult patients with advanced renal cell carcinoma"
+   }
+  ],
+  "Zerbaxa": [
+   {
+    "on": "2026-05",
+    "wider": true,
+    "text": "hospital-acquired pneumonia, now including children",
+    "quote": "(at least 32 weeks gestational age) with hospital-acquired bacterial pneumonia"
+   }
+  ],
+  "Camzyos": [
+   {
+    "on": "2026-09",
+    "wider": true,
+    "text": "obstructive hypertrophic cardiomyopathy, now including children",
+    "quote": "adults and pediatric patients weighing 30 kg or more with symptomatic obstructive hypertrophic cardiomyopathy"
+   }
+  ],
+  "Sotyktu": [
+   {
+    "on": "2026-03",
+    "wider": false,
+    "text": "psoriatic arthritis",
+    "quote": "treatment of active psoriatic arthritis in adults"
+   }
+  ],
+  "Opdivo": [
+   {
+    "on": "2026-03",
+    "wider": true,
+    "text": "advanced Hodgkin lymphoma, now as a first treatment, from age 12",
+    "quote": "previously untreated, Stage III or IV classical Hodgkin lymphoma"
+   }
+  ],
+  "Cosentyx": [
+   {
+    "on": "2026-11",
+    "wider": false,
+    "text": "polymyalgia rheumatica",
+    "quote": "adult patients with polymyalgia rheumatica (PMR)"
+   },
+   {
+    "on": "2026-04",
+    "wider": true,
+    "text": "ankylosing spondylitis, now from age 12",
+    "quote": "ankylosing spondylitis (AS) in adults and pediatric patients 12 years of age and older"
+   },
+   {
+    "on": "2026-03",
+    "wider": true,
+    "text": "hidradenitis suppurativa, now from age 12",
+    "quote": "hidradenitis suppurativa (HS) in adults and pediatric patients 12 years of age and older"
+   }
+  ],
+  "Rhapsido": [
+   {
+    "on": "2026-10",
+    "wider": false,
+    "text": "symptomatic dermographism, hives caused by scratching",
+    "quote": "symptomatic dermographism"
+   }
+  ],
+  "Fabhalta": [
+   {
+    "on": "2026-07",
+    "wider": true,
+    "text": "IgA nephropathy, now to slow the loss of kidney function",
+    "quote": "to slow kidney function decline in adults with primary immunoglobulin A nephropathy"
+   }
+  ],
+  "Pluvicto": [
+   {
+    "on": "2026-07",
+    "wider": true,
+    "text": "metastatic prostate cancer, now at an earlier stage",
+    "quote": "or -sensitive (mAPMN/S) prostate cancer"
+   }
+  ],
+  "Leqvio": [
+   {
+    "on": "2026-02",
+    "wider": true,
+    "text": "inherited high cholesterol (HeFH and HoFH), now from age 12",
+    "quote": "pediatric patients aged 12 years and older with homozygous familial hypercholesterolemia"
+   }
+  ],
+  "Imfinzi": [
+   {
+    "on": "2026-11",
+    "wider": true,
+    "text": "bladder cancer, in two more combinations",
+    "quote": "adult patients with BCG-naive, high-risk non-muscle-invasive bladder cancer"
+   }
+  ],
+  "Ultomiris": [
+   {
+    "on": "2026-10",
+    "wider": false,
+    "text": "IgA nephropathy, to lower protein in the urine",
+    "quote": "to reduce proteinuria in adults with primary immunoglobulin A nephropathy"
+   }
+  ],
+  "Truqap": [
+   {
+    "on": "2026-06",
+    "wider": false,
+    "text": "PTEN-deficient prostate cancer",
+    "quote": "prostate cancer that is PTEN-deficient"
+   }
+  ],
+  "Datroway": [
+   {
+    "on": "2026-05",
+    "wider": false,
+    "text": "triple-negative breast cancer",
+    "quote": "unresectable or metastatic triple-negative breast cancer (TNBC)"
+   }
+  ],
+  "Enhertu": [
+   {
+    "on": "2026-05",
+    "wider": true,
+    "text": "HER2-positive breast cancer, now at an early stage",
+    "quote": "neoadjuvant treatment of adult patients with HER2-positive (IHC 3+ or ISH+) Stage II or III breast cancer"
+   }
+  ],
+  "Fasenra": [
+   {
+    "on": "2026-05",
+    "wider": false,
+    "text": "hypereosinophilic syndrome, from age 12",
+    "quote": "aged 12 years and older with hypereosinophilic syndrome"
+   }
+  ],
+  "Tzield": [
+   {
+    "on": "2026-06",
+    "wider": false,
+    "text": "newly diagnosed type 1 diabetes, ages 8 to 17",
+    "quote": "pediatric patients aged 8 to 17 years recently diagnosed with Stage 3 T1D"
+   }
+  ],
+  "Dupixent": [
+   {
+    "on": "2026-04",
+    "wider": true,
+    "text": "chronic spontaneous urticaria, now from age 2",
+    "quote": "aged 2 years and older with chronic spontaneous urticaria"
+   },
+   {
+    "on": "2026-02",
+    "wider": false,
+    "text": "allergic fungal rhinosinusitis, from age 6",
+    "quote": "aged 6 years and older with allergic fungal rhinosinusitis"
+   }
+  ],
+  "Cerezyme": [
+   {
+    "on": "2026-01",
+    "wider": true,
+    "text": "Gaucher disease, now type 3 as well as type 1",
+    "quote": "manifestations of Type 1 or Type 3 Gaucher disease"
+   }
+  ],
+  "Gazyva": [
+   {
+    "on": "2026-12",
+    "wider": false,
+    "text": "systemic lupus erythematosus",
+    "quote": "moderate-to-severe systemic lupus erythematosus in adult patients"
+   },
+   {
+    "on": "2026-11",
+    "wider": false,
+    "text": "primary membranous nephropathy, a kidney disease",
+    "quote": "adult patients with primary membranous nephropathy at risk of disease progression"
+   },
+   {
+    "on": "2026-09",
+    "wider": false,
+    "text": "childhood-onset nephrotic syndrome, from age 2",
+    "quote": "childhood-onset idiopathic nephrotic syndrome who are in complete remission"
+   }
+  ],
+  "Tecentriq": [
+   {
+    "on": "2026-10",
+    "wider": false,
+    "text": "stage III colon cancer with dMMR, after surgery",
+    "quote": "Stage III, mismatch repair deficient (dMMR) colon cancer"
+   },
+   {
+    "on": "2026-05",
+    "wider": false,
+    "text": "bladder cancer after surgery, guided by a blood test",
+    "quote": "circulating tumor DNA molecular residual disease"
+   }
+  ],
+  "Enspryng": [
+   {
+    "on": "2026-10",
+    "wider": false,
+    "text": "thyroid eye disease",
+    "quote": "treatment of thyroid eye disease (TED)"
+   }
+  ],
+  "Ocrevus": [
+   {
+    "on": "2026-05",
+    "wider": true,
+    "text": "relapsing-remitting multiple sclerosis, now from age 10",
+    "quote": "Relapsing-remitting MS, in pediatric patients 10 years of age and older"
+   }
+  ],
+  "Trodelvy": [
+   {
+    "on": "2026-06",
+    "wider": true,
+    "text": "triple-negative breast cancer, now as a first treatment",
+    "quote": "for the first-line treatment of adult patients with unresectable locally advanced or metastatic triple negative breast cancer"
+   }
+  ],
+  "Jemperli": [
+   {
+    "on": "2026-10",
+    "wider": false,
+    "text": "rectal cancer with dMMR or MSI-H",
+    "quote": "locally advanced rectal cancer (LARC)"
+   }
+  ],
+  "Ilumya": [
+   {
+    "on": "2026-10",
+    "wider": false,
+    "text": "psoriatic arthritis",
+    "quote": "treatment of active psoriatic arthritis in adult patients"
+   }
+  ],
+  "Sogroya": [
+   {
+    "on": "2026-11",
+    "wider": false,
+    "text": "short stature from other causes, such as Turner syndrome",
+    "quote": "Growth failure associated with Turner Syndrome"
+   }
+  ],
+  "Casgevy": [
+   {
+    "on": "2026-07",
+    "wider": true,
+    "text": "sickle cell disease and beta thalassemia, now from age 2",
+    "quote": "sickle cell disease (SCD) with recurrent vaso-occlusive crises and transfusion-dependent thalassemia (TDT) in patients ages 2 to <12 years"
+   }
+  ],
+  "Capvaxive": [
+   {
+    "on": "2026-06",
+    "wider": true,
+    "text": "pneumococcal disease, now also ages 2 to 17 at higher risk",
+    "quote": "children and adolescents 2 through 17 years of age with increased risk of pneumococcal disease"
+   }
+  ],
+  "Arexvy": [
+   {
+    "on": "2026-03",
+    "wider": true,
+    "text": "RSV lung disease, now also ages 18 to 49 at higher risk",
+    "quote": "individuals 18 through 49 years of age who are at increased risk for Lower Respiratory Tract Disease (LRTD) caused by Respiratory Syncytial Virus (RSV)"
+   }
+  ]
+ },
+ "skip": {
+  "Breyanzi": {
+   "on": "2026-11",
+   "why": "early approval made full; a limit removed"
+  },
+  "Krazati": {
+   "on": "2026-08",
+   "why": "a use was removed"
+  },
+  "Retevmo": {
+   "on": "2026-07",
+   "why": "early approval made full"
+  },
+  "Braftovi": {
+   "on": "2026-02",
+   "why": "same cancer, more chemotherapy choices"
+  },
+  "Idamycin Pfs": {
+   "on": "2026-02",
+   "why": "rewording"
+  },
+  "Noxafil": {
+   "on": "2026-01",
+   "why": "weight limits for children"
+  },
+  "Yervoy": {
+   "on": "2026-06",
+   "why": "rewording"
+  },
+  "Crestor": {
+   "on": "2026-04",
+   "why": "rewording"
+  },
+  "Repatha": {
+   "on": "2026-10",
+   "why": "rewording"
+  },
+  "Yescarta": {
+   "on": "2026-02",
+   "why": "a limit was removed"
+  },
+  "Zejula": {
+   "on": "2026-03",
+   "why": "rewording"
+  },
+  "Tivicay": {
+   "on": "2026-08",
+   "why": "weight limits for newborns"
+  },
+  "Sunlenca": {
+   "on": "2026-08",
+   "why": "starter doses for Bixlenvo"
+  },
+  "Keytruda Qlex": {
+   "on": "2026-10",
+   "why": "same as Keytruda"
+  },
+  "Tecentriq Hybreza": {
+   "on": "2026-10",
+   "why": "same as Tecentriq"
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{"asOf":"2026-12-16","url":"https://www.fda.gov/drugs/biosimilars/biosimilar-product-information","list":{
+"Actemra":[
+{"n":"Avtozma","g":"tocilizumab-anoh","c":"Celltrion","a":"2025-01","l":1},
+{"n":"Tyenne","g":"tocilizumab-aazg","c":"Fresenius Kabi","a":"2024-03","l":1},
+{"n":"Tofidence","g":"tocilizumab-bavi","c":"Biogen and Organon","a":"2023-09","l":1}],
+"Avastin":[
+{"n":"Jobevne","g":"bevacizumab-nwgd","c":"Biocon Biologics","a":"2025-04","l":1},
+{"n":"Avzivi","g":"bevacizumab-tnjn","c":"Bio-Thera","a":"2023-12","l":0},
+{"n":"Vegzelma","g":"bevacizumab-adcd","c":"Celltrion","a":"2022-09","l":1},
+{"n":"Alymsys","g":"bevacizumab-maly","c":"Amneal and Valorum Biologics","a":"2022-04","l":1},
+{"n":"Zirabev","g":"bevacizumab-bvzr","c":"Pfizer","a":"2019-06","l":1},
+{"n":"Mvasi","g":"bevacizumab-awwb","c":"Amgen","a":"2017-09","l":1}],
+"Enbrel":[
+{"n":"Eticovo","g":"etanercept-ykro","c":"Samsung Bioepis","a":"2019-04","l":0},
+{"n":"Erelzi","g":"etanercept-szzs","c":"Sandoz","a":"2016-08","l":0}],
+"Epogen":[
+{"n":"Retacrit","g":"epoetin alfa-epbx","c":"Pfizer and Vifor","a":"2018-05","l":1}],
+"Eylea":[
+{"n":"Jyelei","g":"aflibercept-cynn","c":"Alvotech","a":"2026-12","l":0},
+{"n":"Eydenzelt","g":"aflibercept-boav","c":"Celltrion","a":"2025-10","l":0},
+{"n":"Pavblu","g":"aflibercept-ayyh","c":"Amgen","a":"2024-08","l":1},
+{"n":"Enzeevu","g":"aflibercept-abzv","c":"Sandoz","a":"2024-08","l":1},
+{"n":"Ahzantive","g":"aflibercept-mrbb","c":"Valorum Biologics","a":"2024-06","l":1},
+{"n":"Yesafili","g":"aflibercept-jbvf","c":"Biocon Biologics","a":"2024-05","l":1},
+{"n":"Opuviz","g":"aflibercept-yszy","c":"Samsung Bioepis","a":"2024-05","l":0}],
+"Herceptin":[
+{"n":"Hercessi","g":"trastuzumab-strf","c":"Accord BioPharma","a":"2024-04","l":1},
+{"n":"Kanjinti","g":"trastuzumab-anns","c":"Amgen","a":"2019-06","l":1},
+{"n":"Trazimera","g":"trastuzumab-qyyp","c":"Pfizer","a":"2019-03","l":1},
+{"n":"Ontruzant","g":"trastuzumab-dttb","c":"Organon","a":"2019-01","l":1},
+{"n":"Herzuma","g":"trastuzumab-pkrb","c":"Teva","a":"2018-12","l":1},
+{"n":"Ogivri","g":"trastuzumab-dkst","c":"Biocon Biologics","a":"2017-12","l":1}],
+"Humira":[
+{"n":"Simlandi","g":"adalimumab-ryvk","c":"Teva","a":"2024-02","l":1},
+{"n":"Yuflyma","g":"adalimumab-aaty","c":"Celltrion","a":"2023-05","l":1},
+{"n":"Idacio","g":"adalimumab-aacf","c":"Fresenius Kabi","a":"2022-12","l":0},
+{"n":"Yusimry","g":"adalimumab-aqvh","c":"Coherus BioSciences and Meitheal","a":"2021-12","l":1},
+{"n":"Hulio","g":"adalimumab-fkjp","c":"Mylan","a":"2020-07","l":0},
+{"n":"Abrilada","g":"adalimumab-afzb","c":"Pfizer","a":"2019-11","l":1},
+{"n":"Hadlima","g":"adalimumab-bwwd","c":"Organon","a":"2019-07","l":1},
+{"n":"Hyrimoz","g":"adalimumab-adaz","c":"Sandoz","a":"2018-10","l":1},
+{"n":"Cyltezo","g":"adalimumab-adbm","c":"Boehringer Ingelheim","a":"2017-08","l":1},
+{"n":"Amjevita","g":"adalimumab-atto","c":"Amgen","a":"2016-09","l":1}],
+"Lantus":[
+{"n":"Langlara","g":"insulin glargine-aldy","c":"Lanexa Biologics","a":"2026-04","l":1},
+{"n":"Rezvoglar","g":"insulin glargine-aglr","c":"Eli Lilly","a":"2021-12","l":1},
+{"n":"Semglee","g":"insulin glargine-yfgn","c":"Biocon Biologics","a":"2021-07","l":1}],
+"Lucentis":[
+{"n":"Lucamzi","g":"ranibizumab-blrz","c":"Valorum Biologics","a":"2026-10","l":1},
+{"n":"Ranluspec","g":"ranibizumab-hkdz","c":"Lupin","a":"2026-06","l":0},
+{"n":"Nufymco","g":"ranibizumab-leyk","c":"Zydus","a":"2025-12","l":1},
+{"n":"Cimerli","g":"ranibizumab-eqrn","c":"Coherus BioSciences and Sandoz","a":"2022-08","l":1},
+{"n":"Byooviz","g":"ranibizumab-nuna","c":"Biogen and Harrow Eye","a":"2021-09","l":1}],
+"Neulasta":[
+{"n":"Nylaspeg","g":"pegfilgrastim-ynes","c":"Qilu","a":"2026-12","l":1},
+{"n":"Ennumo","g":"pegfilgrastim-pccg","c":"Accord BioPharma","a":"2026-05","l":0},
+{"n":"Armlupeg","g":"pegfilgrastim-unne","c":"Lupin","a":"2025-11","l":1},
+{"n":"Stimufend","g":"pegfilgrastim-fpgk","c":"Fresenius Kabi","a":"2022-09","l":1},
+{"n":"Fylnetra","g":"pegfilgrastim-pbbk","c":"Amneal","a":"2022-05","l":1},
+{"n":"Nyvepria","g":"pegfilgrastim-apgf","c":"Pfizer","a":"2020-06","l":1},
+{"n":"Ziextenzo","g":"pegfilgrastim-bmez","c":"Sandoz","a":"2019-11","l":1},
+{"n":"Udenyca","g":"pegfilgrastim-cbqv","c":"Accord BioPharma and Coherus Oncology","a":"2018-11","l":1},
+{"n":"Fulphila","g":"pegfilgrastim-jmdb","c":"Biocon Biologics","a":"2018-06","l":1}],
+"Neupogen":[
+{"n":"Filkri","g":"filgrastim-laha","c":"Accord BioPharma","a":"2026-01","l":1},
+{"n":"Nypozi","g":"filgrastim-txid","c":"Cipla and Tanvex BioPharma","a":"2024-06","l":1},
+{"n":"Releuko","g":"filgrastim-ayow","c":"Amneal","a":"2022-02","l":1},
+{"n":"Nivestym","g":"filgrastim-aafi","c":"Pfizer","a":"2018-07","l":1},
+{"n":"Zarxio","g":"filgrastim-sndz","c":"Sandoz","a":"2015-03","l":1}],
+"Novolog":[
+{"n":"Garzulys","g":"insulin aspart-fsan","c":"Meitheal","a":"2026-07","l":1},
+{"n":"Kirsty","g":"insulin aspart-xjhz","c":"Biocon Biologics","a":"2025-07","l":1},
+{"n":"Merilog","g":"insulin aspart-szjj","c":"Sanofi","a":"2025-02","l":1}],
+"Perjeta":[
+{"n":"Pebrilzo","g":"pertuzumab-qcay","c":"Biocon Biologics","a":"2026-11","l":0},
+{"n":"Poherdy","g":"pertuzumab-dpzb","c":"Shanghai Henlius Biotech","a":"2025-11","l":0}],
+"Prolia":[
+{"n":"Sybdensi","g":"denosumab-bcfi","c":"Dr. Reddy’s","a":"2026-12","l":0},
+{"n":"Ponlimsi","g":"denosumab-adet","c":"Teva","a":"2026-03","l":1},
+{"n":"Boncresa","g":"denosumab-mobz","c":"Amneal","a":"2025-12","l":1},
+{"n":"Osvyrti","g":"denosumab-desu","c":"Accord BioPharma","a":"2025-10","l":1},
+{"n":"Enoby","g":"denosumab-qbde","c":"Hikma","a":"2025-09","l":1},
+{"n":"Bosaya","g":"denosumab-kyqq","c":"Biocon Biologics","a":"2025-09","l":1},
+{"n":"Bildyos","g":"denosumab-nxxp","c":"Organon","a":"2025-08","l":1},
+{"n":"Conexxence","g":"denosumab-bnht","c":"Fresenius Kabi","a":"2025-03","l":1},
+{"n":"Stoboclo","g":"denosumab-bmwo","c":"Celltrion","a":"2025-02","l":1},
+{"n":"Ospomyv","g":"denosumab-dssb","c":"Samsung Bioepis","a":"2025-02","l":1},
+{"n":"Jubbonti","g":"denosumab-bbdz","c":"Sandoz","a":"2024-03","l":1}],
+"Remicade":[
+{"n":"Avsola","g":"infliximab-axxq","c":"Amgen","a":"2019-12","l":1},
+{"n":"Ixifi","g":"infliximab-qbtx","c":"Pfizer","a":"2017-12","l":0},
+{"n":"Renflexis","g":"infliximab-abda","c":"Organon","a":"2017-05","l":1},
+{"n":"Inflectra","g":"infliximab-dyyb","c":"Pfizer","a":"2016-04","l":1}],
+"Rituxan":[
+{"n":"Zimrixby","g":"rituximab-cdxx","c":"Dr. Reddy’s","a":"2026-07","l":0},
+{"n":"Riabni","g":"rituximab-arrx","c":"Amgen","a":"2020-12","l":1},
+{"n":"Ruxience","g":"rituximab-pvvr","c":"Pfizer","a":"2019-07","l":1},
+{"n":"Truxima","g":"rituximab-abbs","c":"Teva","a":"2018-11","l":1}],
+"Simponi Aria":[
+{"n":"Gomosdi VICI","g":"golimumab-afkt","c":"Alvotech","a":"2026-12","l":0},
+{"n":"Immgolis Intri","g":"golimumab-sldi","c":"Accord BioPharma","a":"2026-05","l":0}],
+"Simponi":[
+{"n":"Gomosdi","g":"golimumab-afkt","c":"Alvotech","a":"2026-12","l":0},
+{"n":"Immgolis","g":"golimumab-sldi","c":"Accord BioPharma","a":"2026-05","l":0}],
+"Soliris":[
+{"n":"Epysqli","g":"eculizumab-aagh","c":"Teva","a":"2024-07","l":1},
+{"n":"Bkemv","g":"eculizumab-aeeb","c":"Amgen","a":"2024-05","l":1}],
+"Stelara":[
+{"n":"Starjemza","g":"ustekinumab-hmny","c":"Hikma","a":"2025-05","l":1},
+{"n":"Steqeyma","g":"ustekinumab-stba","c":"Celltrion","a":"2024-12","l":1},
+{"n":"Yesintek","g":"ustekinumab-kfce","c":"Biocon Biologics","a":"2024-11","l":1},
+{"n":"Imuldosa","g":"ustekinumab-srlf","c":"Accord BioPharma","a":"2024-10","l":1},
+{"n":"Otulfi","g":"ustekinumab-aauz","c":"Fresenius Kabi","a":"2024-09","l":1},
+{"n":"Pyzchiva","g":"ustekinumab-ttwe","c":"Sandoz","a":"2024-06","l":1},
+{"n":"Selarsdi","g":"ustekinumab-aekn","c":"Teva","a":"2024-04","l":1},
+{"n":"Wezlana","g":"ustekinumab-auub","c":"Amgen","a":"2023-10","l":1}],
+"Tysabri":[
+{"n":"Tyruko","g":"natalizumab-sztn","c":"Sandoz","a":"2023-08","l":1}],
+"Xgeva":[
+{"n":"Fidoncy","g":"denosumab-bcfi","c":"Dr. Reddy’s","a":"2026-12","l":0},
+{"n":"Degevma","g":"denosumab-adet","c":"Teva","a":"2026-03","l":1},
+{"n":"Oziltus","g":"denosumab-mobz","c":"Amneal","a":"2025-12","l":1},
+{"n":"Jubereq","g":"denosumab-desu","c":"Accord BioPharma","a":"2025-10","l":1},
+{"n":"Xtrenbo","g":"denosumab-qbde","c":"Hikma","a":"2025-09","l":1},
+{"n":"Aukelso","g":"denosumab-kyqq","c":"Biocon Biologics","a":"2025-09","l":1},
+{"n":"Bilprevda","g":"denosumab-nxxp","c":"Organon","a":"2025-08","l":1},
+{"n":"Bomyntra","g":"denosumab-bnht","c":"Fresenius Kabi","a":"2025-03","l":1},
+{"n":"Osenvelt","g":"denosumab-bmwo","c":"Celltrion","a":"2025-02","l":1},
+{"n":"Xbryk","g":"denosumab-dssb","c":"Samsung Bioepis","a":"2025-02","l":0},
+{"n":"Wyost","g":"denosumab-bbdz","c":"Sandoz","a":"2024-03","l":1}],
+"Xolair":[
+{"n":"Omlyclo","g":"omalizumab-igec","c":"Celltrion","a":"2025-03","l":1}]
+}}

@@ -1,0 +1,12 @@
+# Upload only what the site needs to build. Notes, backups, PDFs and scripts stay on this computer.
+/*
+!app
+!components
+!data
+!lib
+!public
+!next.config.mjs
+!package.json
+!package-lock.json
+!tsconfig.json
+!vercel.json

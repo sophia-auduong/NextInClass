@@ -1,0 +1,25 @@
+{
+ "psoriasis": {
+  "in": [
+   "FDA-approved injections, infusions and pills for moderate to severe disease",
+   "Selected later-stage candidates (not every one)"
+  ],
+  "out": [
+   "Creams and older generic pills",
+   "Biosimilars as separate rows",
+   "Candidates mainly for China",
+   "Drugs in phase 3 only for related conditions, such as psoriatic arthritis"
+  ]
+ },
+ "ibd": {
+  "in": [
+   "FDA-approved biologics and newer pills",
+   "Selected later-stage candidates (not every one)"
+  ],
+  "out": [
+   "Steroids, mesalamine and similar older treatments",
+   "Biosimilars as separate rows, including Zymfentra (injected infliximab)",
+   "Candidates mainly for China"
+  ]
+ }
+}

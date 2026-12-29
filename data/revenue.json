@@ -1,0 +1,1973 @@
+{
+ "companies": {
+  "AbbVie": {
+   "total": 61160,
+   "cur": "$",
+   "year": "2025",
+   "source": "AbbVie 2025 results",
+   "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results",
+   "us": 46603
+  },
+  "J&J": {
+   "total": 94193,
+   "cur": "$",
+   "year": "2025",
+   "source": "J&J 2025 annual report",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000200406/5045e250-3a2d-4e91-921e-58bcd00b3e40.pdf",
+   "us": 53752
+  },
+  "Novartis": {
+   "total": 54532,
+   "cur": "$",
+   "year": "2025",
+   "source": "Novartis 2025 results",
+   "url": "https://www.novartis.com/sites/novartis_com/files/q4-2025-interim-financial-report-en.pdf",
+   "us": 23331
+  },
+  "Eli Lilly": {
+   "total": 65179,
+   "cur": "$",
+   "year": "2025",
+   "source": "Lilly 2025 results",
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-fourth-quarter-2025-financial-results-and-provides",
+   "us": 43481,
+   "usSource": "Lilly 2025 10-K data",
+   "usUrl": "https://investor.lilly.com/sec-filings/sec-filing/10-k/0000059478-26-000013"
+  },
+  "Bristol Myers Squibb": {
+   "total": 48194,
+   "cur": "$",
+   "year": "2025",
+   "source": "BMS 2025 results",
+   "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_financials/quarterly_reports/2025/BMY-Q4-2025-Earnings-Press-Release.pdf",
+   "us": 33279
+  },
+  "Amgen": {
+   "total": 36751,
+   "cur": "$",
+   "year": "2025",
+   "source": "Amgen 2025 results",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results",
+   "us": 26419,
+   "usSource": "Amgen 2025 10-K data",
+   "usUrl": "https://www.amgen.com/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/investors/2025-annual-report-letter-and-10k.pdf"
+  },
+  "Pfizer": {
+   "total": 62579,
+   "cur": "$",
+   "year": "2025",
+   "source": "Pfizer 2025 results",
+   "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2025/q4/Q4-2025-PFE-Earnings-Release-FINAL2.pdf",
+   "us": 37078
+  },
+  "Takeda": {
+   "total": 4505700,
+   "cur": "¥",
+   "year": "the year to March 2026",
+   "source": "Takeda FY2025 report",
+   "url": "https://assets-dam.takeda.com/image/upload/v1780626052/Global/Investor/Financial-Results/FY2025/Q4_0605/qr2025_q4_qfr_en_20260605.pdf",
+   "us": 2164800
+  },
+  "UCB": {
+   "total": 7741,
+   "cur": "€",
+   "year": "2025",
+   "source": "UCB 2025 results",
+   "url": "https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf",
+   "gap": "UCB doesn’t give a US total, so shares use its worldwide revenue. Older brands such as Keppra aren’t broken out."
+  },
+  "Biogen": {
+   "total": 9890.6,
+   "cur": "$",
+   "year": "2025",
+   "source": "Biogen 2025 annual report",
+   "url": "https://investors.biogen.com/static-files/05644731-d13f-4279-8f89-304fa1e48827",
+   "us": 3547.9,
+   "usOf": "US product sales",
+   "usSource": "Biogen 2025 10-K data",
+   "usUrl": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013"
+  },
+  "Vertex": {
+   "total": 12001.3,
+   "cur": "$",
+   "year": "2025",
+   "source": "Vertex 2025 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000034/ex-991_q42025.htm",
+   "gap": "Vertex doesn’t split drug sales by country, so these are worldwide. Its three older cystic fibrosis drugs aren’t broken out.",
+   "us": 7548.6,
+   "usSource": "Vertex 2025 10-K data",
+   "usUrl": "https://investors.vrtx.com/sec-filings/sec-filing/10-k/0000875320-26-000056"
+  },
+  "Sun Pharma": {
+   "total": 6455,
+   "cur": "$",
+   "year": "the year to March 2026",
+   "about": true,
+   "source": "Sun Pharma FY26 annual report",
+   "url": "https://sunpharma.com/wp-content/uploads/2026/07/Chairman-MDs-Message-and-Management-Discussion-Analysis.pdf",
+   "gap": "Only Ilumya’s worldwide sales are confirmed so far."
+  },
+  "Merck": {
+   "total": 65011,
+   "cur": "$",
+   "year": "2025",
+   "source": "Merck 2025 results",
+   "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/02/4Q25-Merck-Earnings-Announcement.pdf",
+   "us": 36510,
+   "usSource": "Merck 2025 sales tables",
+   "usUrl": "https://www.msd.com/wp-content/uploads/sites/9/2026/02/4Q25-MSD-Other-Financial-Disclosures.pdf"
+  },
+  "AstraZeneca": {
+   "total": 58739,
+   "cur": "$",
+   "year": "2025",
+   "source": "AstraZeneca 2025 results",
+   "url": "https://mb.cision.com/Public/309/4305098/80ce8f98cc37eca1.pdf",
+   "us": 25450
+  },
+  "Roche/Genentech": {
+   "total": 61516,
+   "cur": "CHF ",
+   "year": "2025",
+   "source": "Roche 2025 results",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-01-29",
+   "us": 25355,
+   "usOf": "US drug sales"
+  },
+  "Novo Nordisk": {
+   "total": 309064,
+   "cur": "DKK ",
+   "year": "2025",
+   "source": "Novo Nordisk 2025 annual report",
+   "url": "https://annualreport.novonordisk.com/2025/_assets/downloads/novo-nordisk-annual-report-2025.pdf",
+   "short": true,
+   "us": 173166
+  },
+  "Sanofi": {
+   "total": 43626,
+   "cur": "€",
+   "year": "2025",
+   "source": "Sanofi 2025 results",
+   "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2026/2026-01-29-06-30-00-3228191-en.pdf",
+   "us": 22176
+  },
+  "GSK": {
+   "total": 32667,
+   "cur": "£",
+   "year": "2025",
+   "source": "GSK 2025 results",
+   "url": "https://www.investegate.co.uk/announcement/rns/gsk--gsk/final-results/9406766",
+   "us": 16859
+  },
+  "Gilead": {
+   "total": 29443,
+   "cur": "$",
+   "year": "2025",
+   "source": "Gilead 2025 results",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results",
+   "us": 20816,
+   "usOf": "US product sales"
+  },
+  "Regeneron": {
+   "total": 14343,
+   "cur": "$",
+   "year": "2025",
+   "source": "Regeneron 2025 results",
+   "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-fourth-quarter-and-full-year-2025-financial",
+   "gap": "Dupixent isn’t listed because Sanofi records its sales. Shares use Regeneron’s total revenue, which includes its cut of the profit."
+  },
+  "Vanda": {
+   "total": 216.1,
+   "cur": "$",
+   "year": "2025",
+   "source": "Vanda 2025 results",
+   "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results-302685633.html",
+   "short": true,
+   "gap": "Vanda reports one figure per drug, not split by country."
+  }
+ },
+ "drugs": {
+  "skyrizi": {
+   "company": "AbbVie",
+   "sales": 17562,
+   "change": 50,
+   "us": 15202,
+   "usChange": 51
+  },
+  "rinvoq": {
+   "company": "AbbVie",
+   "sales": 8304,
+   "change": 39,
+   "us": 5940,
+   "usChange": 40
+  },
+  "humira": {
+   "company": "AbbVie",
+   "sales": 4540,
+   "change": -50,
+   "us": 3062,
+   "usChange": -57
+  },
+  "tremfya": {
+   "company": "J&J",
+   "sales": 5155,
+   "change": 41,
+   "us": 3529,
+   "usChange": 44
+  },
+  "stelara": {
+   "company": "J&J",
+   "sales": 6078,
+   "change": -41,
+   "us": 3847,
+   "usChange": -43
+  },
+  "remicade": {
+   "company": "J&J",
+   "sales": 1768,
+   "change": 10,
+   "us": 1171,
+   "usChange": 16
+  },
+  "simponi": {
+   "company": "J&J",
+   "sales": 2668,
+   "change": 22,
+   "note": "Includes Simponi Aria, the IV version.",
+   "us": 1193,
+   "usChange": 10
+  },
+  "cosentyx": {
+   "company": "Novartis",
+   "sales": 6668,
+   "change": 9,
+   "us": 3839,
+   "usChange": 9
+  },
+  "tirzepatide": {
+   "company": "Eli Lilly",
+   "sales": 13542,
+   "change": 175,
+   "note": "Mounjaro, the same medicine for diabetes, adds another 31%.",
+   "us": 13484,
+   "usChange": 174
+  },
+  "sotyktu": {
+   "company": "Bristol Myers Squibb",
+   "sales": 291,
+   "change": 19,
+   "us": 182,
+   "usChange": -5
+  },
+  "zeposia": {
+   "company": "Bristol Myers Squibb",
+   "sales": 577,
+   "change": 2,
+   "us": 392,
+   "usChange": -3
+  },
+  "otezla": {
+   "company": "Amgen",
+   "sales": 2265,
+   "change": 7,
+   "us": 1839,
+   "usChange": 8
+  },
+  "enbrel": {
+   "company": "Amgen",
+   "sales": 2226,
+   "change": -33,
+   "us": 2199,
+   "usChange": -33
+  },
+  "xeljanz": {
+   "company": "Pfizer",
+   "sales": 1087,
+   "change": -7,
+   "us": 625,
+   "usChange": -8
+  },
+  "entyvio": {
+   "company": "Takeda",
+   "sales": 958000,
+   "change": 5,
+   "us": 623700,
+   "usChange": 1
+  },
+  "bimzelx": {
+   "company": "UCB",
+   "sales": 2227,
+   "change": 267,
+   "us": 1657,
+   "usChange": 477
+  },
+  "cimzia": {
+   "company": "UCB",
+   "sales": 1954,
+   "change": -4,
+   "us": 1208,
+   "usChange": -6
+  },
+  "tysabri": {
+   "company": "Biogen",
+   "sales": 1665.4,
+   "change": -3,
+   "us": 965,
+   "usChange": 5
+  },
+  "ilumya": {
+   "company": "Sun Pharma",
+   "sales": 796,
+   "change": 17
+  },
+  "trikafta": {
+   "company": "Vertex",
+   "sales": 10312.7,
+   "change": 1
+  },
+  "alyftrek": {
+   "company": "Vertex",
+   "sales": 837.8,
+   "change": null
+  },
+  "taltz": {
+   "company": "Eli Lilly",
+   "sales": 3563,
+   "change": 9,
+   "source": "Lilly 2025 10-K data",
+   "url": "https://investor.lilly.com/sec-filings/sec-filing/10-k/0000059478-26-000013",
+   "us": 2333,
+   "usChange": 8
+  }
+ },
+ "missing": {
+  "velsipity": "Pfizer’s results don’t list its sales separately.",
+  "icotyde": "Approved in 2026, so no full year of sales yet.",
+  "omvoh": "No confirmed full-year figure found yet.",
+  "siliq": "No sales figure found.",
+  "symdeko": "No separate sales figure confirmed yet.",
+  "orkambi": "No separate sales figure confirmed yet.",
+  "kalydeco": "No separate sales figure confirmed yet."
+ },
+ "others": [
+  {
+   "names": [
+    "mounjaro"
+   ],
+   "name": "Mounjaro",
+   "company": "Eli Lilly",
+   "sales": 22965,
+   "change": 99,
+   "note": "Zepbound, the same medicine for obesity, adds another 31%.",
+   "us": 13651,
+   "usChange": 53
+  },
+  {
+   "names": [
+    "darzalex",
+    "darzalex faspro"
+   ],
+   "name": "Darzalex",
+   "company": "J&J",
+   "sales": 14351,
+   "change": 23,
+   "us": 8266,
+   "usChange": 25
+  },
+  {
+   "names": [
+    "carvykti"
+   ],
+   "name": "Carvykti",
+   "company": "J&J",
+   "sales": 1887,
+   "change": 96,
+   "us": 1492,
+   "usChange": 72
+  },
+  {
+   "names": [
+    "erleada"
+   ],
+   "name": "Erleada",
+   "company": "J&J",
+   "sales": 3574,
+   "change": 19,
+   "us": 1453,
+   "usChange": 13
+  },
+  {
+   "names": [
+    "keytruda",
+    "keytruda qlex"
+   ],
+   "name": "Keytruda",
+   "company": "Merck",
+   "sales": 31680,
+   "change": 7,
+   "note": "Includes Keytruda Qlex.",
+   "us": 18867,
+   "usChange": 6
+  },
+  {
+   "names": [
+    "gardasil",
+    "gardasil 9"
+   ],
+   "name": "Gardasil",
+   "company": "Merck",
+   "sales": 5233,
+   "change": -39,
+   "us": 2641,
+   "usChange": 9
+  },
+  {
+   "names": [
+    "januvia",
+    "janumet"
+   ],
+   "name": "Januvia",
+   "company": "Merck",
+   "sales": 2544,
+   "change": 12,
+   "note": "Januvia and Janumet together.",
+   "us": 1267,
+   "usChange": 101
+  },
+  {
+   "names": [
+    "bridion"
+   ],
+   "name": "Bridion",
+   "company": "Merck",
+   "sales": 1841,
+   "change": 4,
+   "us": 1631,
+   "usChange": 16
+  },
+  {
+   "names": [
+    "winrevair"
+   ],
+   "name": "Winrevair",
+   "company": "Merck",
+   "sales": 1443,
+   "change": 244,
+   "us": 1358,
+   "usChange": 233
+  },
+  {
+   "names": [
+    "farxiga"
+   ],
+   "name": "Farxiga",
+   "company": "AstraZeneca",
+   "sales": 8405,
+   "change": 10,
+   "us": 1730,
+   "usChange": -1
+  },
+  {
+   "names": [
+    "tagrisso"
+   ],
+   "name": "Tagrisso",
+   "company": "AstraZeneca",
+   "sales": 7254,
+   "change": 10,
+   "us": 3064,
+   "usChange": 11
+  },
+  {
+   "names": [
+    "imfinzi"
+   ],
+   "name": "Imfinzi",
+   "company": "AstraZeneca",
+   "sales": 6063,
+   "change": 29,
+   "us": 3509,
+   "usChange": 35
+  },
+  {
+   "names": [
+    "ultomiris"
+   ],
+   "name": "Ultomiris",
+   "company": "AstraZeneca",
+   "sales": 4718,
+   "change": 20,
+   "note": "Includes Voydeya, an add-on treatment.",
+   "us": 2667,
+   "usChange": 18
+  },
+  {
+   "names": [
+    "calquence"
+   ],
+   "name": "Calquence",
+   "company": "AstraZeneca",
+   "sales": 3518,
+   "change": 12,
+   "us": 2339,
+   "usChange": 7
+  },
+  {
+   "names": [
+    "ocrevus"
+   ],
+   "name": "Ocrevus",
+   "company": "Roche/Genentech",
+   "sales": 7010,
+   "change": null,
+   "us": 4874,
+   "usChange": 7
+  },
+  {
+   "names": [
+    "hemlibra"
+   ],
+   "name": "Hemlibra",
+   "company": "Roche/Genentech",
+   "sales": 4754,
+   "change": null,
+   "us": 2665,
+   "usChange": 6
+  },
+  {
+   "names": [
+    "vabysmo"
+   ],
+   "name": "Vabysmo",
+   "company": "Roche/Genentech",
+   "sales": 4102,
+   "change": null,
+   "us": 2857,
+   "usChange": 3
+  },
+  {
+   "names": [
+    "tecentriq"
+   ],
+   "name": "Tecentriq",
+   "company": "Roche/Genentech",
+   "sales": 3566,
+   "change": null,
+   "us": 1640,
+   "usChange": -2
+  },
+  {
+   "names": [
+    "xolair"
+   ],
+   "name": "Xolair",
+   "company": "Roche/Genentech",
+   "sales": 3075,
+   "change": null,
+   "us": 3075,
+   "usChange": 32
+  },
+  {
+   "names": [
+    "ozempic"
+   ],
+   "name": "Ozempic",
+   "company": "Novo Nordisk",
+   "sales": 127089,
+   "change": 6,
+   "note": "Wegovy, the same medicine for obesity, adds another 29%.",
+   "us": 88467,
+   "usChange": 5
+  },
+  {
+   "names": [
+    "wegovy"
+   ],
+   "name": "Wegovy",
+   "company": "Novo Nordisk",
+   "sales": 79106,
+   "change": 36,
+   "note": "Ozempic, the same medicine for diabetes, adds another 51%.",
+   "us": 51015,
+   "usChange": 11
+  },
+  {
+   "names": [
+    "rybelsus"
+   ],
+   "name": "Rybelsus",
+   "company": "Novo Nordisk",
+   "sales": 22093,
+   "change": -5,
+   "note": "The pill form of the medicine in Ozempic.",
+   "us": 8833,
+   "usChange": -18
+  },
+  {
+   "names": [
+    "botox"
+   ],
+   "name": "Botox Therapeutic",
+   "company": "AbbVie",
+   "sales": 3769,
+   "change": 15,
+   "note": "Medical uses only. Botox Cosmetic adds another 3%.",
+   "us": 3151,
+   "usChange": 16
+  },
+  {
+   "names": [
+    "vraylar"
+   ],
+   "name": "Vraylar",
+   "company": "AbbVie",
+   "sales": 3621,
+   "change": 11,
+   "us": 3612,
+   "usChange": 11
+  },
+  {
+   "names": [
+    "imbruvica"
+   ],
+   "name": "Imbruvica",
+   "company": "AbbVie",
+   "sales": 2869,
+   "change": -14,
+   "note": "AbbVie’s part. J&J reports its own.",
+   "us": 2048,
+   "usChange": -16
+  },
+  {
+   "names": [
+    "venclexta"
+   ],
+   "name": "Venclexta",
+   "company": "AbbVie",
+   "sales": 2792,
+   "change": 8,
+   "us": 1306,
+   "usChange": 6
+  },
+  {
+   "names": [
+    "botox cosmetic"
+   ],
+   "name": "Botox Cosmetic",
+   "company": "AbbVie",
+   "sales": 2602,
+   "change": -4,
+   "us": 1504,
+   "usChange": -11
+  },
+  {
+   "names": [
+    "creon"
+   ],
+   "name": "Creon",
+   "company": "AbbVie",
+   "sales": 1512,
+   "change": 9,
+   "us": 1512,
+   "usChange": 9
+  },
+  {
+   "names": [
+    "mavyret"
+   ],
+   "name": "Mavyret",
+   "company": "AbbVie",
+   "sales": 1317,
+   "change": 0,
+   "us": 635,
+   "usChange": 7
+  },
+  {
+   "names": [
+    "ubrelvy"
+   ],
+   "name": "Ubrelvy",
+   "company": "AbbVie",
+   "sales": 1271,
+   "change": 26,
+   "us": 1239,
+   "usChange": 26
+  },
+  {
+   "names": [
+    "qulipta"
+   ],
+   "name": "Qulipta",
+   "company": "AbbVie",
+   "sales": 1036,
+   "change": 57,
+   "us": 906,
+   "usChange": 44
+  },
+  {
+   "names": [
+    "invega sustenna",
+    "invega trinza",
+    "invega hafyera"
+   ],
+   "name": "Invega Sustenna",
+   "company": "J&J",
+   "sales": 3810,
+   "change": -10,
+   "note": "Includes Invega Trinza and Invega Hafyera.",
+   "us": 2725,
+   "usChange": -13
+  },
+  {
+   "names": [
+    "imbruvica"
+   ],
+   "name": "Imbruvica",
+   "company": "J&J",
+   "sales": 2823,
+   "change": -7,
+   "note": "J&J’s part. AbbVie reports its own.",
+   "us": 892,
+   "usChange": -13
+  },
+  {
+   "names": [
+    "xarelto"
+   ],
+   "name": "Xarelto",
+   "company": "J&J",
+   "sales": 2633,
+   "change": 11,
+   "us": 2633,
+   "usChange": 11
+  },
+  {
+   "names": [
+    "spravato"
+   ],
+   "name": "Spravato",
+   "company": "J&J",
+   "sales": 1696,
+   "change": 57,
+   "us": 1485,
+   "usChange": 60
+  },
+  {
+   "names": [
+    "entresto"
+   ],
+   "name": "Entresto",
+   "company": "Novartis",
+   "sales": 7748,
+   "change": -1,
+   "us": 3285,
+   "usChange": -19
+  },
+  {
+   "names": [
+    "kisqali"
+   ],
+   "name": "Kisqali",
+   "company": "Novartis",
+   "sales": 4783,
+   "change": 58,
+   "us": 2975,
+   "usChange": 77
+  },
+  {
+   "names": [
+    "kesimpta"
+   ],
+   "name": "Kesimpta",
+   "company": "Novartis",
+   "sales": 4426,
+   "change": 37,
+   "us": 2943,
+   "usChange": 35
+  },
+  {
+   "names": [
+    "tafinlar",
+    "mekinist"
+   ],
+   "name": "Tafinlar and Mekinist",
+   "company": "Novartis",
+   "sales": 2215,
+   "change": 8,
+   "us": 867,
+   "usChange": 2
+  },
+  {
+   "names": [
+    "jakavi"
+   ],
+   "name": "Jakavi",
+   "company": "Novartis",
+   "sales": 2110,
+   "change": 9,
+   "note": "Sold as Jakafi in the US, by Incyte.",
+   "out": true
+  },
+  {
+   "names": [
+    "pluvicto"
+   ],
+   "name": "Pluvicto",
+   "company": "Novartis",
+   "sales": 1994,
+   "change": 43,
+   "us": 1596,
+   "usChange": 38
+  },
+  {
+   "names": [
+    "ilaris"
+   ],
+   "name": "Ilaris",
+   "company": "Novartis",
+   "sales": 1883,
+   "change": 25,
+   "us": 1041,
+   "usChange": 30
+  },
+  {
+   "names": [
+    "xolair"
+   ],
+   "name": "Xolair",
+   "company": "Novartis",
+   "sales": 1723,
+   "change": 5,
+   "note": "Novartis’s sales outside the US. Roche reports the US.",
+   "out": true
+  },
+  {
+   "names": [
+    "scemblix"
+   ],
+   "name": "Scemblix",
+   "company": "Novartis",
+   "sales": 1285,
+   "change": 87,
+   "us": 824,
+   "usChange": 89
+  },
+  {
+   "names": [
+    "leqvio"
+   ],
+   "name": "Leqvio",
+   "company": "Novartis",
+   "sales": 1198,
+   "change": 59,
+   "us": 575,
+   "usChange": 49
+  },
+  {
+   "names": [
+    "verzenio"
+   ],
+   "name": "Verzenio",
+   "company": "Eli Lilly",
+   "sales": 5723,
+   "change": 8,
+   "us": 3464,
+   "usChange": 1
+  },
+  {
+   "names": [
+    "trulicity"
+   ],
+   "name": "Trulicity",
+   "company": "Eli Lilly",
+   "sales": 4276,
+   "change": -19,
+   "source": "Lilly 2025 10-K data",
+   "url": "https://investor.lilly.com/sec-filings/sec-filing/10-k/0000059478-26-000013",
+   "us": 2914,
+   "usChange": -21
+  },
+  {
+   "names": [
+    "jardiance"
+   ],
+   "name": "Jardiance",
+   "company": "Eli Lilly",
+   "sales": 3432,
+   "change": 3,
+   "note": "Lilly’s part. Boehringer Ingelheim reports its own.",
+   "source": "Lilly 2025 10-K data",
+   "url": "https://investor.lilly.com/sec-filings/sec-filing/10-k/0000059478-26-000013",
+   "us": 1582,
+   "usChange": -1
+  },
+  {
+   "names": [
+    "eliquis"
+   ],
+   "name": "Eliquis",
+   "company": "Bristol Myers Squibb",
+   "sales": 14443,
+   "change": 8,
+   "note": "Shared with Pfizer, which reports its own part.",
+   "us": 10239,
+   "usChange": 6
+  },
+  {
+   "names": [
+    "opdivo"
+   ],
+   "name": "Opdivo",
+   "company": "Bristol Myers Squibb",
+   "sales": 10049,
+   "change": 8,
+   "us": 5904,
+   "usChange": 10
+  },
+  {
+   "names": [
+    "orencia"
+   ],
+   "name": "Orencia",
+   "company": "Bristol Myers Squibb",
+   "sales": 3705,
+   "change": 1,
+   "us": 2736,
+   "usChange": -1
+  },
+  {
+   "names": [
+    "revlimid"
+   ],
+   "name": "Revlimid",
+   "company": "Bristol Myers Squibb",
+   "sales": 2951,
+   "change": -49,
+   "us": 2535,
+   "usChange": -49
+  },
+  {
+   "names": [
+    "yervoy"
+   ],
+   "name": "Yervoy",
+   "company": "Bristol Myers Squibb",
+   "sales": 2900,
+   "change": 15,
+   "us": 1825,
+   "usChange": 14
+  },
+  {
+   "names": [
+    "pomalyst"
+   ],
+   "name": "Pomalyst",
+   "company": "Bristol Myers Squibb",
+   "sales": 2733,
+   "change": -23,
+   "us": 2341,
+   "usChange": -13
+  },
+  {
+   "names": [
+    "reblozyl"
+   ],
+   "name": "Reblozyl",
+   "company": "Bristol Myers Squibb",
+   "sales": 2327,
+   "change": 31,
+   "us": 1888,
+   "usChange": 31
+  },
+  {
+   "names": [
+    "breyanzi"
+   ],
+   "name": "Breyanzi",
+   "company": "Bristol Myers Squibb",
+   "sales": 1358,
+   "change": 82,
+   "us": 994,
+   "usChange": 68
+  },
+  {
+   "names": [
+    "opdualag"
+   ],
+   "name": "Opdualag",
+   "company": "Bristol Myers Squibb",
+   "sales": 1185,
+   "change": 28,
+   "us": 1045,
+   "usChange": 20
+  },
+  {
+   "names": [
+    "camzyos"
+   ],
+   "name": "Camzyos",
+   "company": "Bristol Myers Squibb",
+   "sales": 1068,
+   "change": 77,
+   "us": 863,
+   "usChange": 59
+  },
+  {
+   "names": [
+    "prolia"
+   ],
+   "name": "Prolia",
+   "company": "Amgen",
+   "sales": 4414,
+   "change": 1,
+   "us": 2978,
+   "usChange": 3
+  },
+  {
+   "names": [
+    "repatha"
+   ],
+   "name": "Repatha",
+   "company": "Amgen",
+   "sales": 3016,
+   "change": 36,
+   "us": 1663,
+   "usChange": 46
+  },
+  {
+   "names": [
+    "evenity"
+   ],
+   "name": "Evenity",
+   "company": "Amgen",
+   "sales": 2100,
+   "change": 34,
+   "us": 1600,
+   "usChange": 41
+  },
+  {
+   "names": [
+    "xgeva"
+   ],
+   "name": "Xgeva",
+   "company": "Amgen",
+   "sales": 2084,
+   "change": -6,
+   "us": 1355,
+   "usChange": -10
+  },
+  {
+   "names": [
+    "tepezza"
+   ],
+   "name": "Tepezza",
+   "company": "Amgen",
+   "sales": 1903,
+   "change": 3,
+   "us": 1758,
+   "usChange": -4
+  },
+  {
+   "names": [
+    "blincyto"
+   ],
+   "name": "Blincyto",
+   "company": "Amgen",
+   "sales": 1559,
+   "change": 28,
+   "us": 1049,
+   "usChange": 31
+  },
+  {
+   "names": [
+    "nplate"
+   ],
+   "name": "Nplate",
+   "company": "Amgen",
+   "sales": 1524,
+   "change": 5,
+   "us": 1027,
+   "usChange": 6
+  },
+  {
+   "names": [
+    "tezspire"
+   ],
+   "name": "Tezspire",
+   "company": "Amgen",
+   "sales": 1478,
+   "change": 52,
+   "note": "Amgen’s part. AstraZeneca reports its own.",
+   "us": 1478,
+   "usChange": 52
+  },
+  {
+   "names": [
+    "krystexxa"
+   ],
+   "name": "Krystexxa",
+   "company": "Amgen",
+   "sales": 1340,
+   "change": 13,
+   "us": 1340,
+   "usChange": 13
+  },
+  {
+   "names": [
+    "eliquis"
+   ],
+   "name": "Eliquis",
+   "company": "Pfizer",
+   "sales": 7961,
+   "change": 8,
+   "note": "Shared with Bristol Myers Squibb, which reports its own part.",
+   "us": 5148,
+   "usChange": 7
+  },
+  {
+   "names": [
+    "prevnar 20",
+    "prevnar 13",
+    "prevnar"
+   ],
+   "name": "Prevnar",
+   "company": "Pfizer",
+   "sales": 6494,
+   "change": 1,
+   "us": 4151,
+   "usChange": -2
+  },
+  {
+   "names": [
+    "vyndaqel",
+    "vyndamax"
+   ],
+   "name": "Vyndaqel",
+   "company": "Pfizer",
+   "sales": 6380,
+   "change": 17,
+   "note": "Includes Vyndamax.",
+   "us": 3834,
+   "usChange": 8
+  },
+  {
+   "names": [
+    "comirnaty"
+   ],
+   "name": "Comirnaty",
+   "company": "Pfizer",
+   "sales": 4367,
+   "change": -18,
+   "us": 1663,
+   "usChange": -17
+  },
+  {
+   "names": [
+    "ibrance"
+   ],
+   "name": "Ibrance",
+   "company": "Pfizer",
+   "sales": 4122,
+   "change": -6,
+   "us": 2710,
+   "usChange": -5
+  },
+  {
+   "names": [
+    "paxlovid"
+   ],
+   "name": "Paxlovid",
+   "company": "Pfizer",
+   "sales": 2362,
+   "change": -59,
+   "us": 1891,
+   "usChange": -59
+  },
+  {
+   "names": [
+    "xtandi"
+   ],
+   "name": "Xtandi",
+   "company": "Pfizer",
+   "sales": 2194,
+   "change": 8,
+   "us": 2194,
+   "usChange": 8
+  },
+  {
+   "names": [
+    "padcev"
+   ],
+   "name": "Padcev",
+   "company": "Pfizer",
+   "sales": 1940,
+   "change": 22,
+   "us": 1902,
+   "usChange": 22
+  },
+  {
+   "names": [
+    "nurtec odt"
+   ],
+   "name": "Nurtec ODT",
+   "company": "Pfizer",
+   "sales": 1424,
+   "change": 13,
+   "us": 1322,
+   "usChange": 11
+  },
+  {
+   "names": [
+    "abrysvo"
+   ],
+   "name": "Abrysvo",
+   "company": "Pfizer",
+   "sales": 1033,
+   "change": 37,
+   "us": 542,
+   "usChange": -9
+  },
+  {
+   "names": [],
+   "name": "Immunoglobulins",
+   "company": "Takeda",
+   "sales": 790600,
+   "change": 4,
+   "note": "Antibody infusions such as Gammagard Liquid and Hyqvia.",
+   "group": true,
+   "us": 561800,
+   "usChange": 1
+  },
+  {
+   "names": [
+    "takhzyro"
+   ],
+   "name": "Takhzyro",
+   "company": "Takeda",
+   "sales": 223900,
+   "change": 0,
+   "us": 140700,
+   "usChange": -6
+  },
+  {
+   "names": [
+    "vyvanse"
+   ],
+   "name": "Vyvanse",
+   "company": "Takeda",
+   "sales": 203200,
+   "change": -42,
+   "us": 82100,
+   "usChange": -65
+  },
+  {
+   "names": [
+    "gattex"
+   ],
+   "name": "Gattex",
+   "company": "Takeda",
+   "sales": 145700,
+   "change": 0,
+   "us": 106900,
+   "usChange": 0
+  },
+  {
+   "names": [
+    "adcetris"
+   ],
+   "name": "Adcetris",
+   "company": "Takeda",
+   "sales": 140200,
+   "change": 9,
+   "note": "Sales outside the US. Pfizer sells it in the US.",
+   "out": true
+  },
+  {
+   "names": [
+    "briviact"
+   ],
+   "name": "Briviact",
+   "company": "UCB",
+   "sales": 758,
+   "change": 11,
+   "us": 578,
+   "usChange": 7
+  },
+  {
+   "names": [
+    "fintepla"
+   ],
+   "name": "Fintepla",
+   "company": "UCB",
+   "sales": 427,
+   "change": 26,
+   "us": 355,
+   "usChange": 21
+  },
+  {
+   "names": [
+    "rystiggo"
+   ],
+   "name": "Rystiggo",
+   "company": "UCB",
+   "sales": 332,
+   "change": 65,
+   "us": 270,
+   "usChange": 47
+  },
+  {
+   "names": [
+    "spinraza"
+   ],
+   "name": "Spinraza",
+   "company": "Biogen",
+   "sales": 1546.8,
+   "change": -2,
+   "source": "Biogen 2025 10-K data",
+   "url": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013",
+   "us": 625.5,
+   "usChange": 0
+  },
+  {
+   "names": [
+    "vumerity"
+   ],
+   "name": "Vumerity",
+   "company": "Biogen",
+   "sales": 746.8,
+   "change": 19,
+   "source": "Biogen 2025 10-K data",
+   "url": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013",
+   "us": 651.2,
+   "usChange": 21
+  },
+  {
+   "names": [
+    "avonex"
+   ],
+   "name": "Avonex",
+   "company": "Biogen",
+   "sales": 695.5,
+   "change": -2,
+   "source": "Biogen 2025 10-K data",
+   "url": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013",
+   "us": 482.9,
+   "usChange": 7
+  },
+  {
+   "names": [
+    "tecfidera"
+   ],
+   "name": "Tecfidera",
+   "company": "Biogen",
+   "sales": 679.7,
+   "change": -30,
+   "source": "Biogen 2025 10-K data",
+   "url": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013",
+   "us": 168.5,
+   "usChange": 0
+  },
+  {
+   "names": [
+    "skyclarys"
+   ],
+   "name": "Skyclarys",
+   "company": "Biogen",
+   "sales": 520.5,
+   "change": 36,
+   "source": "Biogen 2025 10-K data",
+   "url": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013",
+   "us": 310.6,
+   "usChange": 3
+  },
+  {
+   "names": [
+    "proquad",
+    "m-m-r ii",
+    "varivax"
+   ],
+   "name": "Measles and chickenpox vaccines",
+   "company": "Merck",
+   "sales": 2451,
+   "change": -1,
+   "note": "ProQuad, M-M-R II and Varivax together.",
+   "us": 1885,
+   "usChange": -2
+  },
+  {
+   "names": [
+    "lynparza"
+   ],
+   "name": "Lynparza",
+   "company": "Merck",
+   "sales": 1450,
+   "change": 11,
+   "note": "Merck’s share of profit. AstraZeneca reports the sales.",
+   "us": 683,
+   "usChange": 9
+  },
+  {
+   "names": [
+    "lynparza"
+   ],
+   "name": "Lynparza",
+   "company": "AstraZeneca",
+   "sales": 3279,
+   "change": 7,
+   "note": "Merck shares the profit.",
+   "us": 1434,
+   "usChange": 8
+  },
+  {
+   "names": [
+    "symbicort"
+   ],
+   "name": "Symbicort",
+   "company": "AstraZeneca",
+   "sales": 2885,
+   "change": 0,
+   "us": 1193,
+   "usChange": 1
+  },
+  {
+   "names": [
+    "enhertu"
+   ],
+   "name": "Enhertu",
+   "company": "AstraZeneca",
+   "sales": 2775,
+   "change": 40,
+   "note": "AstraZeneca’s part. Daiichi Sankyo reports its own.",
+   "us": 1176,
+   "usChange": 32
+  },
+  {
+   "names": [
+    "fasenra"
+   ],
+   "name": "Fasenra",
+   "company": "AstraZeneca",
+   "sales": 1981,
+   "change": 17,
+   "us": 1195,
+   "usChange": 14
+  },
+  {
+   "names": [
+    "perjeta"
+   ],
+   "name": "Perjeta",
+   "company": "Roche/Genentech",
+   "sales": 2968,
+   "change": null,
+   "us": 1268,
+   "usChange": 0
+  },
+  {
+   "names": [
+    "actemra"
+   ],
+   "name": "Actemra",
+   "company": "Roche/Genentech",
+   "sales": 2470,
+   "change": null,
+   "us": 1206,
+   "usChange": -4
+  },
+  {
+   "names": [
+    "phesgo"
+   ],
+   "name": "Phesgo",
+   "company": "Roche/Genentech",
+   "sales": 2441,
+   "change": null,
+   "us": 708,
+   "usChange": 31
+  },
+  {
+   "names": [],
+   "name": "Insulins",
+   "company": "Novo Nordisk",
+   "sales": 53137,
+   "change": -4,
+   "note": "All of its insulin brands together.",
+   "group": true,
+   "us": 15234,
+   "usChange": -2
+  },
+  {
+   "names": [
+    "dupixent"
+   ],
+   "name": "Dupixent",
+   "company": "Sanofi",
+   "sales": 15714,
+   "change": 20,
+   "note": "Regeneron shares the profit.",
+   "us": 11538,
+   "usChange": 27
+  },
+  {
+   "names": [],
+   "name": "Childhood vaccines",
+   "company": "Sanofi",
+   "sales": 2554,
+   "change": -7,
+   "note": "Polio, whooping cough and Hib vaccines together.",
+   "group": true,
+   "us": 632,
+   "usChange": -3
+  },
+  {
+   "names": [],
+   "name": "Flu and COVID-19 vaccines",
+   "company": "Sanofi",
+   "sales": 2314,
+   "change": -9,
+   "group": true,
+   "us": 1328,
+   "usChange": -2
+  },
+  {
+   "names": [
+    "beyfortus"
+   ],
+   "name": "Beyfortus",
+   "company": "Sanofi",
+   "sales": 1781,
+   "change": 6,
+   "us": 723,
+   "usChange": -28
+  },
+  {
+   "names": [
+    "lantus"
+   ],
+   "name": "Lantus",
+   "company": "Sanofi",
+   "sales": 1733,
+   "change": 6,
+   "us": 808,
+   "usChange": 32
+  },
+  {
+   "names": [
+    "toujeo"
+   ],
+   "name": "Toujeo",
+   "company": "Sanofi",
+   "sales": 1345,
+   "change": 10,
+   "us": 240,
+   "usChange": 15
+  },
+  {
+   "names": [
+    "altuviiio"
+   ],
+   "name": "Altuviiio",
+   "company": "Sanofi",
+   "sales": 1160,
+   "change": 70,
+   "us": 979,
+   "usChange": 67
+  },
+  {
+   "names": [
+    "fabrazyme"
+   ],
+   "name": "Fabrazyme",
+   "company": "Sanofi",
+   "sales": 1019,
+   "change": -3,
+   "us": 508,
+   "usChange": 0
+  },
+  {
+   "names": [
+    "shingrix"
+   ],
+   "name": "Shingrix",
+   "company": "GSK",
+   "sales": 3558,
+   "change": 6,
+   "us": 1200,
+   "usChange": -17
+  },
+  {
+   "names": [
+    "trelegy ellipta",
+    "trelegy"
+   ],
+   "name": "Trelegy",
+   "company": "GSK",
+   "sales": 2986,
+   "change": 11,
+   "us": 2183,
+   "usChange": 13
+  },
+  {
+   "names": [
+    "dovato"
+   ],
+   "name": "Dovato",
+   "company": "GSK",
+   "sales": 2678,
+   "change": 20,
+   "us": 1511,
+   "usChange": 23
+  },
+  {
+   "names": [
+    "nucala"
+   ],
+   "name": "Nucala",
+   "company": "GSK",
+   "sales": 2008,
+   "change": 13,
+   "us": 1040,
+   "usChange": 10
+  },
+  {
+   "names": [
+    "benlysta"
+   ],
+   "name": "Benlysta",
+   "company": "GSK",
+   "sales": 1773,
+   "change": 19,
+   "us": 1464,
+   "usChange": 23
+  },
+  {
+   "names": [
+    "cabenuva"
+   ],
+   "name": "Cabenuva",
+   "company": "GSK",
+   "sales": 1402,
+   "change": 38,
+   "us": 1160,
+   "usChange": 44
+  },
+  {
+   "names": [
+    "tivicay"
+   ],
+   "name": "Tivicay",
+   "company": "GSK",
+   "sales": 1323,
+   "change": -2,
+   "us": 801,
+   "usChange": 6
+  },
+  {
+   "names": [
+    "bexsero"
+   ],
+   "name": "Bexsero",
+   "company": "GSK",
+   "sales": 1150,
+   "change": 14,
+   "us": 358,
+   "usChange": 1
+  },
+  {
+   "names": [
+    "biktarvy"
+   ],
+   "name": "Biktarvy",
+   "company": "Gilead",
+   "sales": 14333,
+   "change": 7,
+   "us": 11467,
+   "usChange": 6
+  },
+  {
+   "names": [
+    "descovy"
+   ],
+   "name": "Descovy",
+   "company": "Gilead",
+   "sales": 2757,
+   "change": 31,
+   "us": 2559,
+   "usChange": 35
+  },
+  {
+   "names": [
+    "genvoya"
+   ],
+   "name": "Genvoya",
+   "company": "Gilead",
+   "sales": 1498,
+   "change": -15,
+   "us": 1281,
+   "usChange": -14
+  },
+  {
+   "names": [
+    "yescarta"
+   ],
+   "name": "Yescarta",
+   "company": "Gilead",
+   "sales": 1495,
+   "change": -5,
+   "us": 595,
+   "usChange": -10
+  },
+  {
+   "names": [
+    "trodelvy"
+   ],
+   "name": "Trodelvy",
+   "company": "Gilead",
+   "sales": 1397,
+   "change": 6,
+   "us": 877,
+   "usChange": -3
+  },
+  {
+   "names": [
+    "epclusa"
+   ],
+   "name": "Epclusa",
+   "company": "Gilead",
+   "sales": 1272,
+   "change": -20,
+   "note": "Includes Gilead’s own generic version.",
+   "us": 636,
+   "usChange": -31
+  },
+  {
+   "names": [
+    "odefsey"
+   ],
+   "name": "Odefsey",
+   "company": "Gilead",
+   "sales": 1167,
+   "change": -9,
+   "us": 881,
+   "usChange": -8
+  },
+  {
+   "names": [
+    "vemlidy"
+   ],
+   "name": "Vemlidy",
+   "company": "Gilead",
+   "sales": 1070,
+   "change": 12,
+   "us": 507,
+   "usChange": 4
+  },
+  {
+   "names": [
+    "eylea"
+   ],
+   "name": "Eylea",
+   "company": "Regeneron",
+   "sales": 2748,
+   "change": -42,
+   "us": 2748,
+   "usChange": -42
+  },
+  {
+   "names": [
+    "libtayo"
+   ],
+   "name": "Libtayo",
+   "company": "Regeneron",
+   "sales": 1453,
+   "change": 19,
+   "us": 945,
+   "usChange": 20
+  },
+  {
+   "names": [
+    "eylea hd"
+   ],
+   "name": "Eylea HD",
+   "company": "Regeneron",
+   "sales": 1637,
+   "change": 36,
+   "us": 1637,
+   "usChange": 36
+  },
+  {
+   "names": [
+    "praluent"
+   ],
+   "name": "Praluent",
+   "company": "Regeneron",
+   "sales": 262,
+   "change": 8,
+   "us": 262,
+   "usChange": 8
+  },
+  {
+   "names": [
+    "evkeeza"
+   ],
+   "name": "Evkeeza",
+   "company": "Regeneron",
+   "sales": 162,
+   "change": 29,
+   "us": 162,
+   "usChange": 29
+  },
+  {
+   "names": [
+    "fanapt"
+   ],
+   "name": "Fanapt",
+   "company": "Vanda",
+   "sales": 117.3,
+   "change": 24
+  },
+  {
+   "names": [
+    "hetlioz"
+   ],
+   "name": "Hetlioz",
+   "company": "Vanda",
+   "sales": 71.4,
+   "change": -7
+  },
+  {
+   "names": [
+    "ponvory"
+   ],
+   "name": "Ponvory",
+   "company": "Vanda",
+   "sales": 27.4,
+   "change": -2
+  },
+  {
+   "names": [
+    "strensiq"
+   ],
+   "name": "Strensiq",
+   "company": "AstraZeneca",
+   "sales": 1678,
+   "change": 19,
+   "us": 1332,
+   "usChange": 14
+  },
+  {
+   "names": [
+    "soliris"
+   ],
+   "name": "Soliris",
+   "company": "AstraZeneca",
+   "sales": 1837,
+   "change": -29,
+   "us": 1092,
+   "usChange": -28
+  },
+  {
+   "names": [
+    "lorbrena"
+   ],
+   "name": "Lorbrena",
+   "company": "Pfizer",
+   "sales": 1023,
+   "change": 40,
+   "us": 914,
+   "usChange": 46
+  },
+  {
+   "names": [
+    "adcetris"
+   ],
+   "name": "Adcetris",
+   "company": "Pfizer",
+   "sales": 907,
+   "change": -17,
+   "us": 885,
+   "usChange": -16,
+   "note": "US and Canada only. Takeda sells it elsewhere."
+  },
+  {
+   "names": [
+    "triumeq"
+   ],
+   "name": "Triumeq",
+   "company": "GSK",
+   "sales": 991,
+   "change": -25,
+   "us": 728,
+   "usChange": -21
+  },
+  {
+   "names": [
+    "jemperli"
+   ],
+   "name": "Jemperli",
+   "company": "GSK",
+   "sales": 861,
+   "change": 84,
+   "us": 647,
+   "usChange": 74
+  },
+  {
+   "names": [
+    "trintellix"
+   ],
+   "name": "Trintellix",
+   "company": "Takeda",
+   "sales": 121800,
+   "change": -3,
+   "us": 107100,
+   "usChange": -5
+  },
+  {
+   "names": [
+    "alprolix"
+   ],
+   "name": "Alprolix",
+   "company": "Sanofi",
+   "sales": 603,
+   "change": 3,
+   "us": 454,
+   "usChange": 2
+  },
+  {
+   "names": [
+    "zurzuvae"
+   ],
+   "name": "Zurzuvae",
+   "company": "Biogen",
+   "sales": 195.1,
+   "change": 170,
+   "us": 195.1,
+   "usChange": 170,
+   "note": "US sales only.",
+   "source": "Biogen 2025 10-K data",
+   "url": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013"
+  },
+  {
+   "names": [
+    "casgevy"
+   ],
+   "name": "Casgevy",
+   "company": "Vertex",
+   "sales": 115.8,
+   "change": 1058,
+   "source": "Vertex 2025 10-K data",
+   "url": "https://investors.vrtx.com/sec-filings/sec-filing/10-k/0000875320-26-000056"
+  },
+  {
+   "names": [
+    "journavx"
+   ],
+   "name": "Journavx",
+   "company": "Vertex",
+   "sales": 59.6,
+   "change": null,
+   "source": "Vertex 2025 10-K data",
+   "url": "https://investors.vrtx.com/sec-filings/sec-filing/10-k/0000875320-26-000056"
+  }
+ ]
+}

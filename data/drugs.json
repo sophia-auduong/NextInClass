@@ -1,0 +1,685 @@
+[
+ {
+  "id": "skyrizi",
+  "brand": "Skyrizi",
+  "generic": "risankizumab",
+  "company": "AbbVie",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-23 p19",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "risankizumab",
+  "terms": [
+   "risankizumab"
+  ],
+  "indications": [
+   "pso",
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "tremfya",
+  "brand": "Tremfya",
+  "generic": "guselkumab",
+  "company": "J&J",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-23 p19",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "guselkumab",
+  "terms": [
+   "guselkumab"
+  ],
+  "indications": [
+   "pso",
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "ilumya",
+  "brand": "Ilumya",
+  "generic": "tildrakizumab",
+  "company": "Sun Pharma",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-23 p19",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "tildrakizumab",
+  "terms": [
+   "tildrakizumab"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "omvoh",
+  "brand": "Omvoh",
+  "generic": "mirikizumab",
+  "company": "Eli Lilly",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-23 p19",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "mirikizumab",
+  "terms": [
+   "mirikizumab"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "icotyde",
+  "brand": "Icotyde",
+  "generic": "icotrokinra",
+  "company": "J&J",
+  "modality": "Oral peptide",
+  "mechanism": "IL-23 receptor",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "icotrokinra",
+  "terms": [
+   "icotrokinra",
+   "JNJ-77242113"
+  ],
+  "indications": [
+   "pso",
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "stelara",
+  "brand": "Stelara",
+  "generic": "ustekinumab",
+  "company": "J&J",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-12/23 p40",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "ustekinumab",
+  "labelBrand": "stelara",
+  "terms": [
+   "ustekinumab"
+  ],
+  "indications": [
+   "pso",
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "cosentyx",
+  "brand": "Cosentyx",
+  "generic": "secukinumab",
+  "company": "Novartis",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-17A",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "secukinumab",
+  "terms": [
+   "secukinumab"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "taltz",
+  "brand": "Taltz",
+  "generic": "ixekizumab",
+  "company": "Eli Lilly",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-17A",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "ixekizumab",
+  "terms": [
+   "ixekizumab"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "bimzelx",
+  "brand": "Bimzelx",
+  "generic": "bimekizumab",
+  "company": "UCB",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-17A/F",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "bimekizumab",
+  "terms": [
+   "bimekizumab"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "sotyktu",
+  "brand": "Sotyktu",
+  "generic": "deucravacitinib",
+  "company": "Bristol Myers Squibb",
+  "modality": "Small molecule",
+  "mechanism": "TYK2",
+  "pathway": "JAK/TYK2 signaling",
+  "label": "deucravacitinib",
+  "terms": [
+   "deucravacitinib"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "otezla",
+  "brand": "Otezla",
+  "generic": "apremilast",
+  "company": "Amgen",
+  "modality": "Small molecule",
+  "mechanism": "PDE4",
+  "pathway": "PDE4 / cAMP",
+  "label": "apremilast",
+  "labelBrand": "otezla",
+  "terms": [
+   "apremilast"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "humira",
+  "brand": "Humira",
+  "generic": "adalimumab",
+  "company": "AbbVie",
+  "modality": "Monoclonal antibody",
+  "mechanism": "TNF-α",
+  "pathway": "TNF",
+  "label": "adalimumab",
+  "labelBrand": "humira",
+  "labelMaker": "AbbVie",
+  "terms": [
+   "adalimumab"
+  ],
+  "indications": [
+   "pso",
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "entyvio",
+  "brand": "Entyvio",
+  "generic": "vedolizumab",
+  "company": "Takeda",
+  "modality": "Monoclonal antibody",
+  "mechanism": "α4β7 integrin",
+  "pathway": "Lymphocyte trafficking",
+  "label": "vedolizumab",
+  "terms": [
+   "vedolizumab"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "rinvoq",
+  "brand": "Rinvoq",
+  "generic": "upadacitinib",
+  "company": "AbbVie",
+  "modality": "Small molecule",
+  "mechanism": "JAK",
+  "pathway": "JAK/TYK2 signaling",
+  "label": "upadacitinib",
+  "terms": [
+   "upadacitinib"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "xeljanz",
+  "brand": "Xeljanz",
+  "generic": "tofacitinib",
+  "company": "Pfizer",
+  "modality": "Small molecule",
+  "mechanism": "JAK",
+  "pathway": "JAK/TYK2 signaling",
+  "label": "tofacitinib",
+  "labelBrand": "xeljanz",
+  "terms": [
+   "tofacitinib"
+  ],
+  "indications": [
+   "uc"
+  ]
+ },
+ {
+  "id": "velsipity",
+  "brand": "Velsipity",
+  "generic": "etrasimod",
+  "company": "Pfizer",
+  "modality": "Small molecule",
+  "mechanism": "S1P receptor",
+  "pathway": "Lymphocyte trafficking",
+  "label": "etrasimod",
+  "terms": [
+   "etrasimod"
+  ],
+  "indications": [
+   "uc"
+  ]
+ },
+ {
+  "id": "zeposia",
+  "brand": "Zeposia",
+  "generic": "ozanimod",
+  "company": "Bristol Myers Squibb",
+  "modality": "Small molecule",
+  "mechanism": "S1P receptor",
+  "pathway": "Lymphocyte trafficking",
+  "label": "ozanimod",
+  "terms": [
+   "ozanimod"
+  ],
+  "indications": [
+   "uc"
+  ]
+ },
+ {
+  "id": "zasocitinib",
+  "brand": null,
+  "generic": "zasocitinib",
+  "company": "Takeda",
+  "modality": "Small molecule",
+  "mechanism": "TYK2",
+  "pathway": "JAK/TYK2 signaling",
+  "label": "zasocitinib",
+  "terms": [
+   "zasocitinib",
+   "TAK-279"
+  ],
+  "indications": [
+   "pso",
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "envudeucitinib",
+  "brand": null,
+  "generic": "envudeucitinib",
+  "company": "Alumis",
+  "modality": "Small molecule",
+  "mechanism": "TYK2",
+  "pathway": "JAK/TYK2 signaling",
+  "label": "envudeucitinib",
+  "terms": [
+   "envudeucitinib",
+   "ESK-001"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "orka-001",
+  "brand": null,
+  "generic": "ORKA-001",
+  "company": "Oruka",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-23 p19",
+  "pathway": "IL-23/IL-17 axis",
+  "terms": [
+   "ORKA-001"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "tulisokibart",
+  "brand": null,
+  "generic": "tulisokibart",
+  "company": "Merck",
+  "modality": "Monoclonal antibody",
+  "mechanism": "TL1A",
+  "pathway": "TL1A",
+  "label": "tulisokibart",
+  "terms": [
+   "tulisokibart",
+   "MK-7240"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "duvakitug",
+  "brand": null,
+  "generic": "duvakitug",
+  "company": "Sanofi / Teva",
+  "modality": "Monoclonal antibody",
+  "mechanism": "TL1A",
+  "pathway": "TL1A",
+  "label": "duvakitug",
+  "terms": [
+   "duvakitug",
+   "TEV-48574"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "afimkibart",
+  "brand": null,
+  "generic": "afimkibart",
+  "company": "Roche/Genentech",
+  "modality": "Monoclonal antibody",
+  "mechanism": "TL1A",
+  "pathway": "TL1A",
+  "label": "afimkibart",
+  "terms": [
+   "afimkibart",
+   "RO7790121",
+   "PF-06480605"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "obefazimod",
+  "brand": null,
+  "generic": "obefazimod",
+  "company": "Abivax",
+  "modality": "Small molecule",
+  "mechanism": "miR-124 enhancer",
+  "pathway": "miR-124",
+  "label": "obefazimod",
+  "terms": [
+   "obefazimod",
+   "ABX464"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "remicade",
+  "brand": "Remicade",
+  "generic": "infliximab",
+  "company": "J&J",
+  "modality": "Monoclonal antibody",
+  "mechanism": "TNF-α",
+  "pathway": "TNF",
+  "label": "infliximab",
+  "terms": [
+   "infliximab"
+  ],
+  "indications": [
+   "pso",
+   "uc",
+   "cd"
+  ],
+  "labelBrand": "remicade"
+ },
+ {
+  "id": "simponi",
+  "brand": "Simponi",
+  "generic": "golimumab",
+  "company": "J&J",
+  "modality": "Monoclonal antibody",
+  "mechanism": "TNF-α",
+  "pathway": "TNF",
+  "label": "golimumab",
+  "terms": [
+   "golimumab"
+  ],
+  "indications": [
+   "uc"
+  ],
+  "labelBrand": "simponi"
+ },
+ {
+  "id": "enbrel",
+  "brand": "Enbrel",
+  "generic": "etanercept",
+  "company": "Amgen",
+  "modality": "Fusion protein",
+  "mechanism": "TNF-α",
+  "pathway": "TNF",
+  "label": "etanercept",
+  "terms": [
+   "etanercept"
+  ],
+  "indications": [
+   "pso"
+  ],
+  "labelBrand": "enbrel"
+ },
+ {
+  "id": "cimzia",
+  "brand": "Cimzia",
+  "generic": "certolizumab pegol",
+  "company": "UCB",
+  "modality": "Antibody fragment",
+  "mechanism": "TNF-α",
+  "pathway": "TNF",
+  "label": "certolizumab pegol",
+  "terms": [
+   "certolizumab"
+  ],
+  "indications": [
+   "pso",
+   "cd"
+  ],
+  "labelBrand": "cimzia"
+ },
+ {
+  "id": "siliq",
+  "brand": "Siliq",
+  "generic": "brodalumab",
+  "company": "Bausch Health",
+  "modality": "Monoclonal antibody",
+  "mechanism": "IL-17 receptor A",
+  "pathway": "IL-23/IL-17 axis",
+  "label": "brodalumab",
+  "terms": [
+   "brodalumab"
+  ],
+  "indications": [
+   "pso"
+  ],
+  "labelBrand": "siliq"
+ },
+ {
+  "id": "tysabri",
+  "brand": "Tysabri",
+  "generic": "natalizumab",
+  "company": "Biogen",
+  "modality": "Monoclonal antibody",
+  "mechanism": "α4 integrin",
+  "pathway": "Lymphocyte trafficking",
+  "label": "natalizumab",
+  "terms": [
+   "natalizumab"
+  ],
+  "indications": [
+   "cd"
+  ],
+  "labelBrand": "tysabri"
+ },
+ {
+  "id": "jnj-78934804",
+  "brand": null,
+  "generic": "JNJ-78934804",
+  "company": "J&J",
+  "modality": "Antibody combination",
+  "mechanism": "IL-23 p19 + TNF-α",
+  "pathway": "IL-23/IL-17 axis + TNF",
+  "label": "JNJ-78934804",
+  "terms": [
+   "JNJ-78934804",
+   "JNJ-4804"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "tirzepatide",
+  "brand": "Zepbound",
+  "generic": "tirzepatide",
+  "company": "Eli Lilly",
+  "modality": "Peptide",
+  "mechanism": "GIP/GLP-1 receptors",
+  "pathway": "Incretin (metabolic)",
+  "label": "tirzepatide",
+  "terms": [
+   "tirzepatide"
+  ],
+  "indications": [
+   "uc",
+   "cd"
+  ]
+ },
+ {
+  "id": "ponesimod",
+  "brand": "Ponvory",
+  "generic": "ponesimod",
+  "company": "Vanda",
+  "modality": "Small molecule",
+  "mechanism": "S1P receptor",
+  "pathway": "Lymphocyte trafficking",
+  "label": "ponesimod",
+  "terms": [
+   "ponesimod",
+   "ACT-128800"
+  ],
+  "indications": [
+   "pso",
+   "uc"
+  ]
+ },
+ {
+  "id": "piclidenoson",
+  "brand": null,
+  "generic": "piclidenoson",
+  "company": "Can-Fite",
+  "modality": "Small molecule",
+  "mechanism": "A3 adenosine receptor",
+  "pathway": "Adenosine signaling",
+  "label": "piclidenoson",
+  "terms": [
+   "piclidenoson",
+   "CF101"
+  ],
+  "indications": [
+   "pso"
+  ]
+ },
+ {
+  "id": "alyftrek",
+  "brand": "Alyftrek",
+  "generic": "vanzacaftor, tezacaftor and deutivacaftor",
+  "company": "Vertex",
+  "modality": "Small molecule",
+  "mechanism": "2 CFTR correctors + potentiator",
+  "pathway": "CFTR",
+  "label": "vanzacaftor",
+  "setId": "7e635909-c6fd-4f0d-ae77-cdff03653a20",
+  "terms": [
+   "vanzacaftor",
+   "VX-121"
+  ],
+  "works": "Two parts bring more CFTR protein to the cell surface; the third helps it stay open.",
+  "indications": [
+   "cf"
+  ]
+ },
+ {
+  "id": "trikafta",
+  "brand": "Trikafta",
+  "generic": "elexacaftor, tezacaftor and ivacaftor",
+  "company": "Vertex",
+  "modality": "Small molecule",
+  "mechanism": "2 CFTR correctors + potentiator",
+  "pathway": "CFTR",
+  "label": "elexacaftor",
+  "terms": [
+   "elexacaftor",
+   "VX-445"
+  ],
+  "works": "Two parts bring more CFTR protein to the cell surface; the third helps it stay open.",
+  "indications": [
+   "cf"
+  ]
+ },
+ {
+  "id": "symdeko",
+  "brand": "Symdeko",
+  "generic": "tezacaftor and ivacaftor",
+  "company": "Vertex",
+  "modality": "Small molecule",
+  "mechanism": "CFTR corrector + potentiator",
+  "pathway": "CFTR",
+  "label": "tezacaftor",
+  "setId": "302ae804-37db-44fd-ac2f-3dbdeda9aa4b",
+  "terms": [
+   "tezacaftor",
+   "VX-661"
+  ],
+  "works": "One part brings more CFTR protein to the cell surface; the other helps it stay open.",
+  "indications": [
+   "cf"
+  ]
+ },
+ {
+  "id": "orkambi",
+  "brand": "Orkambi",
+  "generic": "lumacaftor and ivacaftor",
+  "company": "Vertex",
+  "modality": "Small molecule",
+  "mechanism": "CFTR corrector + potentiator",
+  "pathway": "CFTR",
+  "label": "lumacaftor",
+  "terms": [
+   "lumacaftor",
+   "VX-809"
+  ],
+  "works": "One part brings more CFTR protein to the cell surface; the other helps it stay open.",
+  "indications": [
+   "cf"
+  ]
+ },
+ {
+  "id": "kalydeco",
+  "brand": "Kalydeco",
+  "generic": "ivacaftor",
+  "company": "Vertex",
+  "modality": "Small molecule",
+  "mechanism": "CFTR potentiator",
+  "pathway": "CFTR",
+  "label": "ivacaftor",
+  "setId": "0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+  "terms": [
+   "ivacaftor",
+   "VX-770"
+  ],
+  "works": "It helps CFTR protein already at the cell surface stay open.",
+  "indications": [
+   "cf"
+  ]
+ }
+]

@@ -1,0 +1,256 @@
+{
+  "reviewed": "2026-12-28",
+  "companies": {
+    "AbbVie": [
+      { "when": "2015-05", "bought": "Pharmacyclics", "text": "Blood cancer. AbbVie shares Imbruvica with J&J.", "brought": ["Imbruvica"], "sources": [
+        { "source": "AbbVie press release, May 2015", "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-completes-acquisition-pharmacyclics", "quote": "Acquisition adds Imbruvica®, one of the most promising new oncology therapies on the market" }] },
+      { "when": "2020-05", "bought": "Allergan", "text": "Aesthetics, plus more brain and migraine drugs.", "brought": ["Botox", "Botox Cosmetic", "Vraylar", "Ubrelvy"], "sources": [
+        { "source": "AbbVie second-quarter 2020 results", "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-second-quarter-2020-financial-results", "quote": "On May 8, 2020, AbbVie Completed its Acquisition of Allergan" }] },
+      { "when": "2024-02", "bought": "ImmunoGen", "text": "Antibodies that carry chemo to cancer cells.", "brought": ["Elahere", "Decnupaz"], "sources": [
+        { "source": "AbbVie press release, February 2024", "url": "https://news.abbvie.com/2024-02-12-AbbVie-Completes-Acquisition-of-ImmunoGen", "quote": "Adds flagship antibody-drug conjugate (ADC) ELAHERE" }] },
+      { "when": "2024-08", "bought": "Cerevel", "text": "Drugs for Parkinson’s and schizophrenia.", "brought": ["Juvmo", "Emraclidine"], "sources": [
+        { "source": "AbbVie press release, August 2024", "url": "https://news.abbvie.com/2024-08-01-AbbVie-Completes-Acquisition-of-Cerevel-Therapeutics", "quote": "Cerevel is now part of AbbVie" }] },
+      { "when": "2026-09", "bought": "Apogee", "text": "An eczema antibody made to last longer between shots.", "brought": ["Zumilokibart"], "sources": [
+        { "source": "AbbVie press release, September 2026", "url": "https://news.abbvie.com/2026-09-03-AbbVie-Completes-Acquisition-of-Apogee-Therapeutics", "quote": "zumilokibart, is a late-stage, half-life extended monoclonal antibody targeting IL-13" }] }
+    ],
+    "Bristol Myers Squibb": [
+      { "when": "2009-09", "bought": "Medarex", "text": "Drugs that help the immune system fight cancer.", "brought": ["Yervoy", "Opdivo"], "sources": [
+        { "source": "BMS press release, September 2009", "url": "https://www.sec.gov/Archives/edgar/data/14272/000095015709000571/ex99-1.htm", "quote": "Medarex has become a wholly-owned subsidiary of Bristol-Myers Squibb" },
+        { "source": "BMS quarterly report, 2009 (Yervoy)", "url": "https://www.sec.gov/Archives/edgar/data/0000014272/000119312509211734/d10q.htm", "quote": "the Company receives full rights over ipilimumab" },
+        { "source": "PubMed Central, nivolumab study (Opdivo)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5352798/", "quote": "ex-Medarex developmental code: MDX-1106" }] },
+      { "when": "2019-11", "bought": "Celgene", "text": "Mostly blood cancer, plus Zeposia for MS and ulcerative colitis.", "brought": ["Revlimid", "Pomalyst", "Reblozyl", "Breyanzi", "Abecma", "Zeposia"], "sources": [
+        { "source": "BMS press release, November 2019", "url": "https://news.bms.com/news/details/2019/Bristol-Myers-Squibb-Completes-Acquisition-of-Celgene-Creating-a-Leading-Biopharma-Company/default.aspx", "quote": "it has completed its acquisition of Celgene Corporation" },
+        { "source": "BMS press release, January 2019 (drug list)", "url": "https://news.bms.com/news/details/2019/Bristol-Myers-Squibb-to-Acquire-Celgene-to-Create-a-Premier-Innovative-Biopharma-Company/default.aspx", "quote": "Four in hematology, luspatercept, liso-cel (JCAR017), bb2121 and fedratinib" }] },
+      { "when": "2020-11", "bought": "MyoKardia", "text": "A pill for obstructive HCM, a thickened heart muscle.", "brought": ["Camzyos"], "sources": [
+        { "source": "BMS press release, November 2020", "url": "https://news.bms.com/news/details/2020/Bristol-Myers-Squibb-Completes-Acquisition-of-MyoKardia-Strengthening-Companys-Leading-Cardiovascular-Franchise/default.aspx", "quote": "Bristol Myers Squibb gains mavacamten, a potential first-in-class cardiovascular medicine" }] },
+      { "when": "2024-01", "bought": "Mirati", "text": "Targeted drugs for lung and other cancers.", "brought": ["Krazati", "Navlimetostat"], "sources": [
+        { "source": "BMS press release, January 2024", "url": "https://news.bms.com/news/details/2024/Bristol-Myers-Squibb-Completes-Acquisition-of-Mirati-Therapeutics-Strengthening-and-Diversifying-Oncology-Portfolio/default.aspx", "quote": "BMS has added commercialized lung cancer medicine KRAZATI (adagrasib)" }] },
+      { "when": "2024-03", "bought": "Karuna", "text": "A schizophrenia drug that works in a new way.", "brought": ["Cobenfy"], "sources": [
+        { "source": "BMS press release, March 2024", "url": "https://news.bms.com/news/details/2024/Bristol-Myers-Squibb-Completes-Acquisition-of-Karuna-Therapeutics-Strengthening-Neuroscience-Portfolio/default.aspx", "quote": "an antipsychotic with a novel mechanism of action" }] }
+    ],
+    "Eli Lilly": [
+      { "when": "2008-11", "bought": "ImClone", "text": "Antibodies for cancer.", "brought": ["Cyramza"], "sources": [
+        { "source": "Lilly press release, November 2008", "url": "https://investor.lilly.com/node/20561", "quote": "Lilly Completes Acquisition of ImClone Systems" },
+        { "source": "Lilly press release, April 2014", "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-cyramzatm-ramucirumab-becomes-first-fda-approved", "quote": "which it acquired when it purchased ImClone Systems in 2008" }] },
+      { "when": "2010-12", "bought": "Avid", "text": "A brain scan agent that shows Alzheimer’s plaques.", "brought": ["Amyvid"], "sources": [
+        { "source": "Lilly press release, December 2010", "url": "https://investor.lilly.com/node/21766", "quote": "florbetapir" }] },
+      { "when": "2019-02", "bought": "Loxo Oncology", "text": "Pills aimed at the gene changes behind some cancers.", "brought": ["Retevmo", "Jaypirca"], "sources": [
+        { "source": "Lilly press release, February 2019", "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-completes-acquisition-loxo-oncology", "quote": "LOXO-292" }] },
+      { "when": "2020-02", "bought": "Dermira", "text": "An antibody shot for eczema.", "brought": ["Ebglyss"], "sources": [
+        { "source": "Lilly press release, February 2020", "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-completes-acquisition-dermira", "quote": "lebrikizumab" }] },
+      { "when": "2025-07", "bought": "Verve", "text": "One-time gene editing to lower cholesterol.", "brought": ["VERVE-102"], "sources": [
+        { "source": "Lilly press release, July 2025", "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-completes-acquisition-verve-therapeutics-advance-one-time", "quote": "Lilly completes acquisition of Verve Therapeutics" },
+        { "source": "Lilly press release, June 2025", "url": "https://www.prnewswire.com/news-releases/lilly-to-acquire-verve-therapeutics-to-advance-one-time-treatments-for-people-with-high-cardiovascular-risk-302483684.html", "quote": "Verve's lead program (VERVE-102)" }] }],
+    "Pfizer": [
+      { "when": "2016-09", "bought": "Medivation", "text": "Prostate cancer, plus a breast cancer pill in trials.", "brought": ["Xtandi", "Talzenna"], "sources": [
+        { "source": "Pfizer press release, September 2016", "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer_completes_acquisition_of_medivation", "quote": "XTANDI" },
+        { "source": "Pfizer press release, August 2016", "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-acquire-medivation", "quote": "two development-stage oncology assets, talazoparib and pidilizumab" }] },
+      { "when": "2019-07", "bought": "Array", "text": "Pills for cancers with a BRAF gene change.", "brought": ["Braftovi", "Mektovi"], "sources": [
+        { "source": "Pfizer press release, July 2019", "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer_completes_acquisition_of_array_biopharma", "quote": "BRAFTOVI" }] },
+      { "when": "2022-10", "bought": "Biohaven", "text": "Migraine drugs that block CGRP.", "brought": ["Nurtec ODT", "Zavzpret"], "sources": [
+        { "source": "Pfizer press release, October 2022", "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-biohaven-pharmaceuticals", "quote": "zavegepant" }] },
+      { "when": "2023-12", "bought": "Seagen", "text": "Cancer drugs, mostly antibodies that carry chemo.", "brought": ["Adcetris", "Padcev", "Tivdak", "Tukysa"], "sources": [
+        { "source": "Pfizer press release, December 2023", "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-seagen", "quote": "ADCETRIS" }] },
+      { "when": "2025-11", "bought": "Metsera", "text": "Weekly and monthly shots for obesity.", "brought": ["Berobenatide"], "sources": [
+        { "source": "Pfizer press release, November 2025", "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera", "quote": "a weekly and monthly injectable GLP-1 receptor agonist" }] }],
+    "Amgen": [
+      { "when": "2002-07", "bought": "Immunex", "text": "Rheumatoid arthritis and other immune diseases.", "brought": ["Enbrel"], "sources": [
+        { "source": "Amgen press release, July 2002", "url": "https://www.amgen.com/newsroom/press-releases/2002/07/amgen-completes-acquisition-of-immunex", "quote": "ENBREL" }] },
+      { "when": "2012-03", "bought": "Micromet", "text": "Antibodies that link T cells to cancer cells.", "brought": ["Blincyto"], "sources": [
+        { "source": "Amgen quarterly report, May 2012", "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312512216282/d312223d10q.htm", "quote": "On March 7, 2012, we acquired Micromet, Inc." }] },
+      { "when": "2022-10", "bought": "ChemoCentryx", "text": "A pill for ANCA vasculitis, a rare blood vessel disease.", "brought": ["Tavneos"], "sources": [
+        { "source": "Amgen press release, October 2022", "url": "https://www.amgen.com/newsroom/press-releases/2022/10/amgen-successfully-completes-acquisition-of-chemocentryx", "quote": "TAVNEOS" }] },
+      { "when": "2023-10", "bought": "Horizon", "text": "Rare diseases, plus severe gout.", "brought": ["Tepezza", "Krystexxa", "Uplizna"], "sources": [
+        { "source": "Amgen press release, October 2023", "url": "https://investors.amgen.com/news-releases/news-release-details/amgen-completes-acquisition-horizon-therapeutics-plc", "quote": "TEPEZZA" }] }],
+    "Vertex": [
+      { "when": "2001-07", "bought": "Aurora Biosciences", "text": "Early cystic fibrosis work that led to Kalydeco.", "brought": ["Kalydeco"], "sources": [
+        { "source": "Vertex third-quarter 2001 results", "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-pharmaceuticals-reports-third-quarter-2001-financial", "quote": "the acquisition of Aurora Biosciences, completed in July 2001" },
+        { "source": "Journal article on PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11444155/", "quote": "continued the program with the development of what became ivacaftor" }] },
+      { "when": "2019-10", "bought": "Semma", "text": "Lab-grown islet cells for type 1 diabetes.", "brought": ["Zimislecel"], "sources": [
+        { "source": "Vertex third-quarter 2019 results", "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532019000053/ex-991q32019.htm", "quote": "On October 10, 2019, Vertex completed its previously announced acquisition of Semma Therapeutics" }] },
+      { "when": "2024-05", "bought": "Alpine", "text": "Immune drugs, starting with a kidney disease.", "brought": ["Povetacicept"], "sources": [
+        { "source": "Vertex SEC filing, May 2024", "url": "https://www.sec.gov/Archives/edgar/data/875320/000119312524142278/d818729d8k.htm", "quote": "completed its acquisition of Alpine Immune Sciences" },
+        { "source": "Vertex press release, April 2024", "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-enters-agreement-acquire-alpine-immune-sciences", "quote": "lead product, povetacicept" }] },
+      { "when": "2026-09", "bought": "Crinetics", "text": "Hormone diseases, starting with a pill for acromegaly.", "brought": ["Palsonify", "Atumelnant"], "sources": [
+        { "source": "Vertex press release, September 2026", "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-completes-acquisition-crinetics-pharmaceuticals-and", "quote": "The acquisition brings PALSONIFY® (paltusotine) and atumelnant" }] }],
+    "Biogen": [
+      { "when": "2023-09", "bought": "Reata", "text": "Friedreich’s ataxia, a rare nerve disease.", "brought": ["Skyclarys"], "sources": [
+        { "source": "Biogen press release, September 2023", "url": "https://investors.biogen.com/node/27201", "quote": "SKYCLARYS" }] },
+      { "when": "2024-07", "bought": "HI-Bio", "text": "Immune diseases that damage the kidneys.", "brought": ["Felzartamab"], "sources": [
+        { "source": "Biogen press release, July 2024", "url": "https://investors.biogen.com/node/28181", "quote": "felzartamab" }] },
+      { "when": "2026-05", "bought": "Apellis", "text": "Eye, blood and kidney diseases, by blocking complement C3.", "brought": ["Empaveli", "Syfovre"], "sources": [
+        { "source": "Biogen press release, May 2026", "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-completes-acquisition-apellis-pharmaceuticals", "quote": "The acquisition adds two best-in-class commercialized products, EMPAVELI® and SYFOVRE®" }] }],
+    "J&J": [
+      { "when": "1999-10", "bought": "Centocor", "text": "Remicade, then sold for Crohn’s disease.", "brought": ["Remicade"], "sources": [
+        { "source": "Centocor SEC filing, 2000", "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012300006074/ex99-a_iv.txt", "quote": "On October 6, 1999, the Company and Johnson & Johnson completed a merger" },
+        { "source": "Centocor SEC filing, 1999", "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012399008276/0000950123-99-008276.txt", "quote": "(infliximab) is marketed in the United States by Centocor" }] },
+      { "when": "2013-08", "bought": "Aragon", "text": "A pill for prostate cancer.", "brought": ["Erleada"], "sources": [
+        { "source": "J&J press release, August 2013", "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-aragon-pharmaceuticals-inc", "quote": "lead androgen receptor signaling inhibitor, ARN-509" }] },
+      { "when": "2017-06", "bought": "Actelion", "text": "Pulmonary arterial hypertension, a rare lung disease.", "brought": ["Opsumit", "Uptravi"], "sources": [
+        { "source": "J&J press release, June 2017", "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-completion-of-acquisition-of-actelion", "quote": "innovative medicines Opsumit®, Uptravi®" }] },
+      { "when": "2020-10", "bought": "Momenta", "text": "Autoimmune diseases driven by harmful antibodies.", "brought": ["Imaavy"], "sources": [
+        { "source": "J&J press release, October 2020", "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-momenta-pharmaceuticals-inc", "quote": "successfully completed its acquisition of Momenta Pharmaceuticals, Inc." },
+        { "source": "J&J press release, August 2020", "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-momenta-pharmaceuticals-inc-expanding-janssens-leadership-in-novel-treatments-for-autoimmune-diseases", "quote": "Lead Asset Nipocalimab" }] },
+      { "when": "2025-04", "bought": "Intra-Cellular", "text": "Bipolar depression and schizophrenia.", "brought": ["Caplyta"], "sources": [
+        { "source": "J&J press release, April 2025", "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-closes-landmark-intra-cellular-therapies-acquisition-to-solidify-neuroscience-leadership", "quote": "with addition of CAPLYTA® (lumateperone)" }] }],
+    "Merck": [
+      { "when": "2009-11", "bought": "Schering-Plough", "text": "Keytruda came with it, as an early project few noticed.", "brought": ["Keytruda"], "sources": [
+        { "source": "Merck and Schering-Plough press release, November 2009", "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312509223917/dex991.htm", "quote": "MERCK AND SCHERING-PLOUGH TO COMPLETE MERGER" },
+        { "source": "Science, “The Keytruda Story”", "url": "https://www.science.org/content/blog-post/keytruda-story", "quote": "it was considered such a low priority that it was shut down" }] },
+      { "when": "2019-07", "bought": "Peloton", "text": "A pill for kidney cancer and VHL disease.", "brought": ["Welireg"], "sources": [
+        { "source": "Merck third-quarter 2019 results", "url": "https://www.merck.com/news/merck-announces-third-quarter-2019-financial-results/", "quote": "Peloton" },
+        { "source": "Merck press release, May 2019", "url": "https://www.merck.com/news/merck-to-acquire-peloton-therapeutics-bolstering-oncology-pipeline/", "quote": "PT2977" }] },
+      { "when": "2021-11", "bought": "Acceleron", "text": "Pulmonary arterial hypertension, a rare lung disease.", "brought": ["Winrevair"], "sources": [
+        { "source": "Merck press release, November 2021", "url": "https://www.merck.com/news/merck-completes-acquisition-of-acceleron-pharma-inc/", "quote": "sotatercept" }] },
+      { "when": "2023-06", "bought": "Prometheus", "text": "Ulcerative colitis and Crohn’s disease.", "brought": ["Tulisokibart"], "sources": [
+        { "source": "Merck press release, June 2023", "url": "https://www.merck.com/news/merck-completes-acquisition-of-prometheus-biosciences-inc/", "quote": "MK-7240" }] },
+      { "when": "2025-10", "bought": "Verona", "text": "An inhaled treatment for COPD.", "brought": ["Ohtuvayre"], "sources": [
+        { "source": "Merck press release, October 2025", "url": "https://www.merck.com/news/merck-completes-acquisition-of-verona-pharma/", "quote": "OHTUVAYRE" }] }],
+    "Takeda": [
+      { "when": "2008-05", "bought": "Millennium", "text": "Blood cancer, plus a bowel disease drug still in trials.", "brought": ["Velcade", "Entyvio"], "sources": [
+        { "source": "Takeda and Millennium press release, May 2008", "url": "https://www.sec.gov/Archives/edgar/data/1002637/000110465908033222/a08-14414_4ex99d1.htm", "quote": "announced the completion of Takeda’s acquisition of Millennium" },
+        { "source": "Journal article on PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557917/", "quote": "Vedolizumab, currently being developed by Millennium Pharmaceuticals" }] },
+      { "when": "2017-02", "bought": "ARIAD", "text": "Pills for leukemia and lung cancer.", "brought": ["Iclusig", "Alunbrig"], "sources": [
+        { "source": "Takeda press release, February 2017", "url": "https://www.takeda.com/newsroom/newsreleases/2017/Takeda-Completes-Acquisition-of-ARIAD-Pharmaceuticals-Inc/", "quote": "brigatinib" }] },
+      { "when": "2019-01", "bought": "Shire", "text": "Rare diseases and ADHD.", "brought": ["Takhzyro", "Vyvanse"], "sources": [
+        { "source": "Takeda press release, January 2019", "url": "https://www.takeda.com/newsroom/newsreleases/2019/takeda-completes-acquisition-of-shire-becoming-a-global-values-based-rd-driven-biopharmaceutical-leader/", "quote": "Takeda Completes Acquisition of Shire" },
+        { "source": "Journal article on Takhzyro", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247292/", "quote": "Shire Human Genetic Therapies" },
+        { "source": "Journal article on Vyvanse", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7292221/", "quote": "Vyvanse" }] },
+      { "when": "2023-02", "bought": "Nimbus’s TYK2 program", "text": "A once-daily pill for psoriasis.", "brought": ["Zasocitinib"], "sources": [
+        { "source": "Takeda press release, February 2023", "url": "https://www.takeda.com/newsroom/newsreleases/2023/takeda-completes-acquisition-of-nimbus-therapeutics-tyk2-program-subsidiary/", "quote": "TAK-279" }] }],
+    "Novartis": [
+      { "when": "2018-01", "bought": "Advanced Accelerator Applications", "text": "Targeted radiation for neuroendocrine tumors.", "brought": ["Lutathera"], "sources": [
+        { "source": "Novartis press release, January 2018", "url": "https://www.novartis.com/news/media-releases/novartis-completes-tender-offer-advanced-accelerator-applications-sa-and-announces-commencement-subsequent-offering-period", "quote": "Transaction expands Novartis Oncology neuroendocrine tumor (NET) treatment portfolio" }] },
+      { "when": "2018-05", "bought": "AveXis", "text": "One-time gene therapy for spinal muscular atrophy.", "brought": ["Zolgensma"], "sources": [
+        { "source": "Novartis press release, May 2018", "url": "https://www.novartis.com/news/media-releases/novartis-successfully-completes-acquisition-avexis-inc", "quote": "Novartis successfully completes acquisition of AveXis, Inc." },
+        { "source": "Novartis annual report, 2018", "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036819000002/a19013020f.htm", "quote": "AVXS-101 (onasemnogene abeparvovec-xxxx, Zolgensma) is a gene replacement therapy candidate" }] },
+      { "when": "2018-12", "bought": "Endocyte", "text": "Targeted radiation for prostate cancer.", "brought": ["Pluvicto"], "sources": [
+        { "source": "Novartis press release, December 2018", "url": "https://www.novartis.com/news/media-releases/novartis-successfully-completes-acquisition-endocyte", "quote": "Adds 177Lu-PSMA-617, a potential first-in-class radioligand therapy" }] },
+      { "when": "2020-01", "bought": "The Medicines Company", "text": "A cholesterol shot given twice a year.", "brought": ["Leqvio"], "sources": [
+        { "source": "Novartis press release, January 2020", "url": "https://www.novartis.com/news/media-releases/novartis-successfully-completes-acquisition-medicines-company-adding-potentially-first-class-investigational-cholesterol-lowering-therapy-inclisiran", "quote": "investigational cholesterol-lowering therapy inclisiran" }] },
+      { "when": "2023-08", "bought": "Chinook", "text": "IgA nephropathy, a kidney disease.", "brought": ["Vanrafia", "Zigakibart"], "sources": [
+        { "source": "Novartis press release, August 2023", "url": "https://www.novartis.com/news/media-releases/novartis-completes-acquisition-chinook-therapeutics", "quote": "Deal brings two phase 3 assets in development for IgAN" }] }],
+    "AstraZeneca": [
+      { "when": "2007-06", "bought": "MedImmune", "text": "Biologic drugs and vaccines.", "brought": ["FluMist"], "sources": [
+        { "source": "AstraZeneca second-quarter 2007 results", "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010307001945/dp06431e_6k.htm", "quote": "MedImmune products were consolidated in AstraZeneca accounts from 1 June 2007" }] },
+      { "when": "2016-02", "bought": "Acerta", "text": "A majority stake, for a blood cancer pill.", "brought": ["Calquence"], "sources": [
+        { "source": "AstraZeneca annual report, 2015", "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010316011733/dp64063_ex1501.htm", "quote": "The acquisition provides us with access to acalabrutinib" }] },
+      { "when": "2021-07", "bought": "Alexion", "text": "Rare diseases, led by drugs that calm the immune system.", "brought": ["Soliris", "Ultomiris"], "sources": [
+        { "source": "AstraZeneca press release, July 2021", "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/acquisition-of-alexion-completed.html", "quote": "AstraZeneca today completed the acquisition of Alexion Pharmaceuticals, Inc." },
+        { "source": "AstraZeneca press release, December 2020", "url": "https://www.astrazeneca.com/media-centre/press-releases/2020/astrazeneca-to-acquire-alexion.html", "quote": "Alexion's franchise includes Soliris (eculizumab)" }] },
+      { "when": "2023-02", "bought": "CinCor", "text": "A pill for hard-to-treat high blood pressure.", "brought": ["Baxfendy"], "sources": [
+        { "source": "AstraZeneca press release, February 2023", "url": "https://www.astrazeneca.com/media-centre/press-releases/2023/astrazeneca-acquires-cincor-for-cardiorenal-asset.html", "quote": "pipeline by adding baxdrostat (CIN-107)" }] },
+      { "when": "2024-02", "bought": "Gracell", "text": "CAR-T cell therapy, made from a patient’s own cells.", "brought": ["AZD0120"], "sources": [
+        { "source": "AstraZeneca press release, February 2024", "url": "https://www.astrazeneca.com/media-centre/press-releases/2024/acquisition-of-gracell-completed.html", "quote": "growing pipeline of cell therapies with GC012F" }] }],
+    "Sanofi": [
+      { "when": "2011-04", "bought": "Genzyme", "text": "Rare inherited diseases.", "brought": ["Fabrazyme", "Cerezyme"], "sources": [
+        { "source": "Sanofi press release, April 2011", "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312511102940/dex993.htm", "quote": "Sanofi-Aventis Completes Acquisition of Genzyme Corporation" }] },
+      { "when": "2018-03", "bought": "Bioverativ", "text": "Hemophilia.", "brought": ["Eloctate", "Alprolix"], "sources": [
+        { "source": "Sanofi press release, March 2018", "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312518074806/d538875dex991.htm", "quote": "the successful completion of its acquisition of Bioverativ Inc." },
+        { "source": "Sanofi and Bioverativ press release, January 2018", "url": "https://www.sec.gov/Archives/edgar/data/1681689/000110465918003141/a18-3544_1ex99d1.htm", "quote": "We have expanded upon the success of Eloctate and Alprolix" }] },
+      { "when": "2020-09", "bought": "Principia", "text": "BTK-blocking pills for immune and nerve diseases.", "brought": ["Tolebrutinib", "Wayrilz"], "sources": [
+        { "source": "Sanofi press release, September 2020", "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-09-28-13-30-00-2099966", "quote": "Principia Biopharma Inc" },
+        { "source": "Sanofi press release, August 2020", "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-08-17-05-00-00-2078993", "quote": "rilzabrutinib" }] },
+      { "when": "2023-04", "bought": "Provention Bio", "text": "A drug that delays type 1 diabetes.", "brought": ["Tzield"], "sources": [
+        { "source": "Sanofi press release, April 2023", "url": "https://www.sanofi.com/en/media-room/press-releases/2023/2023-04-27-12-40-19-2656379", "quote": "TZIELD" }] },
+      { "when": "2025-07", "bought": "Blueprint", "text": "Systemic mastocytosis, a rare immune disease.", "brought": ["Ayvakit", "Elenestinib"], "sources": [
+        { "source": "Sanofi press release, July 2025", "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-07-18-05-00-00-3117709", "quote": "elenestinib" }] }],
+    "Roche/Genentech": [
+      { "when": "2009-03", "bought": "Genentech", "text": "The rest of the company, with its cancer drugs.", "brought": ["Avastin"], "sources": [
+        { "source": "Roche press release, March 2009", "url": "https://www.sec.gov/Archives/edgar/data/318771/000095010309000639/dp12955_ex-a5lxiii.htm", "quote": "Roche completes tender offer for Genentech" },
+        { "source": "Journal article on PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13619761/", "quote": "Bevacizumab, originally developed by Genentech under the brand name Avastin" }] },
+      { "when": "2019-12", "bought": "Spark", "text": "Gene therapy for an inherited form of blindness.", "brought": ["Luxturna"], "sources": [
+        { "source": "Roche press release, December 2019", "url": "https://www.roche.com/media/releases/med-cor-2019-12-17b", "quote": "today announced the completion of the acquisition" },
+        { "source": "Roche press release, February 2019", "url": "https://www.roche.com/media/releases/med-cor-2019-02-25", "quote": "LUXTURNA" }] },
+      { "when": "2023-12", "bought": "Telavant", "text": "Ulcerative colitis and Crohn’s disease.", "brought": ["Afimkibart"], "sources": [
+        { "source": "Roivant press release, December 2023", "url": "https://www.globenewswire.com/news-release/2023/12/14/2796336/34323/en/Roche-Completes-Acquisition-of-Telavant-from-Roivant-Including-Rights-to-Novel-TL1A-Directed-Antibody-RVT-3101-for-the-Treatment-of-Inflammatory-Bowel-Disease.html", "quote": "Roche Completes Acquisition of Telavant" },
+        { "source": "Roche Holdings report, 2025", "url": "https://assets.roche.com/f/176343/x/1b6314b627/ar25-roche-holdings-inc.pdf", "quote": "afimkibart (anti-TL1A) (Telavant acquisition)" }] },
+      { "when": "2024-01", "bought": "Carmot", "text": "Weekly shots for obesity.", "brought": ["Enicepatide"], "sources": [
+        { "source": "Roche Holdings half-year report, 2024", "url": "https://assets.roche.com/f/176343/x/98e4be68c5/rh-hy-2024.pdf", "quote": "On January 26, 2024, the RHI Group completed the acquisition of Carmot Therapeutics" },
+        { "source": "Roche press release, December 2023", "url": "https://assets.roche.com/f/176343/55c0bf991e/01-04122023_mr_roche-acquires-carmot-therapeutics_en.pdf", "quote": "Lead asset CT-388" }] },
+      { "when": "2025-10", "bought": "89bio", "text": "MASH, a serious fatty liver disease.", "brought": ["Pegozafermin"], "sources": [
+        { "source": "Roche Holdings report, 2025", "url": "https://assets.roche.com/f/176343/x/1b6314b627/ar25-roche-holdings-inc.pdf", "quote": "the RHI Group obtained access to pegozafermin" }] }],
+    "Gilead": [
+      { "when": "2012-01", "bought": "Pharmasset", "text": "Hepatitis C pills.", "brought": ["Sovaldi"], "sources": [
+        { "source": "Gilead press release, January 2012", "url": "https://www.gilead.com/news/news-details/2012/gilead-sciences-completes-acquisition-of-pharmasset-inc", "quote": "Gilead Sciences Completes Acquisition of Pharmasset, Inc." },
+        { "source": "Journal article on PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4542085/", "quote": "Sofosbuvir was originally discovered by Pharmasset Corporation" }] },
+      { "when": "2017-10", "bought": "Kite", "text": "CAR-T cell therapy for blood cancers.", "brought": ["Yescarta", "Tecartus"], "sources": [
+        { "source": "Gilead press release, October 2017", "url": "https://www.gilead.com/news/news-details/2017/gilead-sciences-completes-acquisition-of-kite-pharma-inc", "quote": "Gilead Sciences Completes Acquisition of Kite Pharma, Inc" },
+        { "source": "Gilead press release, August 2017", "url": "https://www.gilead.com/news/news-details/2017/gilead-sciences-to-acquire-kite-pharma-for-119-billion", "quote": "axicabtagene ciloleucel (axi-cel)" }] },
+      { "when": "2020-10", "bought": "Immunomedics", "text": "An antibody that carries chemo to breast cancer.", "brought": ["Trodelvy"], "sources": [
+        { "source": "Gilead press release, October 2020", "url": "https://www.gilead.com/news/news-details/2020/gilead-sciences-completes-acquisition-of-immunomedics-inc", "quote": "Trodelvy" }] },
+      { "when": "2024-03", "bought": "CymaBay", "text": "PBC, a rare liver disease.", "brought": ["Livdelzi"], "sources": [
+        { "source": "Gilead press release, March 2024", "url": "https://www.gilead.com/news-and-press/press-room/press-releases/2024/3/gilead-sciences-announces-completion-of-acquisition-of-cymabay", "quote": "seladelpar" }] },
+      { "when": "2026-04", "bought": "Arcellx", "text": "CAR-T cell therapy for multiple myeloma.", "brought": ["Zenddmya"], "sources": [
+        { "source": "Gilead press release, April 2026", "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-completes-acquisition-of-arcellx-ahead-of-potential-commercial-launch-of-anito-cel", "quote": "anito-cel" }] }],
+    "Regeneron": [
+      { "when": "2023-09", "bought": "Decibel", "text": "Gene therapy for an inherited form of hearing loss.", "brought": ["Otarmeni"], "sources": [
+        { "source": "Regeneron press release, September 2023", "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-completes-acquisition-decibel-therapeutics-adding", "quote": "The most advanced clinical-stage candidate is DB-OTO" }] }],
+    "UCB": [
+      { "when": "2004-07", "bought": "Celltech", "text": "UCB’s first biologic drug, for Crohn’s and arthritis.", "brought": ["Cimzia"], "sources": [
+        { "source": "UCB press release, July 2004", "url": "https://www.sec.gov/Archives/edgar/data/877799/000104746904022949/a2139960zex-99_a27.htm", "quote": "UCB has over 90% of Celltech Shares" },
+        { "source": "Nektar annual report, 2005", "url": "https://www.sec.gov/Archives/edgar/data/906709/000119312506056460/d10k.htm", "quote": "In 2004, Celltech was acquired by UCB Pharma" }] },
+      { "when": "2006-12", "bought": "Schwarz Pharma", "text": "Epilepsy and Parkinson’s disease.", "brought": ["Vimpat", "Neupro"], "sources": [
+        { "source": "UCB annual report, 2006", "url": "https://www.ucb.com/_up/ucb_com_ir/documents/2006%20Annual%20report%20-%20ENG.pdf", "quote": "Schwarz Pharma also has lacosamide" }] },
+      { "when": "2020-04", "bought": "Ra Pharma", "text": "Myasthenia gravis, which weakens the muscles.", "brought": ["Zilbrysq"], "sources": [
+        { "source": "UCB press release, April 2020", "url": "https://www.ucb.com/sites/default/files/press_files/a57420c1e2e7d85f.pdf", "quote": "adding zilucoplan, a peptide inhibitor of complement component 5" }] },
+      { "when": "2020-06", "bought": "Engage", "text": "An inhaled treatment to stop a seizure.", "brought": ["Staccato alprazolam"], "sources": [
+        { "source": "UCB press release, June 2020", "url": "https://www.ucb.com/sites/default/files/press_files/a9cfeba6a0ea279a.pdf", "quote": "Staccato® Alprazolam" }] },
+      { "when": "2022-03", "bought": "Zogenix", "text": "Rare epilepsies that start in childhood.", "brought": ["Fintepla"], "sources": [
+        { "source": "UCB press release, March 2022", "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-completes-acquisition-of-zogenix-inc", "quote": "FINTEPLA" }] }],
+    "GSK": [
+      { "when": "2012-08", "bought": "Human Genome Sciences", "text": "Lupus.", "brought": ["Benlysta"], "sources": [
+        { "source": "GSK press release, August 2012", "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-human-genome-sciences/", "quote": "GSK completes acquisition of Human Genome Sciences" },
+        { "source": "GSK press release, July 2012", "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-to-acquire-human-genome-sciences-for-us-1425-per-share-in-cash/", "quote": "GSK to acquire full ownership of BENLYSTA" }] },
+      { "when": "2015-03", "bought": "Novartis’s vaccines business", "text": "Meningitis vaccines.", "brought": ["Bexsero", "Menveo"], "sources": [
+        { "source": "GSK press release, March 2015", "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-major-three-part-transaction-with-novartis/", "quote": "GSK completes major three-part transaction with Novartis" },
+        { "source": "GSK press release, June 2015", "url": "https://www.gsk.com/en-gb/media/press-releases/regulatory-update-on-divestment-of-nimenrix-and-mencevax/", "quote": "including the meningitis vaccines Menveo and Bexsero" }] },
+      { "when": "2019-01", "bought": "Tesaro", "text": "Ovarian and endometrial cancer.", "brought": ["Zejula", "Jemperli"], "sources": [
+        { "source": "GSK press release, January 2019", "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-tesaro-an-oncology-focused-biopharmaceutical-company/", "quote": "dostarlimab" }] },
+      { "when": "2022-07", "bought": "Sierra Oncology", "text": "Myelofibrosis, a bone marrow cancer.", "brought": ["Ojjaara"], "sources": [
+        { "source": "GSK press release, July 2022", "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-sierra-oncology/", "quote": "momelotinib" }] },
+      { "when": "2025-02", "bought": "IDRx", "text": "GIST, a rare tumor of the stomach and gut.", "brought": ["Velzatinib"], "sources": [
+        { "source": "GSK press release, February 2025", "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-idrx-inc/", "quote": "IDRX-42" }] }],
+    "Novo Nordisk": [
+      { "when": "2020-07", "bought": "Corvidia", "text": "Inflammation linked to heart disease.", "brought": ["Ziltivekimab"], "sources": [
+        { "source": "Novo Nordisk third-quarter 2020 report", "url": "https://www.novonordisk.com/content/dam/nncorp/global/en/investors/irmaterial/quarterly_financial_reports/2020/20201030_Q3-CA.pdf", "quote": "upfront consideration for Corvidia Therapeutics acquired in July 2020" }] },
+      { "when": "2021-12", "bought": "Dicerna", "text": "Gene-silencing drugs, first for a rare kidney disease.", "brought": ["Rivfloza"], "sources": [
+        { "source": "Novo Nordisk press release, December 2021", "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=93736", "quote": "completion of Dicerna Pharmaceuticals acquisition" },
+        { "source": "Novo Nordisk press release, October 2023", "url": "https://www.prnewswire.com/news-releases/fda-approves-rivfloza-for-children-9-years-old-and-adults-living-with-primary-hyperoxaluria-type-1-ph1-a-rare-genetic-condition-301944564.html", "quote": "Dicerna Pharmaceuticals, Inc. which was acquired by Novo Nordisk in 2021" }] },
+      { "when": "2022-10", "bought": "Forma", "text": "A daily pill for sickle cell disease.", "brought": ["Etavopivat"], "sources": [
+        { "source": "Novo Nordisk press release, October 2022", "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=139846", "quote": "completion of the Forma Therapeutics acquisition" },
+        { "source": "Novo Nordisk press release, September 2022", "url": "https://ml-eu.globenewswire.com/Resource/Download/c5d2e23d-5d9b-4b77-b2bf-b27595995d3d", "quote": "including its lead development candidate, etavopivat" }] },
+      { "when": "2024", "bought": "Cardior", "text": "Heart failure.", "brought": ["CDR132L"], "sources": [
+        { "source": "Novo Nordisk annual report, 2024", "url": "https://annualreport.novonordisk.com/2024/_assets/downloads/novo-nordisk-annual-report-2024.pdf", "quote": "Novo Nordisk acquired Cardior with lead asset CDR132L" }] }],
+    "Sun Pharma": [
+      { "when": "2012-12", "bought": "DUSA", "text": "Light therapy for sun-damaged skin.", "brought": ["Levulan Kerastick"], "sources": [
+        { "source": "Sun Pharma earnings call, February 2013", "url": "https://sunpharma.com/wp-content/uploads/2020/12/Earnings-Call-Transcript-29.pdf", "quote": "In December 2012, we closed the acquisition of DUSA" },
+        { "source": "Sun Pharma annual report, 2012–13", "url": "https://sunpharma.com/wp-content/uploads/2020/12/download-completeAnnualReport2.3MB.pdf", "quote": "DUSA provides access to Levulan" }] },
+      { "when": "2015-11", "bought": "InSite Vision", "text": "Eye drops used after cataract surgery.", "brought": ["Bromsite 0.075%"], "sources": [
+        { "source": "Sun Pharma press release, November 2015", "url": "https://sunpharma.com/wp-content/uploads/2020/12/Press-Release-Sun-Pharma-Acquires-InSite-Vision.pdf", "quote": "successful completion of its acquisition of InSite Vision" },
+        { "source": "Sun Pharma annual report, 2015–16", "url": "https://sunpharma.com/wp-content/uploads/2020/12/Complete-Annual-Report-15-16.pdf", "quote": "developed by InSite Vision" }] },
+      { "when": "2016-12", "bought": "Ocular Technologies", "text": "Eye drops for dry eye.", "brought": ["Cequa"], "sources": [
+        { "source": "Sun Pharma annual report, 2016–17", "url": "https://sunpharma.com/wp-content/uploads/2020/12/download-Annual-Report2.94MB-1.pdf", "quote": "Ocular Technologies SARL 15.12.2016" },
+        { "source": "Sun Pharma annual report, 2018–19", "url": "https://sunpharma.com/wp-content/uploads/2020/12/Complete-Annual-Report.pdf", "quote": "Acquired Ocular Technologies–gaining access to Cequa" }] },
+      { "when": "2023-03", "bought": "Concert", "text": "A pill for alopecia areata, an immune type of hair loss.", "brought": ["Leqselvi"], "sources": [
+        { "source": "Sun Pharma press release, March 2023", "url": "https://sunpharma.com/wp-content/uploads/2023/03/Press-Release-Sun-Pharma-Completes-Acquisition-of-Concert-Pharmaceuticals.pdf", "quote": "Sun Pharma Completes Acquisition of Concert Pharmaceuticals" }] },
+      { "when": "2025-05", "bought": "Checkpoint", "text": "An antibody for advanced skin cancer.", "brought": ["Unloxcyt"], "sources": [
+        { "source": "Sun Pharma press release, May 2025", "url": "https://sunpharma.com/wp-content/uploads/2025/05/Press-Release-Completion-of-Checkpoint-Acquisition.pdf", "quote": "Sun Pharma acquires UNLOXCYT" }] }],
+    "Bausch Health": [
+      { "when": "2012-12", "bought": "Medicis", "text": "Acne and other skin treatments.", "brought": ["Ziana"], "sources": [
+        { "source": "Company press release, December 2012", "url": "https://www.prnewswire.com/news-releases/valeant-completes-acquisition-of-medicis-and-announces-date-of-2013-financial-guidance-conference-call-182984941.html", "quote": "completion of its acquisition of Medicis Pharmaceutical Corporation" },
+        { "source": "Company annual report, 2012", "url": "https://www.sec.gov/Archives/edgar/data/885590/000088559013000014/valeant2012form10-k.htm", "quote": "Medicis’ primary brands are Solodyn®, Restylane®, Perlane®, Ziana®" }] },
+      { "when": "2015-04", "bought": "Salix", "text": "Stomach, bowel and liver conditions.", "brought": ["Xifaxan", "Relistor", "Uceris", "Apriso"], "sources": [
+        { "source": "Company press release, April 2015", "url": "https://www.prnewswire.com/news-releases/valeant-pharmaceuticals-international-inc-completes-acquisition-of-salix-pharmaceuticals-300059279.html", "quote": "innovative gastroenterology treatments such as XIFAXAN" }] },
+      { "when": "2019-03", "bought": "Synergy’s drug rights", "text": "Long-lasting constipation.", "brought": ["Trulance"], "sources": [
+        { "source": "Bausch Health quarterly report, 2020", "url": "https://www.sec.gov/Archives/edgar/data/885590/000088559020000042/bhc-20200630.htm", "quote": "Among the assets acquired were the worldwide rights to the Trulance" }] },
+      { "when": "2025-09", "bought": "DURECT", "text": "Severe hepatitis linked to alcohol.", "brought": ["Larsucosterol"], "sources": [
+        { "source": "Bausch Health annual report, 2025", "url": "https://www.sec.gov/Archives/edgar/data/885590/000088559026000023/bhc-20251231.htm", "quote": "primary drug candidate, Larsucosterol" }] }],
+    "Alumis": [
+      { "when": "2021-03", "bought": "FronThera", "text": "The TYK2 pill it is now testing for psoriasis.", "brought": ["Envudeucitinib"], "sources": [
+        { "source": "Alumis annual report, 2025", "url": "https://www.sec.gov/Archives/edgar/data/1847367/000184736726000006/alms-20251231x10k.htm", "quote": "acquired envu via a stock purchase of FronThera" }] }],
+    "Abivax": [
+      { "when": "2014-10", "bought": "Splicos", "text": "The ulcerative colitis pill it is now testing.", "brought": ["Obefazimod"], "sources": [
+        { "source": "Abivax annual filing, 2019", "url": "https://www.abivax.com/wp-content/uploads/2019/05/RD_ABIVAX_2019.pdf", "quote": "universal transfer of assets and liabilities on 31 October 2014" }] }]
+  }
+}

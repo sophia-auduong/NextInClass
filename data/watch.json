@@ -1,0 +1,46 @@
+{
+ "cf": [
+  {
+   "name": "SION-451 + SION-2222",
+   "company": "Sionna",
+   "type": "Two CFTR modulators, taken by mouth",
+   "phase": "Phase 2",
+   "nct": "NCT08007584"
+  },
+  {
+   "name": "4D-710",
+   "company": "4D Molecular Therapeutics",
+   "type": "Gene therapy",
+   "phase": "Phase 1/2",
+   "nct": "NCT05248230"
+  },
+  {
+   "name": "ARCT-032",
+   "company": "Arcturus",
+   "type": "Inhaled CFTR mRNA",
+   "phase": "Phase 2",
+   "nct": "NCT06747858"
+  },
+  {
+   "name": "RCT2100",
+   "company": "ReCode",
+   "type": "Inhaled CFTR mRNA",
+   "phase": "Phase 1/2",
+   "nct": "NCT06237335"
+  },
+  {
+   "name": "SP-101",
+   "company": "Spirovant",
+   "type": "Inhaled gene therapy",
+   "phase": "Phase 1/2",
+   "nct": "NCT06526923"
+  },
+  {
+   "name": "SPL84",
+   "company": "SpliSense",
+   "type": "Inhaled, for one CFTR mutation",
+   "phase": "Phase 2",
+   "nct": "NCT06429176"
+  }
+ ]
+}

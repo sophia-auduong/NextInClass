@@ -1,0 +1,1209 @@
+{
+ "skyrizi:pso": {
+  "status": "Marketed",
+  "population": "Age 6+, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Every 12 weeks after weeks 0 and 4",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 90, week 16",
+   "trial": "PsO-1",
+   "nct": "NCT02684370",
+   "drug": 75,
+   "placebo": 5,
+   "arm": "150 mg",
+   "quote": "PASI 90 a 229 (75) 5 (5)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "tremfya:pso": {
+  "status": "Marketed",
+  "population": "Age 6+ and at least 40 kg, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Every 8 weeks after weeks 0 and 4",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 90, week 16",
+   "trial": "PsO1",
+   "nct": "NCT02207231",
+   "drug": 73,
+   "placebo": 3,
+   "arm": "100 mg",
+   "quote": "PASI 90 response 5 (3) 241 (73)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "ilumya:pso": {
+  "status": "Marketed",
+  "population": "Adults, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Every 12 weeks after weeks 0 and 4",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 75, week 12",
+   "trial": "Trial 2",
+   "nct": "NCT01722331",
+   "drug": 64,
+   "placebo": 6,
+   "arm": "100 mg",
+   "quote": "PASI 75 † 197 (64) 9 (6)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "icotyde:pso": {
+  "status": "Marketed",
+  "population": "Age 12+ and at least 40 kg, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Once daily",
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "IGA 0/1, week 16",
+   "trial": "PSO-1",
+   "nct": "NCT06143878",
+   "drug": 68,
+   "placebo": 11,
+   "arm": "200 mg",
+   "quote": "213 (68) 17 (11) 154 (50)",
+   "source": "label",
+   "note": "The same trial included Sotyktu (Bristol Myers Squibb): 50%."
+  }
+ },
+ "stelara:pso": {
+  "status": "Marketed",
+  "population": "Age 6+, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Every 12 weeks after weeks 0 and 4",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 75, week 12",
+   "trial": "Ps STUDY 1",
+   "nct": null,
+   "drug": 67,
+   "placebo": 3,
+   "arm": "45 mg",
+   "quote": "PASI 75 response 8 (3%) 171 (67%) 170 (66%)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "cosentyx:pso": {
+  "status": "Marketed",
+  "population": "Age 6+, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Every 4 weeks after weekly start",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 75, week 12",
+   "trial": "PsO1",
+   "nct": "NCT01365455",
+   "drug": 82,
+   "placebo": 4,
+   "arm": "300 mg",
+   "quote": "PASI 75 response 200 (82) 174 (71) 11 (4)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "taltz:pso": {
+  "status": "Marketed",
+  "population": "Age 6+, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Every 4 weeks after 12-week start",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 75, week 12",
+   "trial": "Trial 1",
+   "nct": "NCT01474512",
+   "drug": 89,
+   "placebo": 4,
+   "arm": "80 mg every 2 weeks",
+   "quote": "PASI 75 c 386 (89) 17 (4)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "bimzelx:pso": {
+  "status": "Marketed",
+  "population": "Adults, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Every 8 weeks after week 16",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 90, week 16",
+   "trial": "Ps-1",
+   "nct": "NCT03370133",
+   "drug": 85,
+   "placebo": 5,
+   "arm": "320 mg every 4 weeks",
+   "quote": "PASI 90 273 (85%) 4 (5%)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "sotyktu:pso": {
+  "status": "Marketed",
+  "population": "Adults, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Once daily",
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "sPGA 0/1, week 16",
+   "trial": "PSO-1",
+   "nct": "NCT03624127",
+   "drug": 54,
+   "placebo": 7,
+   "arm": "6 mg",
+   "quote": "Week 16 c 178 (54) 12 (7) 54 (32)",
+   "source": "label",
+   "note": "The same trial included Otezla (Amgen): 32%."
+  }
+ },
+ "otezla:pso": {
+  "status": "Marketed",
+  "population": "Adults with plaque psoriasis, and age 6+ with moderate to severe disease, candidates for systemic therapy or phototherapy",
+  "dosing": "Twice daily, or XR once daily",
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "PASI 75, week 16",
+   "trial": "PSOR-1",
+   "nct": "NCT01194219",
+   "drug": 33,
+   "placebo": 5,
+   "arm": "30 mg twice daily",
+   "quote": "15 (5.3) 186 (33.1)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "humira:pso": {
+  "status": "Marketed",
+  "population": "Adults, moderate to severe chronic, when other systemic therapies are less appropriate",
+  "dosing": "Every 2 weeks",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 75, week 16",
+   "trial": "Ps-I",
+   "nct": null,
+   "drug": 71,
+   "placebo": 7,
+   "arm": "40 mg every 2 weeks",
+   "quote": "PASI 75 578 (71%) 26 (7%)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "skyrizi:uc": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active",
+  "dosing": "Every 8 weeks after 12-week start",
+  "route": "IV start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "UC-1",
+   "nct": "NCT03398148",
+   "drug": 24,
+   "placebo": 8,
+   "arm": "1,200 mg IV",
+   "quote": "Clinical Remission c Total Population N=320 8% N=646 24%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "tremfya:uc": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active",
+  "dosing": "Every 4 or 8 weeks after start",
+  "route": "IV or injection start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "UC1",
+   "nct": "NCT04033445",
+   "drug": 23,
+   "placebo": 8,
+   "arm": "200 mg IV",
+   "quote": "Total Population N=280 8% N=421 23%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "omvoh:uc": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active",
+  "dosing": "Every 4 weeks after 12-week start",
+  "route": "IV start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "UC-1",
+   "nct": "NCT03518086",
+   "drug": 24,
+   "placebo": 15,
+   "arm": "300 mg IV",
+   "quote": "Total Population N = 267 15% N = 795 24%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "stelara:uc": {
+  "status": "Marketed",
+  "population": "Age 2+, moderately to severely active",
+  "dosing": "Every 8 weeks after IV start",
+  "route": "IV start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 8",
+   "trial": "UC-1",
+   "nct": "NCT02407236",
+   "drug": 19,
+   "placebo": 7,
+   "arm": "About 6 mg/kg IV",
+   "quote": "22 7% 62 19% 12% (7%, 18%)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "humira:uc": {
+  "status": "Marketed",
+  "population": "Age 5+, moderately to severely active",
+  "dosing": "Every 2 weeks",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 8",
+   "trial": "UC-I",
+   "nct": null,
+   "drug": 19,
+   "placebo": 9,
+   "arm": "160/80 mg",
+   "quote": "9.2% 18.5% 9.3%*",
+   "source": "label",
+   "note": null
+  }
+ },
+ "entyvio:uc": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active; children from age 2 (IV only)",
+  "dosing": "IV every 8 weeks, or injection every 2 weeks",
+  "route": "IV, or IV start then injection",
+  "efficacy": {
+   "endpoint": "Clinical response, week 6",
+   "trial": "UC Trial I",
+   "nct": null,
+   "drug": 47,
+   "placebo": 26,
+   "arm": "300 mg IV",
+   "quote": "at Week 6 26% 47% <0.001",
+   "source": "label",
+   "note": "The primary endpoint was response, a lower bar than remission. Remission at week 6: 17% vs 5%."
+  }
+ },
+ "rinvoq:uc": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active, after one or more TNF blockers (or another systemic therapy if TNF blockers are inadvisable)",
+  "dosing": "Once daily",
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 8",
+   "trial": "UC-1",
+   "nct": "NCT02819635",
+   "drug": 26,
+   "placebo": 5,
+   "arm": "45 mg",
+   "quote": "Total Population N=154 5% N=319 26%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "xeljanz:uc": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active, after one or more TNF blockers",
+  "dosing": "Twice daily, or XR once daily",
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "Remission, week 8",
+   "trial": "UC-I",
+   "nct": "NCT01465763",
+   "drug": 18,
+   "placebo": 8,
+   "arm": "10 mg twice daily",
+   "quote": "Total Population N=122 8% N=476 18%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "velsipity:uc": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active",
+  "dosing": "Once daily",
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "UC-1",
+   "nct": "NCT03945188",
+   "drug": 27,
+   "placebo": 7,
+   "arm": "2 mg",
+   "quote": "N = 134 7% N = 274 27%",
+   "source": "label",
+   "note": "Co-primary at week 52: 32% vs 7%."
+  }
+ },
+ "zeposia:uc": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active",
+  "dosing": "Once daily",
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 10",
+   "trial": "UC Study 1",
+   "nct": "NCT02435992",
+   "drug": 18,
+   "placebo": 6,
+   "arm": "0.92 mg",
+   "quote": "Clinical remission c 79 18% 13 6%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "skyrizi:cd": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active",
+  "dosing": "Every 8 weeks after 12-week start",
+  "route": "IV or injection start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "CD-1",
+   "nct": "NCT03105128",
+   "drug": 45,
+   "placebo": 25,
+   "arm": "600 mg IV",
+   "quote": "Total Population N=175 25% N=336 45%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "tremfya:cd": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active",
+  "dosing": "Every 4 or 8 weeks after start",
+  "route": "IV or injection start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "CD1",
+   "nct": "NCT03466411",
+   "drug": 47,
+   "placebo": 20,
+   "arm": "200 mg IV",
+   "quote": "N=76 20% N=285 47%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "omvoh:cd": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active",
+  "dosing": "Every 4 weeks after 12-week start",
+  "route": "IV start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 52",
+   "trial": "CD-1",
+   "nct": "NCT03926130",
+   "drug": 53,
+   "placebo": 36,
+   "arm": "900 mg IV, then 300 mg injection",
+   "quote": "Total population N = 168 36% N = 511 53%",
+   "source": "label",
+   "note": "Measured at one year, unlike most rows here."
+  }
+ },
+ "stelara:cd": {
+  "status": "Marketed",
+  "population": "Age 2+, moderately to severely active",
+  "dosing": "Every 8 weeks after IV start",
+  "route": "IV start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical response, week 6",
+   "trial": "CD-1",
+   "nct": null,
+   "drug": 34,
+   "placebo": 21,
+   "arm": "About 6 mg/kg IV",
+   "quote": "Clinical Response (100 point), Week 6 53 (21%) 84 (34%)",
+   "source": "label",
+   "note": "All patients had failed or not tolerated a TNF blocker."
+  }
+ },
+ "humira:cd": {
+  "status": "Marketed",
+  "population": "Age 6+, moderately to severely active",
+  "dosing": "Every 2 weeks",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 4",
+   "trial": "CD-I",
+   "nct": null,
+   "drug": 36,
+   "placebo": 12,
+   "arm": "160/80 mg",
+   "quote": "Clinical remission 12% 36%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "entyvio:cd": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active; children from age 2 (IV only)",
+  "dosing": "IV every 8 weeks, or injection every 2 weeks",
+  "route": "IV, or IV start then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 52",
+   "trial": "CD Trial III",
+   "nct": null,
+   "drug": 39,
+   "placebo": 22,
+   "arm": "300 mg IV every 8 weeks",
+   "quote": "at Week 52 22% 39% 0.001",
+   "source": "label",
+   "note": "Maintenance trial in patients who had already responded."
+  }
+ },
+ "rinvoq:cd": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active, after one or more TNF blockers (or another systemic therapy if TNF blockers are inadvisable)",
+  "dosing": "Once daily",
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "CD-1",
+   "nct": "NCT03345836",
+   "drug": 36,
+   "placebo": 18,
+   "arm": "45 mg",
+   "quote": "N=146 18% N=273 36%",
+   "source": "label",
+   "note": "All patients had failed a biologic."
+  }
+ },
+ "zasocitinib:pso": {
+  "status": "Filed",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "sPGA 0/1, week 16",
+   "trial": "LATITUDE PsO 3001",
+   "nct": "NCT06088043",
+   "drug": 71,
+   "placebo": 11,
+   "arm": null,
+   "source": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
+   "quote": null,
+   "note": "The same trial included Otezla (Amgen): 32%. A separate head-to-head trial: 36.5% had fully clear skin, vs 13.9% on Sotyktu (Bristol Myers Squibb).",
+   "noteUrl": "https://www.takeda.com/newsroom/newsreleases/2026/zasocitinib-superior-efficacy/"
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "regulatory",
+   "text": "FDA decision date (priority review)",
+   "date": "2027-02-15",
+   "when": "Q1 2027",
+   "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+  }
+ },
+ "envudeucitinib:pso": {
+  "status": "Filed",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "PASI 75, week 16",
+   "trial": "ONWARD1",
+   "nct": "NCT06586112",
+   "drug": 77,
+   "placebo": 19,
+   "arm": "40 mg twice daily",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/43098154/",
+   "quote": null,
+   "note": "Unrounded: 76.5% vs 18.7%. The second trial, ONWARD2: 70.4% vs 13.7%."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "regulatory",
+   "text": "Application submitted Dec 9, 2026; FDA acceptance decision next",
+   "date": null,
+   "when": "No date announced",
+   "url": "https://investors.alumis.com/news-releases/news-release-details/alumis-announces-us-nda-submission-envudeucitinib-moderate"
+  }
+ },
+ "orka-001:pso": {
+  "status": "Phase 2",
+  "population": null,
+  "dosing": null,
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 100, week 16",
+   "trial": "EVERLAST-B (phase 2b)",
+   "nct": "NCT07290569",
+   "drug": 61,
+   "placebo": 0,
+   "arm": "600 mg",
+   "source": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-announces-positive-week-16-results-orka-001",
+   "quote": null,
+   "note": "Lower doses: 43% and 44%."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "company",
+   "text": "Phase 3 start planned (company guidance)",
+   "date": "2027-02-15",
+   "when": "Q1 2027",
+   "url": "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-announces-positive-week-52-results-everlast"
+  }
+ },
+ "tulisokibart:uc": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "IV start, then injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "ATLAS-UC Study 1",
+   "nct": "NCT06052059",
+   "drug": 25,
+   "placebo": 8,
+   "arm": "High-dose IV",
+   "source": "https://merck.com/news/mercks-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc",
+   "quote": null,
+   "note": "Week 52: 22 to 24% across dose groups vs 7.5%."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "regulatory",
+   "text": "US application; Merck says it intends to file",
+   "date": null,
+   "when": "No date announced",
+   "url": "https://merck.com/news/mercks-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc"
+  }
+ },
+ "tulisokibart:cd": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "IV start, then injection",
+  "efficacy": null,
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT06430801",
+   "text": "Phase 3 primary completion"
+  }
+ },
+ "duvakitug:uc": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": null,
+  "efficacy": {
+   "endpoint": "Clinical remission, week 14",
+   "trial": "RELIEVE UCCD (phase 2b)",
+   "nct": "NCT05499130",
+   "drug": 48,
+   "placebo": 20,
+   "arm": "High dose",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/42462750/",
+   "quote": null,
+   "note": "Low dose: 36%."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT07184996",
+   "text": "Phase 3 induction primary completion"
+  }
+ },
+ "duvakitug:cd": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": null,
+  "efficacy": {
+   "endpoint": "Endoscopic response, week 14",
+   "trial": "RELIEVE UCCD (phase 2b)",
+   "nct": "NCT05499130",
+   "drug": 48,
+   "placebo": 13,
+   "arm": "High dose",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/42462749/",
+   "quote": null,
+   "note": "Low dose: 26%."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT07184931",
+   "text": "Phase 3 induction primary completion"
+  }
+ },
+ "afimkibart:uc": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": null,
+  "efficacy": {
+   "endpoint": "Clinical remission, week 14",
+   "trial": "TUSCANY-2 (phase 2b)",
+   "nct": "NCT04090411",
+   "drug": 24,
+   "placebo": 12,
+   "arm": "450 mg",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/40706613/",
+   "quote": null,
+   "note": "Missed its main goal: no dose was statistically better than placebo. On a newer remission measure, this dose reached 32% vs 12%."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT06589986",
+   "text": "Phase 3 induction and maintenance primary completion"
+  }
+ },
+ "afimkibart:cd": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": null,
+  "efficacy": null,
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT06819878",
+   "text": "Phase 3 primary completion"
+  }
+ },
+ "obefazimod:uc": {
+  "status": "Filed",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 44",
+   "trial": "ABTECT Maintenance",
+   "nct": "NCT05535946",
+   "drug": 51,
+   "placebo": 10,
+   "arm": "50 mg",
+   "source": "https://sofinnovapartners.com/news/abivax-announces-landmark-phase-3-abtect-maintenance-trial-results-evaluating-obefazimod-in-moderately-to-severely-active-ulcerative-colitis",
+   "quote": null,
+   "note": "Everyone counted here had already improved on the drug."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "regulatory",
+   "text": "Application submitted Dec 23, 2026; FDA acceptance decision next",
+   "date": null,
+   "when": "No date announced",
+   "url": "https://ir.abivax.com/news-releases/news-release-details/abivax-submits-new-drug-application-us-fda-obefazimod-treatment"
+  }
+ },
+ "obefazimod:cd": {
+  "status": "Phase 2",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": null,
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "company",
+   "text": "Phase 2b induction results (company guidance)",
+   "date": "2027-06-30",
+   "when": "Mid-2027",
+   "url": "https://sofinnovapartners.com/news/abivax-announces-landmark-phase-3-abtect-maintenance-trial-results-evaluating-obefazimod-in-moderately-to-severely-active-ulcerative-colitis"
+  }
+ },
+ "icotyde:uc": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 12",
+   "trial": "ANTHEM-UC (phase 2b)",
+   "nct": "NCT06049017",
+   "drug": 30,
+   "placebo": 11,
+   "arm": "400 mg",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/42874103/",
+   "quote": null,
+   "note": "The trial’s main goal was clinical response: 63% vs 27%."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT07196748",
+   "text": "Phase 3 primary completion"
+  }
+ },
+ "icotyde:cd": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": null,
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT07196722",
+   "text": "Phase 3 primary completion"
+  }
+ },
+ "zasocitinib:uc": {
+  "status": "Phase 2",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": null,
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT06254950",
+   "text": "Phase 2 primary completion; results awaited"
+  }
+ },
+ "zasocitinib:cd": {
+  "status": "Phase 2",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": null,
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT06233461",
+   "text": "Phase 2 primary completion"
+  }
+ },
+ "remicade:pso": {
+  "status": "Marketed",
+  "population": "Adults, chronic severe, when other systemic therapies are less appropriate",
+  "dosing": "Every 8 weeks after weeks 0, 2 and 6",
+  "route": "IV",
+  "efficacy": {
+   "endpoint": "PASI 75, week 10",
+   "trial": "Study I (EXPRESS)",
+   "nct": null,
+   "drug": 80,
+   "placebo": 3,
+   "arm": "5 mg/kg",
+   "quote": "PASI 75 2 (3%) — 242 (80%)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "remicade:uc": {
+  "status": "Marketed",
+  "population": "Adults and age 6+, moderately to severely active, after conventional therapy",
+  "dosing": "Every 8 weeks after weeks 0, 2 and 6",
+  "route": "IV",
+  "efficacy": {
+   "endpoint": "Clinical response, week 8",
+   "trial": "UC I",
+   "nct": null,
+   "drug": 69,
+   "placebo": 37,
+   "arm": "5 mg/kg",
+   "quote": "Week 8 37% 69%",
+   "source": "label",
+   "note": "Response is a lower bar than remission."
+  }
+ },
+ "remicade:cd": {
+  "status": "Marketed",
+  "population": "Adults and age 6+, moderately to severely active, after conventional therapy; also adults with fistulas",
+  "dosing": "Every 8 weeks after weeks 0, 2 and 6",
+  "route": "IV",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 30",
+   "trial": "Crohn's I",
+   "nct": null,
+   "drug": 39,
+   "placebo": 25,
+   "arm": "5 mg/kg every 8 weeks",
+   "quote": "Clinical remission 25% 39% 46%",
+   "source": "label",
+   "note": "Maintenance trial; the placebo group also got one starting dose."
+  }
+ },
+ "simponi:uc": {
+  "status": "Marketed",
+  "population": "Adults, and children of at least 15 kg, moderately to severely active",
+  "dosing": "Every 4 weeks after weeks 0, 2 and 6",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "Clinical response, week 6",
+   "trial": "UC-1",
+   "nct": "NCT00487539",
+   "drug": 51,
+   "placebo": 30,
+   "arm": "200/100 mg",
+   "quote": "at Week 6 30% 51% 21%",
+   "source": "label",
+   "note": "Response is a lower bar than remission. Remission at week 6: 18% vs 6%."
+  }
+ },
+ "enbrel:pso": {
+  "status": "Marketed",
+  "population": "Age 4+, chronic moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Weekly after a twice-weekly start",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 75, 3 months",
+   "trial": "Study I",
+   "nct": null,
+   "drug": 47,
+   "placebo": 4,
+   "arm": "50 mg twice weekly",
+   "quote": "PASI 75 n (%) 6 (4%) 23 (14%) p = 0.001 compared with placebo. 53 (32%) p < 0.0001 compared with placebo. 79 (47%)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "cimzia:pso": {
+  "status": "Marketed",
+  "population": "Adults, moderate to severe, candidates for systemic therapy or phototherapy",
+  "dosing": "Every 2 weeks",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 75, week 16",
+   "trial": "PS-1",
+   "nct": "NCT02326298",
+   "drug": 75,
+   "placebo": 7,
+   "arm": "400 mg every 2 weeks",
+   "quote": "PASI 75 7% 65% 75%",
+   "source": "label",
+   "note": null
+  }
+ },
+ "cimzia:cd": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active, after conventional therapy",
+  "dosing": "Every 4 weeks after weeks 0, 2 and 4",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "Clinical response, week 6",
+   "trial": "CD1",
+   "nct": null,
+   "drug": 35,
+   "placebo": 27,
+   "arm": "400 mg",
+   "quote": "27% (22%, 32%) 35% (30%, 40%)",
+   "source": "label",
+   "note": "Response is a lower bar than remission. The week 6 remission difference wasn’t statistically significant."
+  }
+ },
+ "siliq:pso": {
+  "status": "Marketed",
+  "population": "Adults, moderate to severe, candidates for systemic therapy or phototherapy, after other systemic therapies failed",
+  "dosing": "Every 2 weeks after weeks 0, 1 and 2",
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "PASI 75, week 12",
+   "trial": "Trial 1",
+   "nct": null,
+   "drug": 83,
+   "placebo": 3,
+   "arm": "210 mg every 2 weeks",
+   "quote": "response 185 (83) 6 (3)",
+   "source": "label",
+   "note": null
+  }
+ },
+ "tysabri:cd": {
+  "status": "Marketed",
+  "population": "Adults, moderately to severely active with inflammation, after conventional therapies and TNF blockers",
+  "dosing": "Every 4 weeks",
+  "route": "IV",
+  "efficacy": {
+   "endpoint": "Clinical response, weeks 8 and 12",
+   "trial": "CD2",
+   "nct": null,
+   "drug": 48,
+   "placebo": 32,
+   "arm": "300 mg",
+   "quote": "56% 60% 48% 40% 44% 32%",
+   "source": "label",
+   "note": "Response is a lower bar than remission. Remission at both weeks: 26% vs 16%."
+  }
+ },
+ "jnj-78934804:uc": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 48",
+   "trial": "DUET-UC (phase 2b)",
+   "nct": "NCT05242484",
+   "drug": 41,
+   "placebo": 12,
+   "comparator": "Simponi alone",
+   "arm": "High dose",
+   "quote": null,
+   "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-investigational-co-antibody-therapy-jnj-4804-shows-potential-to-raise-the-bar-for-clinical-efficacy-in-treating-refractory-inflammatory-bowel-disease",
+   "note": "Tremfya alone in the same trial: 34%. J&J calls the gap over Tremfya “numerically higher”. Its release gives no overall placebo result."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT07577856",
+   "text": "Phase 3 primary completion (Tremfya and Simponi combined)"
+  }
+ },
+ "jnj-78934804:cd": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Injection",
+  "efficacy": {
+   "endpoint": "Clinical remission, week 48",
+   "trial": "DUET-CD (phase 2b)",
+   "nct": "NCT05242471",
+   "drug": 51,
+   "placebo": 25,
+   "comparator": "Simponi alone",
+   "arm": "High dose",
+   "quote": null,
+   "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-investigational-co-antibody-therapy-jnj-4804-shows-potential-to-raise-the-bar-for-clinical-efficacy-in-treating-refractory-inflammatory-bowel-disease",
+   "note": "Tremfya alone in the same trial: 42.5%. J&J calls the gap over Tremfya “numerically higher”. Its release gives no overall placebo result."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT07577843",
+   "text": "Phase 3 primary completion (Tremfya and Simponi combined)"
+  }
+ },
+ "tirzepatide:uc": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Injection, added to Omvoh (Eli Lilly)",
+  "efficacy": null,
+  "efficacyPending": "Not yet reported. Add-on to Omvoh (Eli Lilly), for people with obesity or overweight.",
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT06937086",
+   "text": "Phase 3b primary completion: Omvoh (Eli Lilly) with or without Zepbound"
+  }
+ },
+ "tirzepatide:cd": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Injection, added to Omvoh (Eli Lilly)",
+  "efficacy": null,
+  "efficacyPending": "Not yet reported. Add-on to Omvoh (Eli Lilly), for people with obesity or overweight.",
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT06937099",
+   "text": "Phase 3b primary completion: Omvoh (Eli Lilly) with or without Zepbound"
+  }
+ },
+ "ponesimod:pso": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "PASI 75, week 16",
+   "trial": "Phase 2",
+   "nct": "NCT01208090",
+   "drug": 48,
+   "placebo": 13,
+   "arm": "40 mg",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/25127208/",
+   "quote": null,
+   "note": "The current phase 3 is a safety study with no placebo group."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT07362017",
+   "text": "Phase 3 primary completion (open-label safety study, no placebo group)"
+  }
+ },
+ "ponesimod:uc": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": null,
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "trial",
+   "nct": "NCT07686081",
+   "text": "Phase 3 primary completion"
+  }
+ },
+ "piclidenoson:pso": {
+  "status": "Phase 3",
+  "population": null,
+  "dosing": null,
+  "route": "Oral",
+  "efficacy": {
+   "endpoint": "PASI 75, week 16",
+   "trial": "COMFORT-1",
+   "nct": "NCT03168256",
+   "drug": 10,
+   "placebo": 3,
+   "arm": "3 mg twice daily",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/38279575/",
+   "quote": null,
+   "note": "Unrounded: 9.7% vs 2.6%. Otezla (Amgen) was also in the trial."
+  },
+  "efficacyPending": null,
+  "catalyst": {
+   "kind": "company",
+   "text": "Interim analysis of the pivotal phase 3 trial (company guidance)",
+   "date": "2027-02-15",
+   "when": "Q1 2027",
+   "url": "https://ir.canfite.com/news-events/press-releases/detail/1133/can-fite-pivotal-phase-iii-psoriasis-study-under-an-fda"
+  }
+ },
+ "alyftrek:cf": {
+  "status": "Marketed",
+  "population": "Age 6+, with a CFTR gene variant that responds or still makes CFTR protein",
+  "dosing": "Once a day, with fatty food",
+  "route": "Oral",
+  "efficacy": {
+   "kind": "points",
+   "endpoint": "Lung function (ppFEV1), through week 24",
+   "source": "label",
+   "note": null,
+   "arm": null,
+   "trial": "Trial 1",
+   "nct": "NCT05033080",
+   "drug": 0.2,
+   "placebo": 0,
+   "comparator": "Trikafta",
+   "tie": true,
+   "n": 398,
+   "quote": "LS mean difference of 0.2 percentage points (95% CI: -0.7, 1.1)",
+   "more": [
+    {
+     "text": "Sweat chloride, a sign of how well CFTR works, fell more than on Trikafta (Vertex).",
+     "quote": "LS mean difference, 95% CI -8.4 (-10.5, -6.3)"
+    },
+    {
+     "text": "Lung flare-ups were similar on both, but that wasn’t formally tested.",
+     "quote": "the rate in pulmonary exacerbations through Week 52"
+    }
+   ]
+  },
+  "catalyst": {
+   "kind": "trial",
+   "text": "Trial in children aged 1 to 11 ends",
+   "nct": "NCT05422222"
+  }
+ },
+ "trikafta:cf": {
+  "status": "Marketed",
+  "population": "Age 2+, with a CFTR gene variant that responds or still makes CFTR protein",
+  "dosing": "Twice a day, with fatty food",
+  "route": "Oral",
+  "efficacy": {
+   "kind": "points",
+   "endpoint": "Lung function (ppFEV1), through week 24",
+   "source": "label",
+   "note": null,
+   "arm": null,
+   "trial": "Trial 1",
+   "nct": "NCT03525444",
+   "drug": 14.3,
+   "placebo": 0,
+   "comparator": "placebo",
+   "n": 403,
+   "quote": "14.3 percentage points (95% CI: 12.7, 15.8",
+   "more": [
+    {
+     "text": "Lung flare-ups: 0.37 a year, against 0.98 on placebo.",
+     "quote": "were 41 (0.37) and 113 (0.98) in the placebo group"
+    }
+   ]
+  },
+  "catalyst": {
+   "kind": "trial",
+   "text": "Long-term trial in people without an F508del variant ends",
+   "nct": "NCT05331183"
+  }
+ },
+ "symdeko:cf": {
+  "status": "Marketed",
+  "population": "Age 6+, with two F508del mutations or another that responds",
+  "dosing": "Twice a day, with fatty food",
+  "route": "Oral",
+  "efficacy": {
+   "kind": "points",
+   "endpoint": "Lung function (ppFEV1), through week 24",
+   "source": "label",
+   "note": null,
+   "arm": null,
+   "trial": "Trial 1",
+   "nct": "NCT02347657",
+   "drug": 4.0,
+   "placebo": 0,
+   "comparator": "placebo",
+   "n": 504,
+   "quote": "4.0 percentage points (95% CI: 3.1, 4.8",
+   "more": [
+    {
+     "text": "Lung flare-ups: 0.64 a year, against 0.99 on placebo.",
+     "quote": "122 (0.99) 78 (0.64) 0.65 (0.48, 0.88)"
+    }
+   ]
+  }
+ },
+ "orkambi:cf": {
+  "status": "Marketed",
+  "population": "Age 1+, only with two F508del mutations",
+  "dosing": "Twice a day, with fatty food",
+  "route": "Oral",
+  "efficacy": {
+   "kind": "points",
+   "endpoint": "Lung function (ppFEV1), at week 24",
+   "source": "label",
+   "note": null,
+   "arm": null,
+   "trial": "Trial 1",
+   "nct": "NCT01807923",
+   "drug": 2.6,
+   "placebo": 0,
+   "comparator": "placebo",
+   "n": 549,
+   "quote": "2.6 percentage points [95% CI (1.2, 4.0)] in Trial 1",
+   "more": [
+    {
+     "text": "A second trial found a similar gain, 3 points.",
+     "quote": "3.0 percentage points [95% CI (1.6, 4.4)] in Trial 2"
+    }
+   ]
+  }
+ },
+ "kalydeco:cf": {
+  "status": "Marketed",
+  "population": "Age 1 month+, with a CFTR mutation that responds",
+  "dosing": "Twice a day, with fatty food",
+  "route": "Oral",
+  "efficacy": {
+   "kind": "points",
+   "endpoint": "Lung function (ppFEV1), through week 24",
+   "source": "label",
+   "note": null,
+   "arm": null,
+   "trial": "Trial 1",
+   "nct": "NCT00909532",
+   "drug": 10.6,
+   "placebo": 0,
+   "comparator": "placebo",
+   "n": 161,
+   "quote": "10.6 percentage points",
+   "more": [
+    {
+     "text": "Everyone in it had the G551D mutation, so other patients may differ.",
+     "quote": "patients with CF who have a G551D mutation in the CFTR gene"
+    }
+   ]
+  }
+ }
+}

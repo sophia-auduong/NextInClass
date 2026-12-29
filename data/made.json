@@ -1,0 +1,284 @@
+{
+ "reviewed": "2026-12-27",
+ "drugs": {
+  "skyrizi": {
+   "does": "blocks IL-23 p19",
+   "made": "a humanized IgG1 antibody",
+   "quote": "humanized immunoglobulin G1 (IgG1) monoclonal antibody"
+  },
+  "tremfya": {
+   "does": "blocks IL-23 p19",
+   "made": "a human IgG1 antibody",
+   "quote": "human immunoglobulin G1 lambda (IgG1λ) monoclonal antibody"
+  },
+  "ilumya": {
+   "does": "blocks IL-23 p19",
+   "made": "a humanized IgG1 antibody",
+   "quote": "humanized IgG1/k antibody"
+  },
+  "omvoh": {
+   "does": "blocks IL-23 p19",
+   "made": "a humanized IgG4 antibody",
+   "quote": "humanized immunoglobulin G4 (IgG4) variant monoclonal antibody"
+  },
+  "bimzelx": {
+   "does": "blocks IL-17A and IL-17F",
+   "made": "a humanized IgG1 antibody",
+   "quote": "humanized immunoglobulin G1 (IgG1) monoclonal antibody"
+  },
+  "cosentyx": {
+   "does": "blocks IL-17A",
+   "made": "a human IgG1 antibody",
+   "quote": "recombinant human monoclonal IgG1/κ antibody"
+  },
+  "taltz": {
+   "does": "blocks IL-17A",
+   "made": "a humanized IgG4 antibody",
+   "quote": "humanized immunoglobulin G subclass 4 (IgG4) monoclonal antibody"
+  },
+  "siliq": {
+   "does": "blocks the IL-17 receptor A",
+   "made": "a human IgG2 antibody",
+   "quote": "human monoclonal IgG2κ antibody"
+  },
+  "stelara": {
+   "does": "blocks IL-12 and IL-23 (p40)",
+   "made": "a human IgG1 antibody",
+   "quote": "human IgG1κ monoclonal antibody"
+  },
+  "humira": {
+   "does": "blocks TNF-α",
+   "made": "a human IgG1 antibody",
+   "quote": "recombinant human IgG1 monoclonal antibody"
+  },
+  "remicade": {
+   "does": "blocks TNF-α",
+   "made": "an IgG1 antibody, part human and part mouse",
+   "quote": "chimeric IgG1κ monoclonal antibody (composed of human constant and murine variable regions)"
+  },
+  "simponi": {
+   "does": "blocks TNF-α",
+   "made": "a human IgG1 antibody",
+   "quote": "human IgG1κ monoclonal antibody"
+  },
+  "cimzia": {
+   "does": "blocks TNF-α",
+   "made": "a humanized antibody fragment joined to PEG, a polymer",
+   "quote": "humanized antibody Fab' fragment"
+  },
+  "enbrel": {
+   "does": "blocks TNF-α",
+   "made": "part of the TNF receptor joined to part of a human antibody (Fc)",
+   "quote": "linked to the Fc portion of human IgG1"
+  },
+  "entyvio": {
+   "does": "blocks α4β7 integrin",
+   "made": "a humanized IgG1 antibody",
+   "quote": "humanized IgG 1 monoclonal antibody"
+  },
+  "tysabri": {
+   "does": "blocks α4 integrin",
+   "made": "a humanized IgG4 antibody",
+   "quote": "humanized IgG4κ monoclonal antibody"
+  },
+  "icotyde": {
+   "does": "blocks the IL-23 receptor",
+   "made": "a chain of 13 amino acids",
+   "quote": "Icotrokinra is a 13-amino acid peptide"
+  },
+  "tirzepatide": {
+   "does": "activates the GIP and GLP-1 receptors",
+   "made": "an amino acid chain based on the hormone GIP",
+   "quote": "Tirzepatide is based on the GIP sequence"
+  },
+  "sotyktu": {
+   "does": "blocks TYK2",
+   "made": "a chemical compound, deucravacitinib",
+   "quote": "Deucravacitinib is a tyrosine kinase 2 (TYK2) inhibitor"
+  },
+  "otezla": {
+   "does": "blocks PDE4",
+   "made": "a chemical compound, apremilast",
+   "quote": "Apremilast is a phosphodiesterase 4 (PDE4) inhibitor"
+  },
+  "rinvoq": {
+   "does": "blocks JAK enzymes",
+   "made": "a chemical compound, upadacitinib",
+   "quote": "formulated with upadacitinib, a JAK inhibitor"
+  },
+  "xeljanz": {
+   "does": "blocks JAK enzymes",
+   "made": "a chemical compound, tofacitinib",
+   "quote": "the citrate salt of tofacitinib, a JAK inhibitor"
+  },
+  "zeposia": {
+   "does": "acts on the S1P receptor",
+   "made": "a chemical compound, ozanimod",
+   "quote": "ozanimod, a sphingosine 1-phosphate receptor modulator"
+  },
+  "velsipity": {
+   "does": "acts on the S1P receptor",
+   "made": "a chemical compound, etrasimod",
+   "quote": "etrasimod, a sphingosine 1-phosphate (S1P) receptor modulator"
+  },
+  "ponesimod": {
+   "does": "acts on the S1P receptor",
+   "made": "a chemical compound, ponesimod",
+   "quote": "a sphingosine 1-phosphate receptor modulator"
+  },
+  "alyftrek": {
+   "type": "Combination of small molecules",
+   "does": "brings more CFTR protein to the cell surface and helps it work",
+   "made": "vanzacaftor, tezacaftor and deutivacaftor",
+   "quote": "vanzacaftor, tezacaftor, and deutivacaftor tablets"
+  },
+  "trikafta": {
+   "type": "Combination of small molecules",
+   "does": "brings more CFTR protein to the cell surface and helps it work",
+   "made": "elexacaftor, tezacaftor and ivacaftor",
+   "quote": "elexacaftor, tezacaftor and ivacaftor fixed-dose combination tablets"
+  },
+  "symdeko": {
+   "type": "Combination of small molecules",
+   "does": "brings more CFTR protein to the cell surface and helps it work",
+   "made": "tezacaftor and ivacaftor",
+   "quote": "tezacaftor/ivacaftor fixed-dose combination tablet"
+  },
+  "orkambi": {
+   "type": "Combination of small molecules",
+   "does": "brings more CFTR protein to the cell surface and helps it work",
+   "made": "lumacaftor and ivacaftor",
+   "quote": "The active ingredients in ORKAMBI tablets are lumacaftor"
+  },
+  "kalydeco": {
+   "does": "helps CFTR protein at the cell surface stay open",
+   "made": "a chemical compound, ivacaftor",
+   "quote": "The active ingredient in KALYDECO tablets and oral granules is ivacaftor"
+  },
+  "zasocitinib": {
+   "does": "blocks TYK2",
+   "made": "a chemical compound",
+   "quote": null
+  },
+  "envudeucitinib": {
+   "does": "blocks TYK2",
+   "made": "a chemical compound",
+   "quote": null
+  },
+  "obefazimod": {
+   "does": "raises miR-124",
+   "made": "a chemical compound",
+   "quote": null
+  },
+  "piclidenoson": {
+   "does": "activates the A3 adenosine receptor",
+   "made": "a chemical compound",
+   "quote": null
+  },
+  "tulisokibart": {
+   "does": "blocks TL1A",
+   "made": null,
+   "quote": null
+  },
+  "duvakitug": {
+   "does": "blocks TL1A",
+   "made": null,
+   "quote": null
+  },
+  "afimkibart": {
+   "does": "blocks TL1A",
+   "made": null,
+   "quote": null
+  },
+  "orka-001": {
+   "does": "blocks IL-23 p19",
+   "made": null,
+   "quote": null
+  },
+  "jnj-78934804": {
+   "does": "blocks IL-23 p19 and TNF-α",
+   "made": null,
+   "quote": null
+  }
+ },
+ "others": {
+  "povetacicept": {
+   "type": "fusion protein",
+   "does": "blocks BAFF and APRIL",
+   "made": "an engineered piece of the TACI receptor joined to part of an antibody (Fc)",
+   "source": "National Cancer Institute",
+   "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C190436"
+  },
+  "casgevy": {
+   "reviewed": "2026-12-27",
+   "type": "gene-edited cell therapy",
+   "does": "edits the BCL11A gene to raise fetal hemoglobin",
+   "made": "the patient’s own blood stem cells, edited with CRISPR",
+   "source": "National Cancer Institute",
+   "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C169042"
+  },
+  "journavx": {
+   "type": "small molecule",
+   "does": "blocks NaV1.8, a pain-signal channel",
+   "made": "a chemical compound, suzetrigine",
+   "source": "FDA label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d229cf71-96ec-4206-960b-d56fafc250ac"
+  },
+  "inaxaplin": {
+   "type": "small molecule",
+   "does": "blocks APOL1",
+   "made": "a chemical compound",
+   "source": "ChEMBL",
+   "url": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=inaxaplin"
+  },
+  "zimislecel": {
+   "type": "cell therapy",
+   "does": "replaces the insulin-making islet cells lost in type 1 diabetes",
+   "made": "islet cells grown from donor stem cells",
+   "source": "National Cancer Institute",
+   "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C203059"
+  },
+  "vx-264": {
+   "type": "cell therapy",
+   "does": "replaces the insulin-making islet cells lost in type 1 diabetes",
+   "made": "islet cells grown from donor stem cells",
+   "source": "Trial record",
+   "url": "https://clinicaltrials.gov/study/NCT05791201"
+  },
+  "vx-670": {
+   "type": "antisense medicine",
+   "does": "binds the faulty repeat in DMPK RNA",
+   "made": "a strand of modified genetic code joined to a ring-shaped peptide",
+   "source": "Vertex",
+   "url": "https://www.vrtx.com/our-science/pipeline/myotonic-dystrophy-type-1"
+  },
+  "vx-407": {
+   "type": "small molecule",
+   "does": "corrects how the PC1 protein folds",
+   "made": "a chemical compound",
+   "source": "Vertex",
+   "url": "https://www.vrtx.com/our-science/pipeline/autosomal-dominant-polycystic-kidney-disease"
+  },
+  "vx-993": {
+   "type": "small molecule",
+   "does": "blocks NaV1.8, a pain-signal channel",
+   "made": "a chemical compound",
+   "source": "Vertex",
+   "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-results-phase-2-study-vx-993-treatment-acute"
+  },
+  "vx-017": {
+   "type": "cell therapy",
+   "does": "replaces the insulin-making islet cells lost in type 1 diabetes",
+   "made": "islet cells grown from donor stem cells",
+   "source": "National Cancer Institute",
+   "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C228583"
+  },
+  "exdensur": {
+   "type": "monoclonal antibody",
+   "does": "blocks IL-5 to lower eosinophils, a type of white blood cell",
+   "made": "a humanized IgG1 antibody",
+   "source": "FDA label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30332b20-2ac0-42ad-a775-d3ca7f5fe29f"
+  }
+ }
+}

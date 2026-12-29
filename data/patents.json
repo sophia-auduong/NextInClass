@@ -1,0 +1,2117 @@
+{
+ "sources": {
+  "lly": {
+   "source": "Eli Lilly 2025 annual report",
+   "url": "https://investor.lilly.com/sec-filings/sec-filing/10-k/0000059478-26-000013"
+  },
+  "mrk": {
+   "source": "Merck 2025 annual report",
+   "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/02/MRK-12.31.2025-10K-FINAL.pdf"
+  },
+  "bmy": {
+   "source": "Bristol Myers Squibb 2025 annual report",
+   "url": "https://www.bms.com/assets/bms-ar/documents/2025/bms-2025-10-K.pdf"
+  },
+  "amgn": {
+   "source": "Amgen 2025 annual report",
+   "url": "https://www.amgen.com/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/investors/2025-annual-report-letter-and-10k.pdf"
+  },
+  "pfe": {
+   "source": "Pfizer 2025 annual report",
+   "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2025/q4/2025-Form-10-K.pdf"
+  },
+  "gild": {
+   "source": "Gilead 2025 annual report",
+   "url": "https://s29.q4cdn.com/585078350/files/doc_events/2026/Mar/19/GILD-2025-Annual-Report-Form-10-K-30-April-2026.pdf"
+  },
+  "vrtx": {
+   "source": "Vertex 2025 annual report",
+   "url": "https://investors.vrtx.com/sec-filings/sec-filing/10-k/0000875320-26-000056"
+  },
+  "abbv": {
+   "source": "AbbVie 2024 annual report",
+   "url": "https://investors.abbvie.com/sec-filings/sec-filing/10-k/0001551152-25-000020"
+  },
+  "nvs": {
+   "source": "Novartis 2025 annual report",
+   "url": "https://www.novartis.com/sites/novartis_com/files/novartis-20-f-2025.pdf"
+  },
+  "gsk": {
+   "source": "GSK 2025 annual report",
+   "url": "https://www.gsk.com/media/3rxjw5di/investor-information-2025.pdf"
+  },
+  "tak": {
+   "source": "Takeda FY2025 annual report",
+   "url": "https://assets-dam.takeda.com/image/upload/Global/Investor/form20-f/E_FY2025_Form_20-F.pdf"
+  },
+  "nvo": {
+   "source": "Novo Nordisk 2025 annual report",
+   "url": "https://annualreport.novonordisk.com/2025/_assets/downloads/novo-nordisk-annual-report-2025.pdf"
+  },
+  "jnj": {
+   "source": "J&J 2025 annual report",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000200406/5045e250-3a2d-4e91-921e-58bcd00b3e40.pdf"
+  },
+  "biib": {
+   "source": "Biogen 2025 annual report",
+   "url": "https://investors.biogen.com/sec-filings/sec-filing/10-k/0000875045-26-000013"
+  },
+  "ucb": {
+   "source": "UCB investor page",
+   "url": "https://www.ucb.com/investors/equity-story"
+  },
+  "ucbar": {
+   "source": "UCB 2025 annual report",
+   "url": "https://www.ucb.com/sites/default/files/2026-02/IAR_2025.pdf"
+  },
+  "regn": {
+   "source": "Regeneron 2025 annual report",
+   "url": "https://investor.regeneron.com/static-files/6f7d5806-3db5-410d-9bef-36e44c57bfce"
+  },
+  "abbvs": {
+   "source": "AbbVie filing, September 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000110465925089245/tm2525781d1_8k.htm"
+  },
+  "pfes": {
+   "source": "Pfizer, April 2026",
+   "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaches-three-settlement-agreements-vyndamax"
+  },
+  "fp": {
+   "source": "Fierce Pharma",
+   "url": "https://www.fiercepharma.com/pharma/settlement-sandoz-can-launch-its-biosimilar-regenerons-eylea-end-2026"
+  },
+  "fda": {
+   "source": "FDA, April 2026",
+   "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-first-generic-dapagliflozin-tablets"
+  },
+  "az": {
+   "source": "AstraZeneca patent list, February 2026",
+   "url": "https://www.astrazeneca.com/content/dam/az/Investor_Relations/annual-report-2025/pdf/AstraZeneca_Patent_Expiries_of_Key_Marketed_Products_2025.pdf"
+  },
+  "vtrs": {
+   "source": "Viatris, July 2023",
+   "url": "https://viatris.gcs-web.com/news-releases/news-release-details/viatris-announces-launch-breynatm-budesonide-and-formoterol"
+  },
+  "phf": {
+   "source": "pharmaphorum, 2025",
+   "url": "https://pharmaphorum.com/news/cheaper-soliris-biosimilars-reach-us-market"
+  },
+  "obvra": {
+   "source": "FDA patent listing",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=204370&Appl_type=N"
+  },
+  "obven": {
+   "source": "FDA patent listing",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208573&Appl_type=N"
+  },
+  "obubr": {
+   "source": "FDA patent listing",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211765&Appl_type=N"
+  },
+  "jnjpat": {
+   "source": "J&J patent list, 2025",
+   "url": "https://s203.q4cdn.com/636242992/files/pipeline-tables/2025/03/2025-Information-About-our-Innovative-Medicine-Patent-Portfolio-for-release-v2.pdf"
+  },
+  "obspi": {
+   "source": "FDA patent listing",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=209531&Appl_type=N"
+  },
+  "obsky": {
+   "source": "FDA patent listing",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216718&Appl_type=N"
+  },
+  "obsus": {
+   "source": "FDA patent listing",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=022264&Appl_type=N"
+  },
+  "obspr": {
+   "source": "FDA patent listing",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211243&Appl_type=N"
+  },
+  "oberl": {
+   "source": "FDA patent listing",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=210951&Appl_type=N"
+  },
+  "phft": {
+   "source": "Pharmaphorum, 2025",
+   "url": "https://pharmaphorum.com/news/sandoz-launches-first-biosimilar-tysabri-us"
+  },
+  "sny": {
+   "source": "Sanofi 2025 annual report",
+   "url": "https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf"
+  },
+  "bay": {
+   "source": "Bayer 2025 annual report",
+   "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/management-report-bayer-ar25.pdf"
+  },
+  "fdagol": {
+   "source": "FDA notice, May 2026",
+   "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-interchangeable-biosimilars-simponi-and-simponi-aria-golimumab-treat-rheumatoid"
+  },
+  "dtspr": {
+   "source": "Drug Topics, December 2026",
+   "url": "https://www.drugtopics.com/view/fda-approves-first-generic-esketamine-nasal-spray-for-depression"
+  },
+  "vnda": {
+   "source": "Vanda 2025 annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007460/vnda-20251231.htm"
+  },
+  "fres": {
+   "source": "Fresenius Kabi, April 2024",
+   "url": "https://www.fresenius-kabi.com/us/news/fresenius-accelerates-momentum-in-its-bio-pharma-business-2024"
+  },
+  "heal": {
+   "source": "Healio, October 2026",
+   "url": "https://www.healio.com/news/allergy-asthma/20261020/xolair-biosimilar-omlyclo-commercially-available-in-us"
+  },
+  "roq3": {
+   "source": "Roche Q3 2026 results call",
+   "url": "https://stockanalysis.com/quote/swx/ROP/transcripts/655503-q3-2026/"
+  }
+ },
+ "drugs": [
+  {
+   "name": "Mounjaro",
+   "names": [
+    "mounjaro"
+   ],
+   "year": 2036,
+   "from": "lly",
+   "quote": "Mounjaro/Zepbound compound patent U.S. 2036"
+  },
+  {
+   "name": "Zepbound",
+   "names": [
+    "zepbound"
+   ],
+   "year": 2036,
+   "from": "lly",
+   "quote": "Mounjaro/Zepbound compound patent U.S. 2036"
+  },
+  {
+   "name": "Jardiance",
+   "names": [
+    "jardiance"
+   ],
+   "year": 2029,
+   "from": "lly",
+   "quote": "Jardiance* compound patent U.S. 2029"
+  },
+  {
+   "name": "Trulicity",
+   "names": [
+    "trulicity"
+   ],
+   "year": 2027,
+   "from": "lly",
+   "quote": "Trulicity compound patent U.S. 2027"
+  },
+  {
+   "name": "Verzenio",
+   "names": [
+    "verzenio"
+   ],
+   "year": 2031,
+   "from": "lly",
+   "quote": "Verzenio compound patent U.S. 2031"
+  },
+  {
+   "name": "Taltz",
+   "names": [
+    "taltz"
+   ],
+   "year": 2030,
+   "from": "lly",
+   "quote": "Taltz compound patent U.S. 2030"
+  },
+  {
+   "name": "Omvoh",
+   "names": [
+    "omvoh"
+   ],
+   "year": 2037,
+   "from": "lly",
+   "quote": "Omvoh compound patent U.S. 2037"
+  },
+  {
+   "name": "Olumiant",
+   "names": [
+    "olumiant"
+   ],
+   "year": 2032,
+   "from": "lly",
+   "quote": "Olumiant compound patent U.S. 2032"
+  },
+  {
+   "name": "Ebglyss",
+   "names": [
+    "ebglyss"
+   ],
+   "year": 2036,
+   "note": "FDA exclusivity. The main patent ends in 2026.",
+   "from": "lly",
+   "quote": "biologics data protection U.S. 2036"
+  },
+  {
+   "name": "Emgality",
+   "names": [
+    "emgality"
+   ],
+   "year": 2033,
+   "from": "lly",
+   "quote": "Emgality compound patent U.S. 2033"
+  },
+  {
+   "name": "Kisunla",
+   "names": [
+    "kisunla"
+   ],
+   "year": 2036,
+   "from": "lly",
+   "quote": "Kisunla compound patent U.S. 2036"
+  },
+  {
+   "name": "Jaypirca",
+   "names": [
+    "jaypirca"
+   ],
+   "year": 2037,
+   "from": "lly",
+   "quote": "Jaypirca compound patent U.S. 2037"
+  },
+  {
+   "name": "Retevmo",
+   "names": [
+    "retevmo"
+   ],
+   "year": 2038,
+   "from": "lly",
+   "quote": "Retevmo compound patent U.S. 2038"
+  },
+  {
+   "name": "Cyramza",
+   "names": [
+    "cyramza"
+   ],
+   "year": 2026,
+   "from": "lly",
+   "quote": "Cyramza compound patent U.S. 2026"
+  },
+  {
+   "name": "Inluriyo",
+   "names": [
+    "inluriyo"
+   ],
+   "year": 2039,
+   "from": "lly",
+   "quote": "Inluriyo compound patent U.S. 2039"
+  },
+  {
+   "name": "Keytruda",
+   "names": [
+    "keytruda"
+   ],
+   "year": 2028,
+   "note": "Two related patents run to 2029. Merck expects lawsuits over them.",
+   "from": "mrk",
+   "quote": "Keytruda 2028(10)"
+  },
+  {
+   "name": "Keytruda Qlex",
+   "names": [
+    "keytruda qlex"
+   ],
+   "year": 2043,
+   "from": "mrk",
+   "quote": "Keytruda Qlex 2043"
+  },
+  {
+   "name": "Gardasil",
+   "names": [
+    "gardasil",
+    "gardasil 9"
+   ],
+   "year": 2028,
+   "from": "mrk",
+   "quote": "Gardasil 9 2028"
+  },
+  {
+   "name": "Winrevair",
+   "names": [
+    "winrevair"
+   ],
+   "year": 2036,
+   "note": "FDA exclusivity. The main patent ends in 2027.",
+   "from": "mrk",
+   "quote": "12 years of data exclusivity in the U.S. (expires in 2036)"
+  },
+  {
+   "name": "Januvia",
+   "names": [
+    "janumet",
+    "januvia"
+   ],
+   "year": 2026,
+   "note": "Settlements set the end at May 2026.",
+   "from": "mrk",
+   "quote": "Januvia 2026(3)"
+  },
+  {
+   "name": "Bridion",
+   "names": [
+    "bridion"
+   ],
+   "year": 2026,
+   "from": "mrk",
+   "quote": "Bridion 2026"
+  },
+  {
+   "name": "Lynparza",
+   "names": [
+    "lynparza"
+   ],
+   "year": 2027,
+   "from": "mrk",
+   "quote": "Lynparza(6) 2027(7)"
+  },
+  {
+   "name": "Lenvima",
+   "names": [
+    "lenvima"
+   ],
+   "year": 2026,
+   "pending": true,
+   "note": "Settlements hold generics until July 2030, but a lawsuit is still open.",
+   "from": "mrk",
+   "quote": "generic entry is not expected until July 2030"
+  },
+  {
+   "name": "Welireg",
+   "names": [
+    "welireg"
+   ],
+   "year": 2035,
+   "pending": true,
+   "note": "Includes an extension still under review.",
+   "from": "mrk",
+   "quote": "Welireg 2035"
+  },
+  {
+   "name": "Ohtuvayre",
+   "names": [
+    "ohtuvayre"
+   ],
+   "year": 2035,
+   "pending": true,
+   "note": "Includes an extension still under review.",
+   "from": "mrk",
+   "quote": "Ohtuvayre 2035"
+  },
+  {
+   "name": "Capvaxive",
+   "names": [
+    "capvaxive"
+   ],
+   "year": 2038,
+   "from": "mrk",
+   "quote": "Capvaxive 2038"
+  },
+  {
+   "name": "Vaxneuvance",
+   "names": [
+    "vaxneuvance"
+   ],
+   "year": 2033,
+   "note": "FDA exclusivity. The main patent ends in 2031.",
+   "from": "mrk",
+   "quote": "granted in the U.S. and expires in July 2033"
+  },
+  {
+   "name": "Prevymis",
+   "names": [
+    "prevymis"
+   ],
+   "year": 2029,
+   "from": "mrk",
+   "quote": "Prevymis 2029"
+  },
+  {
+   "name": "Enflonsia",
+   "names": [
+    "enflonsia"
+   ],
+   "year": 2039,
+   "pending": true,
+   "note": "Includes an extension still under review.",
+   "from": "mrk",
+   "quote": "Enflonsia 2039"
+  },
+  {
+   "name": "Eliquis",
+   "names": [
+    "eliquis"
+   ],
+   "year": 2028,
+   "note": "Settlements let generics launch on April 1, 2028.",
+   "from": "bmy",
+   "quote": "permitted to launch in 2028"
+  },
+  {
+   "name": "Opdivo",
+   "names": [
+    "opdivo"
+   ],
+   "year": 2028,
+   "from": "bmy",
+   "quote": "Opdivo (nivolumab) 2028"
+  },
+  {
+   "name": "Opdivo Qvantig",
+   "names": [
+    "opdivo qvantig"
+   ],
+   "year": 2028,
+   "pending": true,
+   "note": "Newer patents on this version are pending.",
+   "from": "bmy",
+   "quote": "are 2028 and 2030, respectively"
+  },
+  {
+   "name": "Opdualag",
+   "names": [
+    "opdualag"
+   ],
+   "year": 2034,
+   "pending": true,
+   "note": "Could move to 2036 if an extension is granted.",
+   "from": "bmy",
+   "quote": "Opdualag (nivolumab and relatlimab-rmbw) 2034"
+  },
+  {
+   "name": "Reblozyl",
+   "names": [
+    "reblozyl"
+   ],
+   "year": 2031,
+   "note": "FDA exclusivity. A patent on its use runs to 2033.",
+   "from": "bmy",
+   "quote": "Reblozyl (luspatercept-aamt) 2031"
+  },
+  {
+   "name": "Breyanzi",
+   "names": [
+    "breyanzi"
+   ],
+   "year": 2033,
+   "pending": true,
+   "note": "Could move to 2034 if an extension is granted.",
+   "from": "bmy",
+   "quote": "Breyanzi (lisocabtagene maraleucel) 2033"
+  },
+  {
+   "name": "Camzyos",
+   "names": [
+    "camzyos"
+   ],
+   "year": 2036,
+   "from": "bmy",
+   "quote": "Camzyos (mavacamten) 2036"
+  },
+  {
+   "name": "Abecma",
+   "names": [
+    "abecma"
+   ],
+   "year": 2036,
+   "from": "bmy",
+   "quote": "Abecma (idecabtagene vicleucel) 2036"
+  },
+  {
+   "name": "Krazati",
+   "names": [
+    "krazati"
+   ],
+   "year": 2037,
+   "from": "bmy",
+   "quote": "Krazati (adagrasib) 2037"
+  },
+  {
+   "name": "Sotyktu",
+   "names": [
+    "sotyktu"
+   ],
+   "year": 2033,
+   "pending": true,
+   "note": "Could move to 2036 if an extension is granted.",
+   "from": "bmy",
+   "quote": "Sotyktu (deucravacitinib) 2033"
+  },
+  {
+   "name": "Zeposia",
+   "names": [
+    "zeposia"
+   ],
+   "year": 2033,
+   "from": "bmy",
+   "quote": "Zeposia (ozanimod) 2033"
+  },
+  {
+   "name": "Revlimid",
+   "names": [
+    "revlimid"
+   ],
+   "year": null,
+   "state": "generics",
+   "from": "bmy",
+   "quote": "As of January 31, 2026, the licenses are no longer volume-limited"
+  },
+  {
+   "name": "Pomalyst",
+   "names": [
+    "pomalyst"
+   ],
+   "year": 2026,
+   "note": "Generics were due in early 2026.",
+   "from": "bmy",
+   "quote": "generic entry is expected in the first quarter of 2026"
+  },
+  {
+   "name": "Sprycel",
+   "names": [
+    "sprycel"
+   ],
+   "year": null,
+   "state": "generics",
+   "from": "bmy",
+   "quote": "For Sprycel, in the U.S., EU and Japan, generics have entered the market"
+  },
+  {
+   "name": "Abraxane",
+   "names": [
+    "abraxane"
+   ],
+   "year": null,
+   "state": "generics",
+   "from": "bmy",
+   "quote": "For Abraxane in the U.S., EU, and Japan, generics have entered the market"
+  },
+  {
+   "name": "Orencia",
+   "names": [
+    "orencia"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "No biosimilar on the US market as of February 2026.",
+   "from": "bmy",
+   "quote": "not aware of an Orencia biosimilar on the market in the U.S."
+  },
+  {
+   "name": "Yervoy",
+   "names": [
+    "yervoy"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "No biosimilar on the US market as of February 2026.",
+   "from": "bmy",
+   "quote": "not aware of a Yervoy biosimilar on the market in the U.S."
+  },
+  {
+   "name": "Repatha",
+   "names": [
+    "repatha"
+   ],
+   "year": 2029,
+   "from": "amgn",
+   "quote": "U.S. Antibodies 8/27/2029"
+  },
+  {
+   "name": "Otezla",
+   "names": [
+    "otezla"
+   ],
+   "year": 2028,
+   "from": "amgn",
+   "quote": "U.S. Compositions and compounds 2/16/2028"
+  },
+  {
+   "name": "Enbrel",
+   "names": [
+    "enbrel"
+   ],
+   "year": 2029,
+   "from": "amgn",
+   "quote": "methods of making fusion protein 4/24/2029"
+  },
+  {
+   "name": "Tepezza",
+   "names": [
+    "tepezza"
+   ],
+   "year": 2029,
+   "note": "A patent on its use runs to 2039.",
+   "from": "amgn",
+   "quote": "TEPEZZA (teprotumumab-trbw) U.S. IGF-1R antibodies"
+  },
+  {
+   "name": "Blincyto",
+   "names": [
+    "blincyto"
+   ],
+   "year": 2030,
+   "from": "amgn",
+   "quote": "bifunctional polypeptides 4/6/2030"
+  },
+  {
+   "name": "Tezspire",
+   "names": [
+    "tezspire"
+   ],
+   "year": 2034,
+   "from": "amgn",
+   "quote": "U.S. Polypeptides 2/3/2034"
+  },
+  {
+   "name": "Kyprolis",
+   "names": [
+    "kyprolis"
+   ],
+   "year": 2027,
+   "from": "amgn",
+   "quote": "U.S. Compositions and compounds 12/7/2027"
+  },
+  {
+   "name": "Krystexxa",
+   "names": [
+    "krystexxa"
+   ],
+   "year": 2026,
+   "note": "Patents on its use run to 2040.",
+   "from": "amgn",
+   "quote": "U.S. Polypeptides and pharmaceutical compositions 4/11/2026"
+  },
+  {
+   "name": "Uplizna",
+   "names": [
+    "uplizna"
+   ],
+   "year": 2034,
+   "from": "amgn",
+   "quote": "U.S. CD19 antibodies and pharmaceutical compositions 6/11/2034"
+  },
+  {
+   "name": "Imdelltra",
+   "names": [
+    "imdelltra"
+   ],
+   "year": 2036,
+   "from": "amgn",
+   "quote": "U.S. Bifunctional polypeptides 8/12/2036"
+  },
+  {
+   "name": "Prolia",
+   "names": [
+    "prolia"
+   ],
+   "year": 2025,
+   "state": "ended",
+   "from": "amgn",
+   "quote": "Prolia expired in February 2025 in the United States"
+  },
+  {
+   "name": "Xgeva",
+   "names": [
+    "xgeva"
+   ],
+   "year": 2025,
+   "state": "ended",
+   "from": "amgn",
+   "quote": "Prolia expired in February 2025 in the United States"
+  },
+  {
+   "name": "Evenity",
+   "names": [
+    "evenity"
+   ],
+   "year": 2033,
+   "note": "UCB’s estimate. The antibody patent itself ended in April 2026.",
+   "from": "ucb",
+   "quote": "2031 in Europe and Japan, 2033 in U.S."
+  },
+  {
+   "name": "Ibrance",
+   "names": [
+    "ibrance"
+   ],
+   "year": 2027,
+   "from": "pfe",
+   "quote": "Ibrance 2027"
+  },
+  {
+   "name": "Xtandi",
+   "names": [
+    "xtandi"
+   ],
+   "year": 2027,
+   "from": "pfe",
+   "quote": "Xtandi 2027"
+  },
+  {
+   "name": "Vyndaqel",
+   "names": [
+    "vyndamax",
+    "vyndaqel"
+   ],
+   "year": 2031,
+   "pending": true,
+   "note": "For Vyndamax, the version sold in the US. Settlements set June 2031, but a lawsuit is still open.",
+   "from": "pfes"
+  },
+  {
+   "name": "Prevnar",
+   "names": [
+    "prevnar",
+    "prevnar 13",
+    "prevnar 20"
+   ],
+   "year": 2035,
+   "note": "For Prevnar 20, the current version. Prevnar 13 is 2026.",
+   "from": "pfe",
+   "quote": "Prevnar 20/Prevenar 20 2035"
+  },
+  {
+   "name": "Padcev",
+   "names": [
+    "padcev"
+   ],
+   "year": 2033,
+   "from": "pfe",
+   "quote": "Padcev 2033"
+  },
+  {
+   "name": "Paxlovid",
+   "names": [
+    "paxlovid"
+   ],
+   "year": 2041,
+   "from": "pfe",
+   "quote": "Paxlovid 2041"
+  },
+  {
+   "name": "Comirnaty",
+   "names": [
+    "comirnaty"
+   ],
+   "year": 2041,
+   "from": "pfe",
+   "quote": "Comirnaty 2041"
+  },
+  {
+   "name": "Nurtec ODT",
+   "names": [
+    "nurtec odt"
+   ],
+   "year": 2034,
+   "from": "pfe",
+   "quote": "Nurtec ODT/Vydura 2034"
+  },
+  {
+   "name": "Lorbrena",
+   "names": [
+    "lorbrena"
+   ],
+   "year": 2033,
+   "from": "pfe",
+   "quote": "Lorbrena 2033"
+  },
+  {
+   "name": "Xeljanz",
+   "names": [
+    "xeljanz"
+   ],
+   "year": 2026,
+   "from": "pfe",
+   "quote": "Xeljanz 2026"
+  },
+  {
+   "name": "Velsipity",
+   "names": [
+    "velsipity"
+   ],
+   "year": 2030,
+   "pending": true,
+   "note": "Could move to 2035 if an extension is granted.",
+   "from": "pfe",
+   "quote": "(2035 pending PTE) 2034 2035"
+  },
+  {
+   "name": "Cibinqo",
+   "names": [
+    "cibinqo"
+   ],
+   "year": 2036,
+   "from": "pfe",
+   "quote": "Cibinqo 2036"
+  },
+  {
+   "name": "Tivdak",
+   "names": [
+    "tivdak"
+   ],
+   "year": 2035,
+   "from": "pfe",
+   "quote": "Tivdak 2035"
+  },
+  {
+   "name": "Xalkori",
+   "names": [
+    "xalkori"
+   ],
+   "year": 2029,
+   "from": "pfe",
+   "quote": "Xalkori 2029"
+  },
+  {
+   "name": "Adcetris",
+   "names": [
+    "adcetris"
+   ],
+   "year": 2026,
+   "from": "pfe",
+   "quote": "Adcetris 2026"
+  },
+  {
+   "name": "Biktarvy",
+   "names": [
+    "biktarvy"
+   ],
+   "year": 2036,
+   "note": "Settlements hold generics until April 2036.",
+   "from": "gild",
+   "quote": "Biktarvy 2036"
+  },
+  {
+   "name": "Descovy",
+   "names": [
+    "descovy"
+   ],
+   "year": 2031,
+   "from": "gild",
+   "quote": "Descovy 2031"
+  },
+  {
+   "name": "Vemlidy",
+   "names": [
+    "vemlidy"
+   ],
+   "year": 2031,
+   "from": "gild",
+   "quote": "Vemlidy 2031"
+  },
+  {
+   "name": "Odefsey",
+   "names": [
+    "odefsey"
+   ],
+   "year": 2032,
+   "from": "gild",
+   "quote": "Odefsey 2032"
+  },
+  {
+   "name": "Genvoya",
+   "names": [
+    "genvoya"
+   ],
+   "year": 2029,
+   "from": "gild",
+   "quote": "Genvoya 2029"
+  },
+  {
+   "name": "Epclusa",
+   "names": [
+    "epclusa"
+   ],
+   "year": 2033,
+   "from": "gild",
+   "quote": "Epclusa 2033"
+  },
+  {
+   "name": "Veklury",
+   "names": [
+    "veklury"
+   ],
+   "year": 2036,
+   "from": "gild",
+   "quote": "Veklury 2036"
+  },
+  {
+   "name": "Yescarta",
+   "names": [
+    "yescarta"
+   ],
+   "year": 2031,
+   "from": "gild",
+   "quote": "Yescarta 2031"
+  },
+  {
+   "name": "Tecartus",
+   "names": [
+    "tecartus"
+   ],
+   "year": 2027,
+   "from": "gild",
+   "quote": "Tecartus 2027"
+  },
+  {
+   "name": "Trodelvy",
+   "names": [
+    "trodelvy"
+   ],
+   "year": 2032,
+   "note": "FDA exclusivity. The main patent ends in 2028.",
+   "from": "gild",
+   "quote": "Regulatory exclusivity in the U.S. expires in 2032"
+  },
+  {
+   "name": "Sunlenca",
+   "names": [
+    "sunlenca"
+   ],
+   "year": 2037,
+   "from": "gild",
+   "quote": "Sunlenca 2037"
+  },
+  {
+   "name": "Yeztugo",
+   "names": [
+    "yeztugo"
+   ],
+   "year": 2037,
+   "from": "gild",
+   "quote": "Yeztugo/Yeytuo 2037"
+  },
+  {
+   "name": "Trikafta",
+   "names": [
+    "trikafta"
+   ],
+   "year": 2037,
+   "from": "vrtx",
+   "quote": "TRIKAFTA/KAFTRIO 2037"
+  },
+  {
+   "name": "Alyftrek",
+   "names": [
+    "alyftrek"
+   ],
+   "year": 2039,
+   "from": "vrtx",
+   "quote": "ALYFTREK 2039"
+  },
+  {
+   "name": "Symdeko",
+   "names": [
+    "symdeko"
+   ],
+   "year": 2027,
+   "from": "vrtx",
+   "quote": "SYMDEKO/SYMKEVI 2027"
+  },
+  {
+   "name": "Orkambi",
+   "names": [
+    "orkambi"
+   ],
+   "year": 2031,
+   "from": "vrtx",
+   "quote": "ORKAMBI 2031"
+  },
+  {
+   "name": "Kalydeco",
+   "names": [
+    "kalydeco"
+   ],
+   "year": 2028,
+   "from": "vrtx",
+   "quote": "KALYDECO 2028"
+  },
+  {
+   "name": "Casgevy",
+   "names": [
+    "casgevy"
+   ],
+   "year": 2035,
+   "note": "FDA exclusivity, which outlasts the main patent.",
+   "from": "vrtx",
+   "quote": "CASGEVY 2035"
+  },
+  {
+   "name": "Journavx",
+   "names": [
+    "journavx"
+   ],
+   "year": 2040,
+   "from": "vrtx",
+   "quote": "JOURNA VX 2040"
+  },
+  {
+   "name": "Skyrizi",
+   "names": [
+    "skyrizi"
+   ],
+   "year": 2033,
+   "from": "abbv",
+   "quote": "covering risankizumab and upadacitinib are expected to expire in 2033"
+  },
+  {
+   "name": "Rinvoq",
+   "names": [
+    "rinvoq"
+   ],
+   "year": 2037,
+   "pending": true,
+   "note": "Settlements hold generics until April 2037, if the FDA grants added time for studies in children.",
+   "from": "abbvs"
+  },
+  {
+   "name": "Humira",
+   "names": [
+    "humira"
+   ],
+   "year": 2023,
+   "state": "biosimilars",
+   "from": "abbv",
+   "quote": "in the United States following the loss of exclusivity in 2023"
+  },
+  {
+   "name": "Cosentyx",
+   "names": [
+    "cosentyx"
+   ],
+   "year": 2029,
+   "from": "nvs",
+   "quote": "Cosentyx 2029"
+  },
+  {
+   "name": "Kesimpta",
+   "names": [
+    "kesimpta"
+   ],
+   "year": 2031,
+   "from": "nvs",
+   "quote": "Kesimpta 2031"
+  },
+  {
+   "name": "Kisqali",
+   "names": [
+    "kisqali"
+   ],
+   "year": 2031,
+   "from": "nvs",
+   "quote": "Kisqali 2031"
+  },
+  {
+   "name": "Entresto",
+   "names": [
+    "entresto"
+   ],
+   "year": null,
+   "state": "ended",
+   "from": "nvs",
+   "quote": "Entresto Combination patent expired"
+  },
+  {
+   "name": "Ilaris",
+   "names": [
+    "ilaris"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "No biosimilar on the US market as of early 2026.",
+   "from": "nvs",
+   "quote": "Ilaris CoM patent expired"
+  },
+  {
+   "name": "Pluvicto",
+   "names": [
+    "pluvicto"
+   ],
+   "year": 2034,
+   "pending": true,
+   "note": "Could change: an extension is under review.",
+   "from": "nvs",
+   "quote": "Pluvicto 2034"
+  },
+  {
+   "name": "Leqvio",
+   "names": [
+    "leqvio"
+   ],
+   "year": 2034,
+   "pending": true,
+   "note": "Could change: an extension is under review.",
+   "from": "nvs",
+   "quote": "Leqvio 2034"
+  },
+  {
+   "name": "Fabhalta",
+   "names": [
+    "fabhalta"
+   ],
+   "year": 2034,
+   "pending": true,
+   "note": "Could change: an extension is under review.",
+   "from": "nvs",
+   "quote": "Fabhalta 2034"
+  },
+  {
+   "name": "Scemblix",
+   "names": [
+    "scemblix"
+   ],
+   "year": 2035,
+   "from": "nvs",
+   "quote": "Scemblix 2035"
+  },
+  {
+   "name": "Zolgensma",
+   "names": [
+    "zolgensma"
+   ],
+   "year": 2033,
+   "from": "nvs",
+   "quote": "Zolgensma 2033"
+  },
+  {
+   "name": "Tafinlar and Mekinist",
+   "names": [
+    "mekinist",
+    "tafinlar",
+    "tafinlar and mekinist"
+   ],
+   "year": 2027,
+   "note": "Mekinist first. Tafinlar runs to 2030, and using them together to 2031.",
+   "from": "nvs",
+   "quote": "Mekinist 2027"
+  },
+  {
+   "name": "Trelegy",
+   "names": [
+    "trelegy",
+    "trelegy ellipta"
+   ],
+   "year": 2027,
+   "note": "Other patents run to 2031.",
+   "from": "gsk",
+   "quote": "COPD, asthma 2027"
+  },
+  {
+   "name": "Dovato",
+   "names": [
+    "dovato"
+   ],
+   "year": 2028,
+   "note": "Other patents run to 2031.",
+   "from": "gsk",
+   "quote": "Dovato dolutegravir, lamivudine HIV/AIDS 2028"
+  },
+  {
+   "name": "Tivicay",
+   "names": [
+    "tivicay"
+   ],
+   "year": 2028,
+   "from": "gsk",
+   "quote": "Tivicay dolutegravir HIV/AIDS 2028"
+  },
+  {
+   "name": "Triumeq",
+   "names": [
+    "triumeq"
+   ],
+   "year": 2028,
+   "from": "gsk",
+   "quote": "lamivudine and abacavir HIV/AIDS 2028"
+  },
+  {
+   "name": "Juluca",
+   "names": [
+    "juluca"
+   ],
+   "year": 2028,
+   "from": "gsk",
+   "quote": "Juluca dolutegravir, rilpivirine HIV/AIDS 2028"
+  },
+  {
+   "name": "Cabenuva",
+   "names": [
+    "cabenuva"
+   ],
+   "year": 2031,
+   "from": "gsk",
+   "quote": "cabotegravir, rilpivirine HIV/AIDS 2031"
+  },
+  {
+   "name": "Apretude",
+   "names": [
+    "apretude"
+   ],
+   "year": 2031,
+   "from": "gsk",
+   "quote": "Apretude cabotegravir HIV prevention 2031"
+  },
+  {
+   "name": "Shingrix",
+   "names": [
+    "shingrix"
+   ],
+   "year": 2029,
+   "from": "gsk",
+   "quote": "Herpes zoster (shingles) 2029"
+  },
+  {
+   "name": "Bexsero",
+   "names": [
+    "bexsero"
+   ],
+   "year": 2027,
+   "from": "gsk",
+   "quote": "Meningitis group B prophylaxis 2027"
+  },
+  {
+   "name": "Arexvy",
+   "names": [
+    "arexvy"
+   ],
+   "year": 2030,
+   "from": "gsk",
+   "quote": "Respiratory syncytial virus vaccination 2030"
+  },
+  {
+   "name": "Exdensur",
+   "names": [
+    "exdensur"
+   ],
+   "year": 2039,
+   "pending": true,
+   "note": "Includes an extension still under review.",
+   "from": "gsk",
+   "quote": "Exdensur depemokimab Severe Asthma 2039"
+  },
+  {
+   "name": "Jemperli",
+   "names": [
+    "jemperli"
+   ],
+   "year": 2035,
+   "pending": true,
+   "note": "Includes an extension still under review.",
+   "from": "gsk",
+   "quote": "dMMR solid tumours 2035"
+  },
+  {
+   "name": "Blenrep",
+   "names": [
+    "blenrep"
+   ],
+   "year": 2034,
+   "pending": true,
+   "note": "Includes an extension still under review.",
+   "from": "gsk",
+   "quote": "multiple myeloma 2034"
+  },
+  {
+   "name": "Anoro",
+   "names": [
+    "anoro"
+   ],
+   "year": 2027,
+   "from": "gsk",
+   "quote": "COPD 2027"
+  },
+  {
+   "name": "Benlysta",
+   "names": [
+    "benlysta"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "The main patent has ended. Other patents run from 2029 to 2035.",
+   "from": "gsk",
+   "quote": "nephritis expired 2029- 2035"
+  },
+  {
+   "name": "Ozempic",
+   "names": [
+    "ozempic"
+   ],
+   "year": 2032,
+   "from": "nvo",
+   "quote": "Ozempic® 2032"
+  },
+  {
+   "name": "Wegovy",
+   "names": [
+    "wegovy"
+   ],
+   "year": 2032,
+   "from": "nvo",
+   "quote": "Wegovy® injection 2032"
+  },
+  {
+   "name": "Rybelsus",
+   "names": [
+    "rybelsus"
+   ],
+   "year": 2032,
+   "from": "nvo",
+   "quote": "Rybelsus® 2032"
+  },
+  {
+   "name": "Tresiba",
+   "names": [
+    "tresiba"
+   ],
+   "year": 2029,
+   "from": "nvo",
+   "quote": "Tresiba® 2029"
+  },
+  {
+   "name": "Victoza",
+   "names": [
+    "victoza"
+   ],
+   "year": null,
+   "state": "ended",
+   "from": "nvo",
+   "quote": "Victoza® Expired"
+  },
+  {
+   "name": "Saxenda",
+   "names": [
+    "saxenda"
+   ],
+   "year": null,
+   "state": "ended",
+   "from": "nvo",
+   "quote": "Saxenda® Expired"
+  },
+  {
+   "name": "Insulins",
+   "names": [
+    "insulins"
+   ],
+   "year": null,
+   "note": "Tresiba runs to 2029. Patents on the older insulins have ended.",
+   "from": "nvo",
+   "quote": "Tresiba® 2029",
+   "state": "open"
+  },
+  {
+   "name": "Darzalex",
+   "names": [
+    "darzalex",
+    "darzalex faspro"
+   ],
+   "year": 2029,
+   "note": "Newer patents cover the under-the-skin version.",
+   "from": "jnj",
+   "quote": "families both expire in the United States in 2029"
+  },
+  {
+   "name": "Tremfya",
+   "names": [
+    "tremfya"
+   ],
+   "year": 2031,
+   "from": "jnj",
+   "quote": "projected to expire in the United States in 2031"
+  },
+  {
+   "name": "Stelara",
+   "names": [
+    "stelara"
+   ],
+   "year": null,
+   "state": "biosimilars",
+   "from": "jnj",
+   "quote": "expects continued launches of biosimilar versions of STELARA"
+  },
+  {
+   "name": "Vumerity",
+   "names": [
+    "vumerity"
+   ],
+   "year": 2033,
+   "from": "biib",
+   "quote": "VUMERITY U.S. 8,669,281 Compounds and pharmaceutical compositions 2033"
+  },
+  {
+   "name": "Zurzuvae",
+   "names": [
+    "zurzuvae"
+   ],
+   "year": 2034,
+   "from": "biib",
+   "quote": "ZURZUVAE U.S. 9,512,165"
+  },
+  {
+   "name": "Bimzelx",
+   "names": [
+    "bimzelx"
+   ],
+   "year": 2035,
+   "note": "UCB’s estimate, before any extension.",
+   "from": "ucb",
+   "quote": "2035 in U.S., without patent term extension; 2036 in Europe"
+  },
+  {
+   "name": "Fintepla",
+   "names": [
+    "fintepla"
+   ],
+   "year": 2033,
+   "note": "UCB’s estimate.",
+   "from": "ucb",
+   "quote": "2032 in Europe and Japan, 2033 in U.S."
+  },
+  {
+   "name": "Rystiggo",
+   "names": [
+    "rystiggo"
+   ],
+   "year": 2035,
+   "note": "UCB’s estimate, before any extension.",
+   "from": "ucb",
+   "quote": "2034 in Europe and 2035 in U.S."
+  },
+  {
+   "name": "Zilbrysq",
+   "names": [
+    "zilbrysq"
+   ],
+   "year": 2035,
+   "note": "UCB’s estimate, before any extension.",
+   "from": "ucb",
+   "quote": "2035 in Europe, U.S. without patent term extension"
+  },
+  {
+   "name": "Briviact",
+   "names": [
+    "briviact"
+   ],
+   "year": 2026,
+   "note": "UCB gives August 2026.",
+   "from": "ucb",
+   "quote": "August 2026 in Europe & U.S."
+  },
+  {
+   "name": "Cimzia",
+   "names": [
+    "cimzia"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "No biosimilar on the US market as of early 2026.",
+   "from": "ucbar",
+   "quote": "is no longer patent protected in the U.S. There is no biosimilar competition"
+  },
+  {
+   "name": "Takhzyro",
+   "names": [
+    "takhzyro"
+   ],
+   "year": 2032,
+   "from": "tak",
+   "quote": "Patent: August 2032"
+  },
+  {
+   "name": "Trintellix",
+   "names": [
+    "trintellix"
+   ],
+   "year": 2026,
+   "note": "Takeda gives December 2026.",
+   "from": "tak",
+   "quote": "Patent: December 2026"
+  },
+  {
+   "name": "Eylea",
+   "names": [
+    "eylea"
+   ],
+   "year": 2026,
+   "note": "Settlements let several biosimilars launch in late 2026.",
+   "from": "fp"
+  },
+  {
+   "name": "Entyvio",
+   "names": [
+    "entyvio"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "The main patent has ended. Others run to 2032, so biosimilar timing is uncertain.",
+   "from": "tak",
+   "quote": "some of which are expected to expire in 2032"
+  },
+  {
+   "name": "Gattex",
+   "names": [
+    "gattex"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "No generic on the US market as of March 2026.",
+   "from": "tak",
+   "quote": "No generic has been launched in the U.S. as of March 2026"
+  },
+  {
+   "name": "Vyvanse",
+   "names": [
+    "vyvanse"
+   ],
+   "year": null,
+   "state": "ended",
+   "from": "tak",
+   "quote": "VYVANSE/ELVANSE Patent: June 2029 RP: March 2027*2 Patent: -"
+  },
+  {
+   "name": "Dupixent",
+   "names": [
+    "dupixent"
+   ],
+   "year": 2031,
+   "from": "regn"
+  },
+  {
+   "name": "Libtayo",
+   "names": [
+    "libtayo"
+   ],
+   "year": 2035,
+   "from": "regn"
+  },
+  {
+   "name": "Farxiga",
+   "names": [
+    "farxiga"
+   ],
+   "year": 2026,
+   "note": "The FDA approved the first generics in April 2026.",
+   "from": "fda",
+   "quote": "approved the first generics of FARXIGA"
+  },
+  {
+   "name": "Imfinzi",
+   "names": [
+    "imfinzi"
+   ],
+   "year": 2031,
+   "from": "az",
+   "quote": "US 2031"
+  },
+  {
+   "name": "Tagrisso",
+   "names": [
+    "tagrisso"
+   ],
+   "year": 2032,
+   "note": "Another patent runs to 2035.",
+   "from": "az",
+   "quote": "US 2032, 2035"
+  },
+  {
+   "name": "Calquence",
+   "names": [
+    "calquence"
+   ],
+   "year": 2032,
+   "note": "Other patents run to 2036.",
+   "from": "az",
+   "quote": "US 2026-2032, 2032-2036"
+  },
+  {
+   "name": "Ultomiris",
+   "names": [
+    "ultomiris"
+   ],
+   "year": 2035,
+   "note": "Other patents run to 2041.",
+   "from": "az",
+   "quote": "US 2035, 2038-2041"
+  },
+  {
+   "name": "Enhertu",
+   "names": [
+    "enhertu"
+   ],
+   "year": 2033,
+   "note": "Another patent runs to 2035.",
+   "from": "az",
+   "quote": "US 2033, 2035"
+  },
+  {
+   "name": "Datroway",
+   "names": [
+    "datroway"
+   ],
+   "year": 2034,
+   "from": "az",
+   "quote": "US 2034"
+  },
+  {
+   "name": "Strensiq",
+   "names": [
+    "strensiq"
+   ],
+   "year": 2029,
+   "note": "The last of its main patents. Other patents run to 2038.",
+   "from": "az",
+   "quote": "US 2025-2029, 2035-2038"
+  },
+  {
+   "name": "Saphnelo",
+   "names": [
+    "saphnelo"
+   ],
+   "year": 2029,
+   "note": "The last of its main patents. Other patents run to 2036.",
+   "from": "az",
+   "quote": "US 2025-2029, 2033-2036"
+  },
+  {
+   "name": "Truqap",
+   "names": [
+    "truqap"
+   ],
+   "year": 2030,
+   "note": "The last of its main patents. Other patents run to 2033.",
+   "from": "az",
+   "quote": "US 2028-2030, 2025-2033"
+  },
+  {
+   "name": "Koselugo",
+   "names": [
+    "koselugo"
+   ],
+   "year": 2028,
+   "note": "Other patents run to 2029.",
+   "from": "az",
+   "quote": "US 2028, 2026-2029"
+  },
+  {
+   "name": "Wainua",
+   "names": [
+    "wainua"
+   ],
+   "year": 2034,
+   "from": "az",
+   "quote": "US 2025-2034"
+  },
+  {
+   "name": "Beyfortus",
+   "names": [
+    "beyfortus"
+   ],
+   "year": 2035,
+   "note": "The last of its main patents. Other patents run to 2040.",
+   "from": "az",
+   "quote": "US 2028-2035, 2038-2040"
+  },
+  {
+   "name": "Voydeya",
+   "names": [
+    "voydeya"
+   ],
+   "year": 2035,
+   "note": "Another patent runs to 2038.",
+   "from": "az",
+   "quote": "US 2035, 2038"
+  },
+  {
+   "name": "Xigduo XR",
+   "names": [
+    "xigduo xr"
+   ],
+   "year": 2026,
+   "note": "Other patents run to 2031.",
+   "from": "az",
+   "quote": "US 2026, 2027-2031"
+  },
+  {
+   "name": "Brilinta",
+   "names": [
+    "brilinta"
+   ],
+   "year": 2025,
+   "state": "ended",
+   "note": "Other patents run to 2036.",
+   "from": "az",
+   "quote": "US 2025, 2030-2036"
+  },
+  {
+   "name": "Fasenra",
+   "names": [
+    "fasenra"
+   ],
+   "year": null,
+   "range": "2028–2034",
+   "note": "AstraZeneca lists no main US patent, only others.",
+   "from": "az",
+   "quote": "US 2028-2034"
+  },
+  {
+   "name": "Breztri",
+   "names": [
+    "breztri"
+   ],
+   "year": null,
+   "range": "2030–2038",
+   "note": "AstraZeneca lists no main US patent, only others.",
+   "from": "az",
+   "quote": "US 2030-2038"
+  },
+  {
+   "name": "Lokelma",
+   "names": [
+    "lokelma"
+   ],
+   "year": null,
+   "range": "2032–2035",
+   "note": "AstraZeneca lists no main US patent, only others.",
+   "from": "az",
+   "quote": "US 2032-2035"
+  },
+  {
+   "name": "Symbicort",
+   "names": [
+    "symbicort"
+   ],
+   "year": null,
+   "state": "generics",
+   "note": "The first, Breyna, launched in July 2023.",
+   "from": "vtrs"
+  },
+  {
+   "name": "Soliris",
+   "names": [
+    "soliris"
+   ],
+   "year": null,
+   "state": "biosimilars",
+   "note": "Two launched in 2025 under settlements.",
+   "from": "phf"
+  },
+  {
+   "name": "Vraylar",
+   "names": [
+    "vraylar",
+    "cariprazine"
+   ],
+   "year": 2030,
+   "note": "The last FDA-listed patent ends September 2029, plus 6 months for studies in children.",
+   "from": "obvra",
+   "quote": "7737142 09/17/2029 DS DP; 7737142*PED 03/17/2030"
+  },
+  {
+   "name": "Imbruvica",
+   "names": [
+    "imbruvica",
+    "ibrutinib"
+   ],
+   "year": 2032,
+   "note": "Main patent ends 2027, but no generics are expected before March 30, 2032.",
+   "from": "jnjpat",
+   "quote": "no generic entry for any ibrutinib product is currently expected prior to March 30, 2032"
+  },
+  {
+   "name": "Venclexta",
+   "names": [
+    "venclexta",
+    "venetoclax"
+   ],
+   "year": null,
+   "range": "2031–2033",
+   "from": "obven",
+   "quote": "8546399 06/27/2031 DS DP; 9539251 09/06/2033"
+  },
+  {
+   "name": "Ubrelvy",
+   "names": [
+    "ubrelvy",
+    "ubrogepant"
+   ],
+   "year": null,
+   "range": "2031–2033",
+   "note": "For the drug itself. Patents on its tablets and use run longer.",
+   "from": "obubr",
+   "quote": "9499545 11/10/2031 DS DP; 8912210 12/23/2033 DS DP"
+  },
+  {
+   "name": "Tysabri",
+   "names": [
+    "tysabri"
+   ],
+   "year": null,
+   "state": "biosimilars",
+   "note": "The first, Tyruko (Sandoz), launched in November 2025.",
+   "from": "phft",
+   "quote": "Sandoz launches first biosimilar Tysabri in US"
+  },
+  {
+   "name": "Spinraza",
+   "names": [
+    "spinraza"
+   ],
+   "year": null,
+   "range": "2027–2030",
+   "note": "For the drug itself. Patents on its use run to 2036.",
+   "from": "obspi",
+   "quote": "7838657 07/11/2027 DS; 8361977 12/23/2030 DS DP"
+  },
+  {
+   "name": "Skyclarys",
+   "names": [
+    "skyclarys"
+   ],
+   "year": null,
+   "range": "2029–2037",
+   "note": "For the drug itself. A 2026 patent on its use runs to 2043.",
+   "from": "obsky",
+   "quote": "8440854 04/20/2029 DP; 8993640 02/28/2037 DS DP"
+  },
+  {
+   "name": "Tecfidera",
+   "names": [
+    "tecfidera"
+   ],
+   "year": null,
+   "state": "generics",
+   "from": "biib",
+   "quote": "Multiple TECFIDERA generic entrants are now in North America"
+  },
+  {
+   "name": "Altuviiio",
+   "names": [
+    "altuviiio"
+   ],
+   "year": 2037,
+   "pending": true,
+   "note": "Could be extended.",
+   "from": "sny",
+   "quote": "Compound: February 2037 with PTA* (PTE* pending)"
+  },
+  {
+   "name": "Lantus",
+   "names": [
+    "lantus"
+   ],
+   "year": null,
+   "state": "biosimilars",
+   "from": "sny",
+   "quote": "Lantus Compound: expired; Generics/biosimilars on the market"
+  },
+  {
+   "name": "Toujeo",
+   "names": [
+    "toujeo"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "Later patents run to May 2031.",
+   "from": "sny",
+   "quote": "Toujeo Compound: expired; Later filed patents: coverage ranging through May 2031"
+  },
+  {
+   "name": "Fabrazyme",
+   "names": [
+    "fabrazyme"
+   ],
+   "year": null,
+   "state": "ended",
+   "from": "sny",
+   "quote": "Fabrazyme Patent: expired"
+  },
+  {
+   "name": "Alprolix",
+   "names": [
+    "alprolix"
+   ],
+   "year": 2027,
+   "note": "For its approved use. Newer patents, if granted, could run to 2039.",
+   "from": "sny",
+   "quote": "Alprolix Use: December 2027 with PTE*"
+  },
+  {
+   "name": "Invega Sustenna",
+   "names": [
+    "invega sustenna"
+   ],
+   "year": 2031,
+   "note": "Invega Trinza runs to 2036 and Invega Hafyera to 2041.",
+   "from": "obsus",
+   "quote": "9439906*PED 07/26/2031"
+  },
+  {
+   "name": "Xarelto",
+   "names": [
+    "xarelto"
+   ],
+   "year": 2027,
+   "note": "Generics of the main doses are licensed from 2027. The 2.5 mg generic is already on sale.",
+   "from": "bay",
+   "quote": "licensed under the relevant patents to market a generic version of Xarelto 10, 15 and 20 mg tablets from 2027"
+  },
+  {
+   "name": "Carvykti",
+   "names": [
+    "carvykti"
+   ],
+   "year": 2036,
+   "from": "jnjpat",
+   "quote": "CARVYKTI 2036"
+  },
+  {
+   "name": "Erleada",
+   "names": [
+    "erleada"
+   ],
+   "year": null,
+   "range": "2032–2033",
+   "note": "For the drug itself. Patents on its use run longer.",
+   "from": "oberl",
+   "quote": "8445507 02/14/2032 DS DP; 9481663 06/04/2033 DS DP"
+  },
+  {
+   "name": "Spravato",
+   "names": [
+    "spravato"
+   ],
+   "year": null,
+   "range": "2027–2040",
+   "note": "FDA approved the first generic in December 2026. No launch date announced.",
+   "from": "obspr",
+   "quote": "9592207 03/20/2027; 11883526 02/18/2040"
+  },
+  {
+   "name": "Simponi",
+   "names": [
+    "simponi"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "FDA approved the first biosimilars in May 2026. US launch not confirmed.",
+   "from": "fdagol",
+   "quote": "Immgolis and Immgolis Intri are the first biosimilars approved for Simponi and Simponi Aria"
+  },
+  {
+   "name": "Remicade",
+   "names": [
+    "remicade"
+   ],
+   "year": null,
+   "state": "biosimilars",
+   "from": "jnj",
+   "quote": "partially offset by continued biosimilar competition"
+  },
+  {
+   "name": "Xolair",
+   "names": [
+    "xolair"
+   ],
+   "year": null,
+   "state": "biosimilars",
+   "note": "The first, Omlyclo (Celltrion), launched in October 2026.",
+   "from": "heal",
+   "quote": "Xolair biosimilar Omlyclo commercially available in US"
+  },
+  {
+   "name": "Actemra",
+   "names": [
+    "actemra"
+   ],
+   "year": null,
+   "state": "biosimilars",
+   "note": "Tyenne (Fresenius Kabi) launched in April 2024.",
+   "from": "fres",
+   "quote": "Launches Tyenne®, its Third Approved Biosimilar in the U.S."
+  },
+  {
+   "name": "Perjeta",
+   "names": [
+    "perjeta"
+   ],
+   "year": 2028,
+   "note": "Roche expects no US biosimilar before 2028. The FDA approved the first in 2025.",
+   "from": "roq3",
+   "quote": "we do not foresee a biosimilar in the U.S. for Perjeta before 2028"
+  },
+  {
+   "name": "Eylea HD",
+   "names": [
+    "eylea hd"
+   ],
+   "year": null,
+   "range": "2027–2039",
+   "note": "Regeneron lists no main US patent, only others.",
+   "from": "regn",
+   "quote": "US11,103,552 Formulation May 15, 2039"
+  },
+  {
+   "name": "Nucala",
+   "names": [
+    "nucala"
+   ],
+   "year": null,
+   "range": "2029–2036",
+   "note": "GSK lists no main US patent, only others.",
+   "from": "gsk",
+   "quote": "Nucala mepolizumab Asthma, CRSwNP, EGPA, HES 2029-2036"
+  },
+  {
+   "name": "Fanapt",
+   "names": [
+    "fanapt"
+   ],
+   "year": null,
+   "state": "open",
+   "note": "It ended in 2016. Patents on its use run to December 2031.",
+   "from": "vnda",
+   "quote": "The NCE patent for Fanapt®, which expired in 2016 in the U.S."
+  },
+  {
+   "name": "Hetlioz",
+   "names": [
+    "hetlioz"
+   ],
+   "year": null,
+   "state": "generics",
+   "note": "The main patent ended in December 2022. Lawsuits over other patents continue.",
+   "from": "vnda",
+   "quote": "Teva and Apotex have launched their generic versions of HETLIOZ® at risk"
+  },
+  {
+   "name": "Ponvory",
+   "names": [
+    "ponvory"
+   ],
+   "year": 2029,
+   "note": "A second drug patent runs to 2032. Patents on its use run longer.",
+   "from": "vnda",
+   "quote": "extending the term of this patent to November 2029"
+  },
+  {
+   "name": "Cobenfy",
+   "names": [
+    "cobenfy"
+   ],
+   "year": 2030,
+   "pending": true,
+   "note": "Could move to 2033 if an extension is granted.",
+   "from": "bmy",
+   "quote": "combination of active ingredients in Cobenfy, which expire in 2030"
+  }
+ ]
+}

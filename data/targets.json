@@ -1,0 +1,415 @@
+{
+ "reviewed": "2026-12-27",
+ "targets": {
+  "IL-23 p19": {
+   "text": "IL-23 is an immune signal that drives inflammation, and p19 is one piece of it. Blocking p19 shuts off IL-23 but spares IL-12, a related signal that helps defend the body.",
+   "cites": [
+    {
+     "source": "Journal of the American Academy of Dermatology, 2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24373779/",
+     "quote": "composed of a distinct p19 subunit"
+    },
+    {
+     "source": "Journal of the American Academy of Dermatology, 2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24373779/",
+     "quote": "the functional role of IL-12 in immune defense"
+    },
+    {
+     "source": "Frontiers in Immunology, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33692806/",
+     "quote": "a pro-inflammatory cytokine composed of two subunits"
+    }
+   ]
+  },
+  "IL-23 receptor": {
+   "text": "This is where IL-23, an inflammatory signal, docks on immune cells. Blocking the dock stops the message from getting through, instead of removing IL-23 itself.",
+   "cites": [
+    {
+     "source": "Dermatology and Therapy, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40629250/",
+     "quote": "selectively inhibits interleukin-23 receptor signaling"
+    },
+    {
+     "source": "New England Journal of Medicine, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41191940/",
+     "quote": "selectively binds the interleukin-23 receptor"
+    }
+   ]
+  },
+  "IL-12/23 p40": {
+   "text": "p40 is a part shared by two immune signals, IL-12 and IL-23, so blocking it quiets both. Newer drugs aim at p19 to block IL-23 alone.",
+   "cites": [
+    {
+     "source": "Dermatologic Clinics, 2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38796266/",
+     "quote": "the p40 subunit shared by IL-12 and IL-23"
+    },
+    {
+     "source": "Journal of the American Academy of Dermatology, 2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24373779/",
+     "quote": "preserving this cytokine would be beneficial"
+    }
+   ]
+  },
+  "IL-17A": {
+   "text": "IL-17A is an immune signal that plays a critical part in psoriasis. It’s considered the most active member of the IL-17 family.",
+   "cites": [
+    {
+     "source": "Expert Review of Clinical Immunology, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34384327/",
+     "quote": "critical in the pathogenesis of psoriasis and psoriatic arthritis"
+    },
+    {
+     "source": "Therapeutic Advances in Chronic Disease, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34408825/",
+     "quote": "IL-17A has been considered to be the most biologically active"
+    }
+   ]
+  },
+  "IL-17A/F": {
+   "text": "IL-17A and IL-17F are related immune signals, and both are linked to psoriasis. Blocking the two together may work better than blocking IL-17A alone.",
+   "cites": [
+    {
+     "source": "Therapeutic Advances in Chronic Disease, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34408825/",
+     "quote": "IL-17F is also over-expressed in skin and synovial tissues"
+    },
+    {
+     "source": "Psoriasis, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40785801/",
+     "quote": "may be more effective than neutralizing IL-17A alone"
+    }
+   ]
+  },
+  "IL-17 receptor A": {
+   "text": "This is a docking site shared by IL-17A and other members of its family. Blocking it shuts out several of these inflammatory signals at once.",
+   "cites": [
+    {
+     "source": "Dermatologic Therapy, 2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32285564/",
+     "quote": "inhibiting not only IL-17A but also other members of the IL-17 family"
+    }
+   ]
+  },
+  "IL-23/IL-17 axis": {
+   "text": "This is a chain of immune signals: IL-23 switches on Th17 cells, which then make IL-17. When the chain is overactive, it feeds long-term inflammation.",
+   "cites": [
+    {
+     "source": "Frontiers in Immunology, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33692806/",
+     "quote": "drives the differentiation and activation of T helper 17 (Th17) cells"
+    },
+    {
+     "source": "Frontiers in Immunology, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33692806/",
+     "quote": "its dysregulation has been shown to exacerbate chronic immune-mediated inflammation"
+    }
+   ]
+  },
+  "TYK2": {
+   "text": "TYK2 is an enzyme inside cells that passes on signals from IL-12, IL-23 and type I interferons. It belongs to the JAK family, and blocking it alone may avoid some side effects of broader JAK drugs.",
+   "cites": [
+    {
+     "source": "American Journal of Clinical Dermatology, 2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35960487/",
+     "quote": "responsible for mediating immune signalling of IL-12, IL-23 and type I interferons"
+    },
+    {
+     "source": "Journal of the American Academy of Dermatology, 2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34224773/",
+     "quote": "may reduce the potential for toxicities associated with pan-JAK inhibitors"
+    }
+   ]
+  },
+  "JAK": {
+   "text": "JAKs are a family of four enzymes inside cells: JAK1, JAK2, JAK3 and TYK2. They pass on signals from many immune messengers, which is why JAK drugs are used in several immune diseases.",
+   "cites": [
+    {
+     "source": "Archives of Pharmacal Research, 2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33161563/",
+     "quote": "consisting of four members, JAK1, JAK2, JAK3, and TYK2"
+    },
+    {
+     "source": "Archives of Pharmacal Research, 2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33161563/",
+     "quote": "transmit signals of many cytokines"
+    }
+   ]
+  },
+  "JAK/TYK2 signaling": {
+   "text": "This is a relay inside cells that passes on immune signals such as IL-12 and IL-23. Some drugs block the JAK enzymes in it, and others block only TYK2.",
+   "cites": [
+    {
+     "source": "Pharmacological Reports, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41053500/",
+     "quote": "mediates intracellular signaling from cytokines"
+    },
+    {
+     "source": "Archives of Pharmacal Research, 2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33161563/",
+     "quote": "key components of the JAK-STAT pathway"
+    }
+   ]
+  },
+  "PDE4": {
+   "text": "PDE4 is an enzyme that breaks down cAMP, a messenger that helps control inflammation. Blocking it raises cAMP, so cells make fewer inflammatory signals.",
+   "cites": [
+    {
+     "source": "Biochemical Pharmacology, 2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22257911/",
+     "quote": "the major enzyme class responsible for the hydrolysis of cyclic adenosine monophosphate"
+    },
+    {
+     "source": "Recent Advances in Inflammation & Allergy Drug Discovery, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40739686/",
+     "quote": "reducing the production of pathological cytokines"
+    }
+   ]
+  },
+  "PDE4 / cAMP": {
+   "text": "cAMP is a messenger inside cells that controls both inflammatory and calming signals. PDE4 breaks it down, so blocking PDE4 keeps cAMP levels up.",
+   "cites": [
+    {
+     "source": "Biochemical Pharmacology, 2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22257911/",
+     "quote": "controls a network of pro-inflammatory and anti-inflammatory mediators"
+    }
+   ]
+  },
+  "TNF-α": {
+   "text": "TNF-α is an immune signal that promotes inflammation. In psoriasis, it speeds the movement of inflammatory cells from the blood into the skin.",
+   "cites": [
+    {
+     "source": "Pharmacogenomics Journal, 2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23337970/",
+     "quote": "the proinflammatory cytokine tumor necrosis factor"
+    },
+    {
+     "source": "Journal of Dermatology, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29226422/",
+     "quote": "accelerates the infiltration of inflammatory cells"
+    }
+   ]
+  },
+  "TNF": {
+   "text": "This pathway starts with TNF-α, an immune signal that promotes inflammation. Blocking it is used across several immune diseases, including psoriasis and Crohn’s disease.",
+   "cites": [
+    {
+     "source": "Pharmacogenomics Journal, 2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23337970/",
+     "quote": "the proinflammatory cytokine tumor necrosis factor"
+    }
+   ]
+  },
+  "IL-23 p19 + TNF-α": {
+   "text": "This pairs two targets: IL-23, which prompts the body to make IL-17, and TNF-α, which promotes inflammation. The idea is that blocking both may work better than blocking either one alone.",
+   "cites": [
+    {
+     "source": "Lancet Gastroenterology & Hepatology, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36738762/",
+     "quote": "more effective for ulcerative colitis than either monotherapy"
+    },
+    {
+     "source": "Frontiers in Immunology, 2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33281823/",
+     "quote": "a pivotal role in stimulating the production of IL-17"
+    }
+   ]
+  },
+  "α4β7 integrin": {
+   "text": "α4β7 is a protein on white blood cells that latches onto MAdCAM-1, an anchor in the gut. Blocking it helps keep those cells out of the gut, so the effect is mostly local.",
+   "cites": [
+    {
+     "source": "Journal of Crohn’s & Colitis, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29767705/",
+     "quote": "Gut-selective leukocyte homing is facilitated by interactions between α4β7 and its ligand"
+    }
+   ]
+  },
+  "α4 integrin": {
+   "text": "α4 is a protein that helps white blood cells leave the blood and enter tissue, including the brain. Unlike α4β7, blocking it isn’t limited to the gut.",
+   "cites": [
+    {
+     "source": "Neurology Neuroimmunology & Neuroinflammation, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37739811/",
+     "quote": "inhibits the transmigration of lymphocytes into the CNS"
+    },
+    {
+     "source": "Journal of Crohn’s & Colitis, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29767705/",
+     "quote": "the non-gut selective anti-α4 integrin"
+    }
+   ]
+  },
+  "S1P receptor": {
+   "text": "S1P receptors help control when white blood cells leave the lymph nodes. Drugs that act on them keep more of those cells inside, so fewer reach inflamed tissue.",
+   "cites": [
+    {
+     "source": "Journal of Clinical Medicine, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40429469/",
+     "quote": "the egress of lymphocytes from lymph nodes to the bloodstream"
+    }
+   ]
+  },
+  "Lymphocyte trafficking": {
+   "text": "This is how white blood cells travel from the lymph nodes, through the blood and into tissue. Some drugs keep them in the lymph nodes, and others stop them from entering tissue such as the gut.",
+   "cites": [
+    {
+     "source": "Journal of Clinical Medicine, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40429469/",
+     "quote": "the egress of lymphocytes from lymph nodes to the bloodstream"
+    },
+    {
+     "source": "Journal of Crohn’s & Colitis, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29767705/",
+     "quote": "Gut-selective leukocyte homing"
+    }
+   ]
+  },
+  "TL1A": {
+   "text": "TL1A is an immune signal that activates T cells and adds to inflammation in the gut. It also drives scarring (fibrosis), so blocking it could address both problems.",
+   "cites": [
+    {
+     "source": "International Journal of Molecular Sciences, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40507829/",
+     "quote": "enhancing T-cell activation and promoting pro-inflammatory mediator secretion"
+    },
+    {
+     "source": "International Journal of Molecular Sciences, 2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40507829/",
+     "quote": "drives intestinal fibrosis by activating fibroblasts"
+    }
+   ]
+  },
+  "miR-124 enhancer": {
+   "text": "miR-124 is a tiny piece of RNA that helps turn down inflammation. This type of drug raises the amount of it, instead of blocking a single immune signal.",
+   "cites": [
+    {
+     "source": "Journal of Crohn’s & Colitis, 2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37129565/",
+     "quote": "specific and selective upregulation of miR-124 expression"
+    },
+    {
+     "source": "Current Opinion in Pharmacology, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42777529/",
+     "quote": "enhances microRNA-124 (miR-124) biogenesis"
+    }
+   ]
+  },
+  "miR-124": {
+   "text": "miR-124 is a tiny piece of RNA that helps turn down inflammation. Raising it dampens inflammatory messengers such as STAT3 and CCL2.",
+   "cites": [
+    {
+     "source": "Current Opinion in Pharmacology, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42777529/",
+     "quote": "suppressing STAT3 and CCL2 signaling"
+    }
+   ]
+  },
+  "GIP/GLP-1 receptors": {
+   "text": "GIP and GLP-1 are gut hormones released after a meal that boost insulin. Their receptors are also found in parts of the brain that control how much we eat.",
+   "cites": [
+    {
+     "source": "International Journal of Molecular Sciences, 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31443356/",
+     "quote": "secreted after meal ingestion"
+    },
+    {
+     "source": "Cardiovascular Diabetology, 2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36050763/",
+     "quote": "also expressed in regions of the brain that regulate food intake"
+    }
+   ]
+  },
+  "Incretin (metabolic)": {
+   "text": "Incretins are hormones the gut releases after a meal to boost insulin. The two main ones are GIP and GLP-1.",
+   "cites": [
+    {
+     "source": "Frontiers in Endocrinology, 2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35399928/",
+     "quote": "are the two main incretins"
+    },
+    {
+     "source": "International Journal of Molecular Sciences, 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31443356/",
+     "quote": "secreted after meal ingestion"
+    }
+   ]
+  },
+  "A3 adenosine receptor": {
+   "text": "This receptor is more common on cells in inflamed tissue than in most healthy organs. Switching it on has been shown to reduce inflammation.",
+   "cites": [
+    {
+     "source": "Biomolecules, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42352373/",
+     "quote": "selectively upregulated in inflamed, hypoxic, and fibrotic tissues"
+    },
+    {
+     "source": "Archives of Dermatological Research, 2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39549073/",
+     "quote": "has been shown to reduce inflammation"
+    }
+   ]
+  },
+  "Adenosine signaling": {
+   "text": "Adenosine is a natural molecule that builds up in inflamed or low-oxygen tissue and tends to quiet the immune system. Drugs can copy that effect by acting on its receptors.",
+   "cites": [
+    {
+     "source": "Nature Reviews Clinical Oncology, 2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32514148/",
+     "quote": "a broadly immunosuppressive pathway that regulates both innate and adaptive immune responses"
+    }
+   ]
+  },
+  "CFTR": {
+   "text": "CFTR is a channel that moves chloride and bicarbonate across the lining of organs such as the lungs. When it doesn’t work properly, it causes cystic fibrosis.",
+   "cites": [
+    {
+     "source": "Chest, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29750923/",
+     "quote": "transports chloride and bicarbonate across epithelial surfaces"
+    }
+   ]
+  },
+  "CFTR potentiator": {
+   "text": "CFTR is the channel that’s faulty in cystic fibrosis. A potentiator helps channels already at the cell surface work better.",
+   "cites": [
+    {
+     "source": "Chest, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29750923/",
+     "quote": "potentiators increase the activity of mutant CFTR at the cell surface"
+    }
+   ]
+  },
+  "CFTR corrector + potentiator": {
+   "text": "CFTR is the channel that’s faulty in cystic fibrosis. A corrector gets more of it to the cell surface, and a potentiator helps it work once it’s there.",
+   "cites": [
+    {
+     "source": "Chest, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29750923/",
+     "quote": "improve defective protein processing, trafficking, and cell surface expression"
+    },
+    {
+     "source": "Chest, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29750923/",
+     "quote": "potentiators increase the activity of mutant CFTR at the cell surface"
+    }
+   ]
+  },
+  "2 CFTR correctors + potentiator": {
+   "text": "CFTR is the channel that’s faulty in cystic fibrosis. Two correctors work together to get more of it to the cell surface, and a potentiator helps it work once it’s there.",
+   "cites": [
+    {
+     "source": "Pharmacology & Therapeutics, 2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27916649/",
+     "quote": "combinations of correctors with additive efficacy"
+    },
+    {
+     "source": "Chest, 2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29750923/",
+     "quote": "potentiators increase the activity of mutant CFTR at the cell surface"
+    }
+   ]
+  }
+ }
+}

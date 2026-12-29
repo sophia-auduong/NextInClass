@@ -1,0 +1,1379 @@
+{
+ "companies": [
+  {
+   "name": "AbbVie",
+   "aka": "allergan",
+   "trials": [
+    "AbbVie",
+    "Allergan"
+   ],
+   "labels": [
+    "AbbVie",
+    "Allergan",
+    "Pharmacyclics"
+   ],
+   "code": "abbv|agn|abt|rgx|tnb|imgn",
+   "extra": [
+    "Elahere",
+    "Epkinly"
+   ],
+   "partner": {
+    "Epkinly": "with Genmab",
+    "Imbruvica": "with J&J",
+    "Venclexta": "with Roche"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "Eli Lilly",
+   "aka": "lilly",
+   "trials": [
+    "Eli Lilly and Company"
+   ],
+   "labels": [
+    "Eli Lilly",
+    "Loxo"
+   ],
+   "code": "ly\\d|loxo",
+   "extra": [
+    "Jardiance"
+   ],
+   "partner": {
+    "Jardiance": "with Boehringer Ingelheim"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "Pfizer",
+   "aka": "seagen",
+   "trials": [
+    "Pfizer",
+    "Seagen"
+   ],
+   "labels": [
+    "Pfizer",
+    "Seagen",
+    "Pharmacia",
+    "Wyeth",
+    "Roerig",
+    "Parke-Davis",
+    "Array BioPharma",
+    "U.S. Pharmaceuticals"
+   ],
+   "code": "pf\\d|sgn",
+   "extra": [
+    "Eliquis",
+    "Xtandi"
+   ],
+   "partner": {
+    "Eliquis": "with Bristol Myers Squibb",
+    "Xtandi": "with Astellas",
+    "Padcev": "with Astellas",
+    "Comirnaty": "with BioNTech"
+   },
+   "vaccines": [
+    "Prevnar 20",
+    "Abrysvo",
+    "Comirnaty",
+    "Trumenba",
+    "Penbraya"
+   ]
+  },
+  {
+   "name": "Amgen",
+   "aka": "horizon",
+   "trials": [
+    "Amgen",
+    "Horizon"
+   ],
+   "labels": [
+    "Amgen",
+    "Horizon",
+    "Immunex",
+    "ChemoCentryx"
+   ],
+   "code": "amg|abp|hzn",
+   "extra": [],
+   "partner": {
+    "Tezspire": "with AstraZeneca"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "Vertex",
+   "aka": "crinetics",
+   "trials": [
+    "Vertex Pharmaceuticals",
+    "Crinetics"
+   ],
+   "labels": [
+    "Vertex",
+    "Crinetics"
+   ],
+   "code": "vx|ctx001|crn",
+   "extra": [
+    "Alyftrek",
+    "Casgevy"
+   ],
+   "partner": {
+    "Casgevy": "with CRISPR Therapeutics"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "Biogen",
+   "aka": "apellis",
+   "trials": [
+    "Biogen",
+    "Apellis"
+   ],
+   "labels": [
+    "Biogen",
+    "Reata",
+    "Apellis"
+   ],
+   "code": "biib|apl",
+   "extra": [
+    "Leqembi",
+    "Avonex",
+    "Vumerity"
+   ],
+   "partner": {
+    "Leqembi": "with Eisai"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "J&J",
+   "aka": "johnson & johnson|janssen",
+   "trials": [
+    "Janssen",
+    "Johnson & Johnson",
+    "Intra-Cellular"
+   ],
+   "labels": [
+    "Janssen",
+    "Actelion",
+    "Intra-Cellular",
+    "Johnson & Johnson"
+   ],
+   "code": "jnj|cnto|tar2",
+   "extra": [
+    "Imbruvica"
+   ],
+   "partner": {
+    "Imbruvica": "with AbbVie",
+    "Carvykti": "with Legend Biotech",
+    "Xarelto": "with Bayer"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "Merck",
+   "aka": "msd",
+   "trials": [
+    "Merck Sharp & Dohme"
+   ],
+   "labels": [
+    "Merck Sharp & Dohme",
+    "Verona"
+   ],
+   "code": "mk\\d|v\\d{3}",
+   "extra": [
+    "Lynparza",
+    "Lenvima"
+   ],
+   "partner": {
+    "Lynparza": "with AstraZeneca",
+    "Lenvima": "with Eisai"
+   },
+   "vaccines": [
+    "Gardasil 9",
+    "Vaxneuvance",
+    "Capvaxive",
+    "ProQuad",
+    "Varivax",
+    "RotaTeq"
+   ]
+  },
+  {
+   "name": "Bristol Myers Squibb",
+   "aka": "bms",
+   "trials": [
+    "Bristol-Myers Squibb",
+    "Celgene",
+    "Juno Therapeutics",
+    "Karuna"
+   ],
+   "labels": [
+    "Bristol-Myers Squibb",
+    "E.R. Squibb",
+    "Celgene",
+    "Juno",
+    "Mirati"
+   ],
+   "code": "bms|cc\\d|jcar",
+   "extra": [
+    "Breyanzi",
+    "Camzyos"
+   ],
+   "partner": {
+    "Eliquis": "with Pfizer",
+    "Abecma": "with 2seventy bio"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "Takeda",
+   "aka": "shire",
+   "trials": [
+    "Takeda",
+    "Millennium Pharmaceuticals",
+    "Shire",
+    "Baxalta"
+   ],
+   "labels": [
+    "Takeda",
+    "Millennium",
+    "Shire",
+    "Baxalta",
+    "Dyax"
+   ],
+   "code": "tak|shp|mln",
+   "extra": [
+    "Hyqvia",
+    "Cuvitru"
+   ],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Novartis",
+   "aka": "",
+   "trials": [
+    "Novartis"
+   ],
+   "labels": [
+    "Novartis",
+    "Advanced Accelerator",
+    "AveXis"
+   ],
+   "code": "[a-z]{3}\\d{3}[a-z]?$|177lu",
+   "extra": [
+    "Kymriah"
+   ],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "AstraZeneca",
+   "aka": "alexion|az",
+   "trials": [
+    "AstraZeneca",
+    "Alexion"
+   ],
+   "labels": [
+    "AstraZeneca",
+    "Alexion",
+    "MedImmune"
+   ],
+   "code": "azd|medi|alxn",
+   "extra": [
+    "Enhertu",
+    "Datroway",
+    "Breztri",
+    "Tezspire"
+   ],
+   "partner": {
+    "Enhertu": "with Daiichi Sankyo",
+    "Datroway": "with Daiichi Sankyo",
+    "Tezspire": "with Amgen",
+    "Lynparza": "with Merck"
+   },
+   "vaccines": [
+    "FluMist"
+   ]
+  },
+  {
+   "name": "Sanofi",
+   "aka": "genzyme",
+   "trials": [
+    "Sanofi",
+    "Genzyme",
+    "Bioverativ",
+    "Blueprint Medicines"
+   ],
+   "labels": [
+    "Sanofi",
+    "Genzyme",
+    "Bioverativ",
+    "Ablynx",
+    "Blueprint Medicines"
+   ],
+   "code": "sar|gz\\d|sp\\d",
+   "extra": [
+    "Rezurock"
+   ],
+   "partner": {
+    "Dupixent": "with Regeneron",
+    "Kevzara": "with Regeneron",
+    "Beyfortus": "with AstraZeneca"
+   },
+   "vaccines": [
+    "Fluzone High-Dose",
+    "Flublok",
+    "MenQuadfi",
+    "Adacel"
+   ]
+  },
+  {
+   "name": "Roche/Genentech",
+   "aka": "roche|genentech",
+   "trials": [
+    "Hoffmann-La Roche",
+    "Genentech"
+   ],
+   "labels": [
+    "Genentech",
+    "Roche",
+    "Spark Therapeutics"
+   ],
+   "code": "ro\\d|rg\\d|gdc",
+   "extra": [
+    "Venclexta"
+   ],
+   "partner": {
+    "Venclexta": "with AbbVie",
+    "Xolair": "with Novartis"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "Gilead",
+   "aka": "kite",
+   "trials": [
+    "Gilead Sciences",
+    "Kite, A Gilead"
+   ],
+   "labels": [
+    "Gilead",
+    "Kite Pharma",
+    "Immunomedics"
+   ],
+   "code": "gs\\d|kte|kite|tub\\d",
+   "extra": [
+    "Veklury"
+   ],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Regeneron",
+   "aka": "",
+   "trials": [
+    "Regeneron"
+   ],
+   "labels": [
+    "Regeneron"
+   ],
+   "code": "regn|regv|aln",
+   "extra": [
+    "Dupixent",
+    "Kevzara",
+    "Evkeeza",
+    "Lynozyfic"
+   ],
+   "partner": {
+    "Dupixent": "with Sanofi",
+    "Kevzara": "with Sanofi"
+   },
+   "vaccines": []
+  },
+  {
+   "name": "UCB",
+   "aka": "",
+   "trials": [
+    "UCB"
+   ],
+   "labels": [
+    "UCB",
+    "Zogenix"
+   ],
+   "code": "ucb",
+   "extra": [
+    "Zilbrysq"
+   ],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "GSK",
+   "aka": "glaxosmithkline|viiv",
+   "trials": [
+    "GlaxoSmithKline",
+    "ViiV"
+   ],
+   "labels": [
+    "GlaxoSmithKline",
+    "ViiV"
+   ],
+   "code": "gsk|vh\\d",
+   "extra": [],
+   "partner": {},
+   "vaccines": [
+    "Shingrix",
+    "Arexvy",
+    "Bexsero",
+    "Menveo",
+    "Penmenvy",
+    "Boostrix",
+    "Priorix",
+    "Infanrix"
+   ]
+  },
+  {
+   "name": "Novo Nordisk",
+   "aka": "novo",
+   "trials": [
+    "Novo Nordisk"
+   ],
+   "labels": [
+    "Novo Nordisk"
+   ],
+   "code": "nnc|nn\\d",
+   "extra": [
+    "Ozempic",
+    "Wegovy",
+    "Rybelsus",
+    "Awiqli"
+   ],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Sun Pharma",
+   "aka": "",
+   "trials": [
+    "Sun Pharma"
+   ],
+   "labels": [
+    "Sun Pharmaceutical Industries"
+   ],
+   "code": "scd",
+   "extra": [],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Bausch Health",
+   "aka": "salix",
+   "trials": [
+    "Bausch Health",
+    "Salix"
+   ],
+   "labels": [
+    "Bausch Health",
+    "Salix"
+   ],
+   "code": "idp",
+   "extra": [],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Vanda",
+   "aka": "",
+   "trials": [
+    "Vanda"
+   ],
+   "labels": [
+    "Vanda"
+   ],
+   "code": "vec|vsj|vca",
+   "extra": [],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Alumis",
+   "aka": "",
+   "trials": [
+    "Alumis"
+   ],
+   "labels": [],
+   "code": "esk",
+   "extra": [],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Oruka",
+   "aka": "",
+   "trials": [
+    "Oruka"
+   ],
+   "labels": [],
+   "code": "orka",
+   "extra": [],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Abivax",
+   "aka": "",
+   "trials": [
+    "Abivax"
+   ],
+   "labels": [],
+   "code": "abx",
+   "extra": [],
+   "partner": {},
+   "vaccines": []
+  },
+  {
+   "name": "Can-Fite",
+   "aka": "",
+   "trials": [
+    "Can-Fite"
+   ],
+   "labels": [],
+   "code": "cf\\d",
+   "extra": [],
+   "partner": {},
+   "vaccines": []
+  }
+ ],
+ "cber": [
+    {"name": "Zenddmya", "label": "Treatment of adult patients with relapsed or refractory multiple myeloma (RRMM) after three or more prior lines of therapy, including a proteasome inhibitor (PI), an immunomodulatory agent (IMiD), and an anti-CD38 monoclonal antibody.", "company": "Gilead", "generic": "anitocabtagene autoleucel", "approved": "20261221", "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya", "uses": "multiple myeloma", "rival": {"h": "B-cell maturation antigen-directed genetically modified autologous T cell immunotherapy", "t": ["BCMA"], "r": "Into a vein", "f": "Single dose", "b": 1, "d": ["myeloma"], "m": "CAR-T cell therapy"}},
+    {"name": "Otarmeni", "company": "Regeneron", "approved": "20260423", "url": "https://www.fda.gov/vaccines-blood-biologics/otarmeni"},
+    {"name": "Casgevy", "company": "Vertex", "generic": "exagamglogene autotemcel", "approved": "20231208", "url": "https://www.fda.gov/vaccines-blood-biologics/casgevy", "rival": {"h": "Autologous genome edited hematopoietic stem cell-based gene therapy", "t": [], "r": "Into a vein", "f": "Single dose", "b": 0, "d": ["sickle-cell", "thalassemia"], "m": "Gene therapy"}},
+    {"name": "Capvaxive", "company": "Merck", "approved": "20240617", "url": "https://www.fda.gov/vaccines-blood-biologics/capvaxive"},
+    {"name": "Arexvy", "company": "GSK", "approved": "20230503", "url": "https://www.fda.gov/vaccines-blood-biologics/arexvy"}
+  ],
+  "makers": {"Fylnetra": "Amneal", "Aplisol": "Endo", "Colcrys": "Takeda", "Flovent": "GSK", "Flovent HFA": "GSK", "Hadlima": "Organon", "Levemir": "Novo Nordisk", "Novolog": "Novo Nordisk", "Ospomyv": "Samsung Bioepis", "Stimufend": "Fresenius Kabi", "Toujeo Max": "Sanofi", "Tricor": "AbbVie"},
+  "biosimilars": {"Fidoncy and Sybdensi": {"names": ["Sybdensi", "Fidoncy"], "g": "denosumab-bcfi", "c": "Dr. Reddy’s", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf"}, "Hadlima": {"c": "Organon"}, "Fylnetra": {"c": "Amneal"}},
+  "sets": {"Ozempic": "adec4fd2-6858-4c99-91d4-531f5f2a2d79", "Rybelsus": "27f15fac-7d98-4114-a2ec-92494a91da98"},
+  "brandFor": {"Vijoice": {"cancer": "Piqray"}, "Piqray": {"cardiometabolic": "Vijoice"}, "Syfovre": {"blood": "Empaveli", "cardiometabolic": "Empaveli", "other": "Empaveli"}, "Empaveli": {"eye": "Syfovre"}, "Phesgo": {"cancer": "Perjeta"}},
+  "generics": {"Stimufend": "pegfilgrastim-fpgk", "Casgevy": "exagamglogene autotemcel", "Dayvigo": "lemborexant", "Erzofri Extended-Release": "paliperidone palmitate", "Vumerity": "diroximel fumarate", "Avonex": "interferon beta-1a", "Breyanzi": "lisocabtagene maraleucel", "Cuvitru": "immune globulin subcutaneous (human)", "Hyqvia": "immune globulin (human) with hyaluronidase", "Kymriah": "tisagenlecleucel", "Breztri": "budesonide, glycopyrrolate and formoterol", "Veklury": "remdesivir", "Lynozyfic": "linvoseltamab", "Evkeeza": "evinacumab", "Zilbrysq": "zilucoplan", "Awiqli": "insulin icodec", "Wegovy": "semaglutide", "Rybelsus": "semaglutide", "Ozempic": "semaglutide", "Alyftrek": "vanzacaftor, tezacaftor and deutivacaftor", "Lipfendra": "enlicitide", "Rydapt": "midostaurin", "Adderall XR": "mixed amphetamine salts", "Mydayis": "mixed amphetamine salts"},
+  "names": {"CagriSema@Novo Nordisk": "Glemway", "TNB-383B@AbbVie": "Etentamig", "APL-3007, pegcetacoplan@Biogen": "APL-3007", "anitocabtagene autoleucel@Gilead":"Zenddmya","volrustomig@AstraZeneca":"","medi5752@AstraZeneca":"",
+  "FOLFIRI": "",
+  "Erlotinib": "",
+  "Bevacizumab-awwb": "",
+  "IVA": "",
+  "ivacaftor": "",
+  "Carfilzomib": "",
+  "NOA LIFT": "",
+  "Montelukast": "",
+  "LHRHa": "",
+  "Procarbazine": "",
+  "AG-120": "",
+  "Ibrutinib": "",
+  "Semaglutide@Pfizer": "",
+  "Taxane": "",
+  "SGN-LIV1A": "",
+  "Sacituzumab Govitecan@Roche/Genentech": "",
+  "Abemaciclib@Roche/Genentech": "",
+  "Ribociclib@Roche/Genentech": "",
+  "Cryptosporidium parvum oocysts": "",
+  "Full": "",
+  "Infanrix hexa": "",
+  "Lamivudine": "",
+  "Blood draw the laboratory assessment": "",
+  "GP MDI": "",
+  "Cobicistat": "",
+  "Bictegravir": "",
+  "ISL@Gilead": "",
+  "TAF": "",
+  "Tenofovir DF": "",
+  "Sarilumab": "",
+  "BNT116": "",
+  "FTC/TDF": "",
+  "F/TDF": "",
+  "Sham": "",
+  "Carbo": "",
+  "BEV": "",
+  "Bev": "",
+  "pemetrexed cisplatin or carboplatin": "",
+  "LTP": "",
+  "ART": "",
+  "Elaprase": "",
+  "letrozole": "",
+  "fulvestrant": "",
+  "venetoclax@Bristol Myers Squibb": "",
+  "abiraterone acetate fixed": "",
+  "Multivalent": "",
+  "CT204V-CD19 × CD20": "",
+  "Relugolix": "",
+  "Alglucosidase alfa": "",
+  "AAVAnc80-antiVEGF via Akouos Delivery Device": "AAVAnc80-antiVEGF",
+  "AAVAnc80-hOTOF via Akouos Delivery Device": "AAVAnc80-hOTOF (hearing gene therapy)",
+  "VNZ/TEZ/D-IVA": "Alyftrek",
+  "VX-121/TEZ/D-IVA": "Alyftrek",
+  "ELX/TEZ/IVA": "Trikafta",
+  "CTX001": "Casgevy",
+  "Biological/Vaccine": "Zimislecel",
+  "VX-880": "Zimislecel",
+  "VX-147": "Inaxaplin",
+  "VX-548": "Journavx",
+  "Suzetrigine": "Journavx",
+  "VX-993": "VX-993",
+  "TAR-200": "Inlexzo",
+  "Niraparib@J&J": "Akeega",
+  "Niraparib+ Abiraterone acetate fixed": "Akeega",
+  "Cilta-cel": "Carvykti",
+  "Esketamine": "Spravato",
+  "9vHPV vaccine": "Gardasil 9",
+  "V503": "Gardasil 9",
+  "ISL": "Islatravir",
+  "ULO": "Ulonivirine",
+  "ISL/ULO": "Islatravir + ulonivirine",
+  "DOR/ISL": "Idvynso",
+  "DOR/3TC/TDF": "Delstrigo",
+  "Lenvatinib": "Lenvima",
+  "Olaparib": "Lynparza",
+  "Olaparib Continuous": "Lynparza",
+  "MK-4280": "Favezelimab",
+  "coformulation favezelimab/pembrolizumab": "Favezelimab",
+  "MK-4280A": "Favezelimab",
+  "Pembrolizumab/Vibostolimab": "Vibostolimab",
+  "Pembrolizumab/Quavonlimab": "Quavonlimab",
+  "V181": "V181 (dengue vaccine)",
+  "Mirvetuximab Soravtansine": "Elahere",
+  "Liso-cel": "Breyanzi",
+  "JCAR017": "Breyanzi",
+  "Relatlimab": "Opdualag",
+  "Nivolumab + Relatlimab": "Opdualag",
+  "Ozanimod": "Zeposia",
+  "Mavacamten": "Camzyos",
+  "KarX-EC": "KarX-EC",
+  "Pomalidomide": "Pomalyst",
+  "PF-0704091": "PF-07104091",
+  "PF-07220060": "Atirmociclib",
+  "PF-07220060 CDK4 inhibitor": "Atirmociclib",
+  "PF-07850327, ARV-471, vepdegestrant": "Vepdegestrant",
+  "PF-07850327": "Vepdegestrant",
+  "PF-08046054/SGN-PDL1V": "PF-08046054",
+  "Ritlecitinib higher": "Litfulo",
+  "Rimegepant": "Nurtec ODT",
+  "Rimegepant/BHV3000": "Nurtec ODT",
+  "PG4 Multivalent Vaccine": "PG4 (pneumococcal vaccine)",
+  "PG4": "PG4 (pneumococcal vaccine)",
+  "Multivalent Pneumococcal Vaccine - Formulation A": "PG4 (pneumococcal vaccine)",
+  "20vPnC": "Prevnar 20",
+  "RSVpreF": "Abrysvo",
+  "RSVpreF Vaccine": "Abrysvo",
+  "C.difficile vaccine": "C. difficile vaccine",
+  "C. difficile adjuvanted vaccine": "C. difficile vaccine",
+  "VLA15": "VLA15 (Lyme disease vaccine)",
+  "Enzalutamide": "Xtandi",
+  "PF-06838435/ fidanacogene elaparvovec": "Fidanacogene elaparvovec",
+  "IGI, 10%": "Immune globulin 10%",
+  "TDV": "TAK-003 (dengue vaccine)",
+  "TAK-755": "Adzynma",
+  "TAK-861": "Orzeyful",
+  "Idursulfase-IT": "Idursulfase-IT",
+  "VONVENDI": "Vonvendi",
+  "ADVATE": "Advate",
+  "AAA617": "Pluvicto",
+  "[177Lu]Lu-DOTA-TATE": "Lutathera",
+  "ABL001/Asciminib": "Scemblix",
+  "Ofatumumab approved": "Kesimpta",
+  "Tisagenlecleucel": "Kymriah",
+  "Fingolimod": "Gilenya",
+  "Octreotide LAR": "Sandostatin LAR Depot",
+  "Midostaurin": "Rydapt",
+  "Eltrombopag": "Promacta",
+  "Drug: Atrasentan": "Vanrafia",
+  "rapcabtagene autoleucel single agent": "Rapcabtagene autoleucel",
+  "Glycopyrronium bromide 25ug": "QVM149",
+  "Dato-DXd": "Datroway",
+  "Trastuzumab deruxtecan": "Enhertu",
+  "BFF MDI": "Symbicort",
+  "BGF MDI 320/14.4": "Breztri",
+  "BGF MDI": "Breztri",
+  "BDA MDI": "Airsupra",
+  "Albuterol/budesonide": "Airsupra",
+  "Tezepelumab": "Tezspire",
+  "Selumetinib granule formulation": "Koselugo",
+  "MEDI4736": "Imfinzi",
+  "MEDI-4736": "Imfinzi",
+  "laroprovstat/rosuvastatin 1": "Laroprovstat",
+  "Laroprovstat/Rosuvastatin": "Laroprovstat",
+  "Sodium Zirconium Cyclosilicate Reduced": "Lokelma",
+  "AZD5305": "Saruparib",
+  "AZD9550": "Lenbelintide",
+  "Becavizumab": "Avastin",
+  "Venetoclax@Roche/Genentech": "Venclexta",
+  "PDS Implant Pre-Filled with": "Susvimo",
+  "PDS Implant with Ranibizumab": "Susvimo",
+  "delandistrogene moxeparvovec": "Elevidys",
+  "Risdiplam": "Evrysdi",
+  "Tiragolumab and Atezolizumab": "Tiragolumab",
+  "Long term follow up in all patients who received SAR422459 in previous study TDU13583": "",
+  "PCV21 vaccine": "PCV21 (pneumococcal vaccine)",
+  "PCV21": "PCV21 (pneumococcal vaccine)",
+  "MenQuadfi": "MenQuadfi",
+  "Meningococcal Polysaccharide Tetanus Toxoid Conjugate Vaccine": "MenQuadfi",
+  "IIV-HD": "Fluzone High-Dose",
+  "efanesoctocog alfa": "Altuviiio",
+  "Belumosudil": "Rezurock",
+  "DTaP-IPV-HB-PRP~T combined vaccine": "Six-in-one childhood vaccine",
+  "Investigational hMPV/RSV vaccine": "RSV + hMPV vaccine",
+  "Bivalent RSV+HMPV protein vaccine": "RSV + hMPV vaccine",
+  "RSV+HMPV vaccine": "RSV + hMPV vaccine",
+  "Flu H5 egg pandemic": "H5 pandemic flu vaccine",
+  "Pandemic flu H5 HA mRNA SD2 vaccine": "H5 pandemic flu vaccine",
+  "DB-OTO": "Otarmeni",
+  "Linvoseltamab": "Lynozyfic",
+  "dupilumab@Regeneron": "Dupixent",
+  "Zilucoplan": "Zilbrysq",
+  "DZP": "Dapirolizumab pegol",
+  "ISL/LEN": "Islatravir + lenacapavir",
+  "KTE-X19": "Tecartus",
+  "Axicabtagene Ciloleucel": "Yescarta",
+  "GS-1179 PTM": "GS-1179",
+  "OMS906 study drug": "Zaltenibart",
+  "Etavopivat A": "Etavopivat",
+  "Mim8": "Denecimig",
+  "DCR-PHXC": "Rivfloza",
+  "HZ/su vaccine": "Shingrix",
+  "RZV vaccine": "Shingrix",
+  "Adjuvanted RZV vaccine": "Shingrix",
+  "PED-HZ/su": "Shingrix",
+  "RSVPreF3 OA vaccine": "Arexvy",
+  "RSVPreF3 OA investigational vaccine": "Arexvy",
+  "Adjuvanted RSVPreF3 vaccine": "Arexvy",
+  "FF/UMEC/VI": "Trelegy Ellipta",
+  "HFA-152a": "Ventolin (new propellant)",
+  "Candidate varicella vaccine": "Varicella vaccine candidate",
+  "Investigational varicella vaccine": "Varicella vaccine candidate",
+  "Investigational varicella vaccine_Lot 1": "Varicella vaccine candidate",
+  "MMRVNS vaccine": "MMRVNS vaccine",
+  "MMRVNS": "MMRVNS vaccine",
+  "dTpa": "Boostrix",
+  "MenABCWY vaccine": "Penmenvy",
+  "CAB LA + RPV LA": "Cabenuva",
+  "CAB LA": "Apretude",
+  "Cabotegravir": "Apretude",
+  "CAB ULA": "Cabotegravir ultra long-acting",
+  "Dolutegravir": "Tivicay",
+  "Dolutegravir / Lamivudine": "Dovato",
+  "Dolutegravir/Rilpivirine FDC": "Juluca",
+  "Fostemsavir": "Rukobia",
+  "BMS-663068": "Rukobia",
+  "Tafenoquine": "Krintafel",
+  "Ris-Rez": "Risvutatug rezetecan",
+  "Mo-Rez": "Mocertatug rezetecan",
+  "Investigational mRNA Seasonal Flu/COVID- 19 Combination Vaccine": "mRNA flu + COVID-19 vaccine",
+  "mRNA Seasonal Flu vaccine": "mRNA flu vaccine",
+  "RSV/hMPV_V": "RSV + hMPV vaccine",
+  "Belantamab": "Blenrep",
+  "Niraparib@GSK": "Zejula",
+  "AltSonflex1-2-3": "altSonflex1-2-3 (shigella vaccine)",
+  "Deuruxolitinib": "Leqselvi",
+  "ORKA-001 Induction": "ORKA-001",
+  "Open-Label Envudeucitinib": "Envudeucitinib",
+  "AGN-151607-DP": "AGN-151607",
+  "Semaglutide@Novo Nordisk": "Semaglutide (Ozempic, Wegovy)",
+  "Osimertinib pemetrexed cisplatin or carboplatin": "Tagrisso",
+  "Acalabrutinib combination": "Calquence",
+  "AZD8205": "Puxitatug Samrotecan",
+  "AZD8205 in combination": "Puxitatug Samrotecan",
+  "AZD0780": "Laroprovstat",
+  "Selumetinib granule": "Koselugo",
+  "TUB-040 - RP2D": "TUB-040",
+  "ORKA-001 Maintenance": "ORKA-001",
+  "FDC fianlimab": "Fianlimab",
+  "PF-07104091 combination": "PF-07104091",
+  "Multivalent Pneumococcal Vaccine": "PG4 (pneumococcal vaccine)",
+  "68Ga-PSMA-11": "Locametz",
+  "KarXT": "Cobenfy",
+  "Ocrelizumab co": "Ocrevus",
+  "Efimosfermin": "Efimosfermin alfa",
+  "Lepodisiran Sodium": "Lepodisiran",
+  "Enlicitide Decanoate": "Lipfendra",
+  "Enlicitide": "Lipfendra",
+  "MK-0616": "Lipfendra",
+  "MK-3475A": "Keytruda Qlex"
+ },
+ "areas": {"Canasa": ["immunology"], "Rectiv": ["other"], "Empaveli": ["blood", "cardiometabolic"], 
+  "Lastacaft": [
+   "eye"
+  ],
+  "Pred Mild": [
+   "eye"
+  ],
+  "Pred Forte": [
+   "eye"
+  ],
+  "Acuvail": [
+   "eye"
+  ],
+  "Zymaxid": [
+   "eye"
+  ],
+  "Ocuflox": [
+   "eye"
+  ],
+  "Tepezza": [
+   "eye"
+  ],
+  "Pavblu": [
+   "eye"
+  ],
+  "Byooviz": [
+   "eye"
+  ],
+  "Beovu": [
+   "eye"
+  ],
+  "Ilevro": [
+   "eye"
+  ],
+  "Tobrex": [
+   "eye"
+  ],
+  "Maxitrol": [
+   "eye"
+  ],
+  "Tobradex": [
+   "eye"
+  ],
+  "Triesence": [
+   "eye"
+  ],
+  "Vabysmo": [
+   "eye"
+  ],
+  "Susvimo": [
+   "eye"
+  ],
+  "Lucentis": [
+   "eye"
+  ],
+  "Luxturna": [
+   "eye"
+  ],
+  "Eylea": [
+   "eye"
+  ],
+  "Eylea HD": [
+   "eye"
+  ],
+  "Visudyne": [
+   "eye"
+  ],
+  "Cequa": [
+   "eye"
+  ],
+  "Restasis": [
+   "eye"
+  ],
+  "Restasis Multidose": [
+   "eye"
+  ],
+  "Orilissa": [
+   "womens-health"
+  ],
+  "Oriahnn": [
+   "womens-health"
+  ],
+  "Evista": [
+   "womens-health"
+  ],
+  "Latisse": [
+   "aesthetics"
+  ],
+  "Botox Cosmetic": [
+   "aesthetics"
+  ],
+  "Mavyret": [
+   "infection"
+  ],
+  "Kaletra": [
+   "infection"
+  ],
+  "Norvir": [
+   "infection"
+  ],
+  "Prevymis": [
+   "infection"
+  ],
+  "Egaten": [
+   "infection"
+  ],
+  "Sovaldi": [
+   "infection"
+  ],
+  "Harvoni": [
+   "infection"
+  ],
+  "Epclusa": [
+   "infection"
+  ],
+  "Hepcludex": [
+   "infection"
+  ],
+  "Xifaxan": [
+   "infection"
+  ],
+  "Inluriyo": [
+   "cancer"
+  ],
+  "Verzenio": [
+   "cancer"
+  ],
+  "Ibrance": [
+   "cancer"
+  ],
+  "Inlyta": [
+   "cancer"
+  ],
+  "Sutent": [
+   "cancer"
+  ],
+  "Zirabev": [
+   "cancer"
+  ],
+  "Nyvepria": [
+   "cancer"
+  ],
+  "Nivestym": [
+   "cancer"
+  ],
+  "Ruxience": [
+   "cancer"
+  ],
+  "Aromasin": [
+   "cancer"
+  ],
+  "Mvasi": [
+   "cancer"
+  ],
+  "Vectibix": [
+   "cancer"
+  ],
+  "Riabni": [
+   "cancer"
+  ],
+  "Neupogen": [
+   "cancer"
+  ],
+  "Neulasta": [
+   "cancer"
+  ],
+  "Darzalex": [
+   "cancer"
+  ],
+  "Darzalex Faspro": [
+   "cancer"
+  ],
+  "Welireg": [
+   "cancer"
+  ],
+  "Lenvima": [
+   "cancer"
+  ],
+  "Pomalyst": [
+   "cancer"
+  ],
+  "Vidaza": [
+   "cancer"
+  ],
+  "Lutathera": [
+   "cancer"
+  ],
+  "Kisqali": [
+   "cancer"
+  ],
+  "Piqray": [
+   "cancer"
+  ],
+  "Femara": [
+   "cancer"
+  ],
+  "Sandostatin": [
+   "cancer"
+  ],
+  "Sandostatin LAR Depot": [
+   "cancer"
+  ],
+  "Truqap": [
+   "cancer"
+  ],
+  "Datroway": [
+   "cancer"
+  ],
+  "Faslodex": [
+   "cancer"
+  ],
+  "Zaltrap": [
+   "cancer"
+  ],
+  "Mozobil": [
+   "cancer"
+  ],
+  "Wilserdly": [
+   "cancer"
+  ],
+  "Itovebi": [
+   "cancer"
+  ],
+  "Avastin": [
+   "cancer"
+  ],
+  "Erivedge": [
+   "cancer"
+  ],
+  "Mimrylo": [
+   "cancer"
+  ],
+  "Emend": [
+   "cancer"
+  ],
+  "Retacrit": [
+   "blood"
+  ],
+  "Epogen": [
+   "blood"
+  ],
+  "Procrit": [
+   "blood"
+  ],
+  "Bkemv": [
+   "blood"
+  ],
+  "Nplate": [
+   "blood"
+  ],
+  "Reblozyl": [
+   "blood"
+  ],
+  "Ceprotin": [
+   "blood"
+  ],
+  "Agrylin": [
+   "blood"
+  ],
+  "Adzynma": [
+   "blood"
+  ],
+  "Promacta": [
+   "blood"
+  ],
+  "Andexxa": [
+   "blood"
+  ],
+  "Cablivi": [
+   "blood"
+  ],
+  "Voydeya": [
+   "blood"
+  ],
+  "Piasky": [
+   "blood"
+  ],
+  "Infed": [
+   "blood"
+  ],
+  "Jesduvroq": [
+   "blood"
+  ],
+  "Amyvid": [
+   "neuroscience"
+  ],
+  "Qalsody": [
+   "neuroscience"
+  ],
+  "Imaavy": [
+   "neuroscience"
+  ],
+  "Ponvory": [
+   "neuroscience"
+  ],
+  "Enspryng": [
+   "neuroscience"
+  ],
+  "Klygefa": [
+   "neuroscience"
+  ],
+  "Cutaquig": [
+   "immunology"
+  ],
+  "Octagam Immune Globulin (Human)": [
+   "immunology"
+  ],
+  "Octagam Immune Globulin": [
+   "immunology"
+  ],
+  "Panzyga": [
+   "immunology"
+  ],
+  "Arthrotec": [
+   "immunology"
+  ],
+  "Avsola": [
+   "immunology"
+  ],
+  "Stelara": [
+   "immunology"
+  ],
+  "Remicade": [
+   "immunology"
+  ],
+  "Nulojix": [
+   "immunology"
+  ],
+  "Halog": [
+   "immunology"
+  ],
+  "Lialda": [
+   "immunology"
+  ],
+  "Pentasa": [
+   "immunology"
+  ],
+  "Gammagard S/D": [
+   "immunology"
+  ],
+  "Neoral": [
+   "immunology"
+  ],
+  "Sandimmune": [
+   "immunology"
+  ],
+  "Myfortic": [
+   "immunology"
+  ],
+  "Zortress": [
+   "immunology"
+  ],
+  "Simulect": [
+   "immunology"
+  ],
+  "Cellcept": [
+   "immunology"
+  ],
+  "Rezurock": [
+   "immunology"
+  ],
+  "Thymoglobulin": [
+   "immunology"
+  ],
+  "Actemra": [
+   "immunology"
+  ],
+  "Topicort": [
+   "immunology"
+  ],
+  "Tezspire": [
+   "respiratory"
+  ],
+  "Ventolin HFA": [
+   "respiratory"
+  ],
+  "Cayston": [
+   "respiratory"
+  ],
+  "Viberzi": [
+   "other"
+  ],
+  "Linzess": [
+   "other"
+  ],
+  "Creon": [
+   "other"
+  ],
+  "Protonix": [
+   "other"
+  ],
+  "Protonix IV": [
+   "other"
+  ],
+  "Lomotil": [
+   "other"
+  ],
+  "Cytotec": [
+   "other"
+  ],
+  "Buphenyl": [
+   "other"
+  ],
+  "Ravicti": [
+   "other"
+  ],
+  "Actimmune": [
+   "other"
+  ],
+  "Zavesca": [
+   "other"
+  ],
+  "Elmiron": [
+   "other"
+  ],
+  "Bridion": [
+   "other"
+  ],
+  "Dexilant": [
+   "other"
+  ],
+  "Prevacid": [
+   "other"
+  ],
+  "Amitiza": [
+   "other"
+  ],
+  "Motegrity": [
+   "other"
+  ],
+  "Flexbumin": [
+   "other"
+  ],
+  "Nexium": [
+   "other"
+  ],
+  "Kanuma": [
+   "other"
+  ],
+  "Fabrazyme": [
+   "other"
+  ],
+  "Cerezyme": [
+   "other"
+  ],
+  "Thyrogen": [
+   "other"
+  ],
+  "Cathflo Activase": [
+   "other"
+  ],
+  "Bynfezia": [
+   "other"
+  ],
+  "Levulan Kerastick": [
+   "other"
+  ],
+  "Feverall Childrens": [
+   "other"
+  ],
+  "Feverall Infants": [
+   "other"
+  ],
+  "Feverall Jr. Strength": [
+   "other"
+  ],
+  "Relistor": [
+   "other"
+  ],
+  "Librax": [
+   "other"
+  ],
+  "Cuprimine": [
+   "other"
+  ],
+  "Syprine": [
+   "other"
+  ],
+  "Efudex": [
+   "other"
+  ],
+  "Infilbray": [
+   "other"
+  ],
+  "Kygevvi": [
+   "other"
+  ],
+  "Elelyso": [
+   "other"
+  ],
+  "Demser": [
+   "cardiometabolic"
+  ],
+  "Letairis": [
+   "cardiometabolic"
+  ],
+  "Livdelzi": [
+   "cardiometabolic"
+  ],
+  "Diuril": [
+   "cardiometabolic"
+  ],
+  "Evenity": [
+   "cardiometabolic"
+  ],
+  "Prolia": [
+   "cardiometabolic"
+  ],
+  "Vyndaqel": [
+   "cardiometabolic"
+  ],
+  "Tzield": [
+   "cardiometabolic"
+  ],
+  "Praluent": [
+   "cardiometabolic"
+  ],
+  "Uplizna": [
+   "neuroscience",
+   "immunology"
+  ],
+  "Tysabri": [
+   "neuroscience",
+   "immunology"
+  ],
+  "Zeposia": [
+   "neuroscience",
+   "immunology"
+  ],
+  "Hyqvia": [
+   "immunology",
+   "neuroscience"
+  ],
+  "Fasenra": [
+   "respiratory",
+   "immunology"
+  ],
+  "Nucala": [
+   "respiratory",
+   "immunology"
+  ],
+  "Dupixent": [
+   "immunology",
+   "respiratory"
+  ],
+  "Xolair": [
+   "immunology",
+   "respiratory"
+  ],
+  "Soliris": [
+   "blood",
+   "neuroscience"
+  ],
+  "Ultomiris": [
+   "blood",
+   "neuroscience"
+  ],
+  "Fabhalta": [
+   "blood",
+   "cardiometabolic"
+  ],
+  "Gazyva": [
+   "cancer",
+   "cardiometabolic"
+  ],
+  "Rituxan": [
+   "cancer",
+   "immunology"
+  ],
+  "Exdensur": [
+   "respiratory"
+  ]
+ },
+ "keep": [
+  "LIPFENDRA",
+  "RYDAPT"
+ ],
+ "noDate": [
+  "Kesimpta"
+ ]
+}
